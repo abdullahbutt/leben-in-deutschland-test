@@ -109,595 +109,22 @@
     
 
     <script>
-        // Anti-flash: apply saved theme before any paint happens
+        // Before first paint: apply the saved theme and hide banners the visitor dismissed (no flash)
         (function () {
+            var d = document.documentElement;
             try {
                 var t = localStorage.getItem('theme');
-                if (t === 'dark' || t === 'light') {
-                    document.documentElement.setAttribute('data-bs-theme', t);
-                }
+                if (t === 'dark' || t === 'light') d.setAttribute('data-bs-theme', t);
+                if (localStorage.getItem('wfBannerDismissed') === '1') d.classList.add('wf-banner-off');
+                if (localStorage.getItem('leben_install_banner_dismissed') === '1' || navigator.standalone === true ||
+                    (window.matchMedia && matchMedia('(display-mode: standalone)').matches)) d.classList.add('install-banner-off');
             } catch (e) {}
         })();
     </script>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/flag-icons@7.2.3/css/flag-icons.min.css" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
-    <style>
-    @font-face {
-        font-family: 'Indopak Nastaleeq';
-        src: url('../fonts/Indopak-nastaleeq-hanafi-normal-v4.2.2-with-waqf-lazmi.woff2') format('woff2');
-        font-weight: normal;
-        font-style: normal;
-        font-display: swap;
-    }
-    html { font-size: 125%; }
-    </style>
-    <style>
-        :root {
-            --page-bg: #f5f7fb;
-            --page-text: #1f2937;
-            --muted-text: #475569;
-            --card-bg: #ffffff;
-            --card-shadow: 0 0.5rem 1.5rem rgba(15, 23, 42, 0.08);
-            --primary: #1d4ed8;
-            --primary-hover: #1e40af;
-            --primary-solid: #1d4ed8;
-            --primary-solid-hover: #1e40af;
-            --border: #e5e7eb;
-            --table-stripe: #f8fafc;
-            --table-hover: #eaf3ff;
-        }
-        [data-bs-theme="dark"] {
-            --page-bg: #0b1121;
-            --page-text: #e2e8f0;
-            --muted-text: #94a3b8;
-            --card-bg: #111827;
-            --card-shadow: 0 0.5rem 1.5rem rgba(0, 0, 0, 0.45);
-            --primary: #3b82f6;
-            --primary-hover: #2563eb;
-            /* filled controls carry white text: needs a darker blue than the link colour (>= 4.5:1) */
-            --primary-solid: #2563eb;
-            --primary-solid-hover: #1d4ed8;
-            --border: #1f2937;
-            --table-stripe: #172033;
-            --table-hover: #1f2a44;
-        }
-        body {
-            background: var(--page-bg);
-            color: var(--page-text);
-            font-family: 'Indopak Nastaleeq', serif; line-height: 2;
-        }
-        .site-nav {
-            background: var(--card-bg);
-            border-bottom: 1px solid var(--border);
-            padding: 0.75rem 1rem;
-            position: sticky;
-            top: 0;
-            z-index: 1030;
-        }
-        .site-nav .brand {
-            font-weight: 800;
-            color: var(--page-text);
-            text-decoration: none;
-            min-width: 0;
-            hyphens: auto;
-            overflow-wrap: anywhere;
-        }
-        .nav-actions { display: flex; gap: 0.5rem; align-items: center; flex-shrink: 0; }
-        @media (max-width: 400px) {
-            .site-nav { padding: 0.6rem 0.6rem; }
-            .site-nav .brand { font-size: 0.95rem; }
-            .nav-actions { gap: 0.35rem; }
-            .nav-actions .btn-quiz, .nav-actions .btn-theme { padding: 0.3rem 0.6rem; }
-        }
-        .lang-dropdown {
-            position: relative;
-            display: inline-block;
-        }
-        .lang-dropdown-btn {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.35rem;
-            background: var(--card-bg);
-            border: 1.5px solid var(--border);
-            border-radius: 999px;
-            padding: 0.28rem 0.75rem;
-            font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
-            font-size: 0.82rem;
-            font-weight: 600;
-            color: var(--text);
-            cursor: pointer;
-            white-space: nowrap;
-            transition: border-color 0.15s;
-        }
-        .lang-dropdown-btn:hover { border-color: var(--primary); }
-        .lang-dropdown-menu {
-            display: none;
-            position: absolute;
-            right: 0;
-            top: calc(100% + 6px);
-            background: var(--card-bg);
-            border: 1.5px solid var(--border);
-            border-radius: 0.6rem;
-            min-width: 160px;
-            box-shadow: 0 4px 16px rgba(0,0,0,0.12);
-            z-index: 999;
-            overflow-x: hidden;
-            overflow-y: auto;
-            max-height: 70vh;
-        }
-        /* RTL pages: the dropdown sits at the left edge, so open the menu rightwards (else it overflows the screen) */
-        :root[dir="rtl"] .lang-dropdown-menu { right: auto; left: 0; }
-        .lang-dropdown-menu a {
-            display: flex;
-            align-items: center;
-            gap: 8px;
-            padding: 0 14.4px;
-            height: 41.6px;
-            box-sizing: border-box;
-            font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
-            font-size: 13.6px;
-            font-weight: 500;
-            color: var(--text);
-            text-decoration: none;
-            transition: background 0.1s;
-        }
-        .lang-dropdown-menu a .fi { font-size: 13.6px; flex-shrink: 0; }
-        .lang-dropdown-menu a:hover { background: color-mix(in srgb,var(--primary) 8%,var(--card-bg)); }
-        .lang-dropdown-menu a.active {
-            background: color-mix(in srgb,var(--primary) 12%,var(--card-bg));
-            color: var(--primary);
-            font-weight: 700;
-        }
-        .lang-dropdown.open .lang-dropdown-menu { display: block; }
-        .nav-actions .btn-lang, .nav-actions .btn-theme {
-            background: transparent;
-            border: 1px solid var(--border);
-            color: var(--page-text);
-            border-radius: 999px;
-            padding: 0.35rem 0.9rem;
-            font-size: 0.875rem;
-            text-decoration: none;
-            cursor: pointer;
-        }
-        .nav-actions .btn-lang:hover, .nav-actions .btn-theme:hover {
-            background: var(--primary-solid);
-            color: #fff;
-            border-color: var(--primary-solid);
-        }
-        /* Quiz button — solid accent so it stands out from the other nav items */
-        .nav-actions .btn-quiz {
-            background: var(--primary-solid);
-            color: #fff;
-            border: 1px solid var(--primary-solid);
-            border-radius: 999px;
-            padding: 0.35rem 0.9rem;
-            font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
-            font-size: 0.875rem;
-            font-weight: 700;
-            text-decoration: none;
-            cursor: pointer;
-            white-space: nowrap;
-        }
-        .nav-actions .btn-quiz:hover {
-            background: var(--primary-solid-hover);
-            border-color: var(--primary-solid-hover);
-            color: #fff;
-        }
-        main {
-            max-width: 960px;
-            margin: 2rem auto;
-            padding: 0 1rem;
-            overflow-wrap: break-word; /* long German terms like Ministerpräsident/in must not widen the page */
-        }
-        .content-card {
-            background: var(--card-bg);
-            border: 1px solid var(--border);
-            border-radius: 1rem;
-            box-shadow: var(--card-shadow);
-            padding: clamp(1.25rem, 3vw, 2.5rem);
-        }
-        .content-card img {
-            max-width: 100%;
-            height: auto;
-            display: block;
-            margin: 1rem auto;
-            border-radius: 0.5rem;
-            border: 1px solid var(--border);
-        }
-        h1, h2, h3, h4 {
-            color: var(--page-text);
-            font-weight: 700;
-        }
-        h1 { margin-bottom: 1.25rem; }
-        h2 { margin-top: 2rem; margin-bottom: 1rem; }
-        .table-wrap {
-            overflow-x: auto;
-            -webkit-overflow-scrolling: touch;
-            margin: 1rem 0 1.5rem;
-            border: 1px solid var(--border);
-            border-radius: 0.5rem;
-            background: var(--card-bg);
-        }
-        .table-wrap table {
-            margin: 0;
-            border: 0;
-        }
-        table {
-            width: 100%;
-            border-collapse: collapse;
-            margin: 1rem 0 1.5rem;
-            background: var(--card-bg);
-            table-layout: auto;
-        }
-        table th, table td {
-            padding: 0.75rem 1rem;
-            border: 1px solid var(--border);
-            vertical-align: top;
-            overflow-wrap: anywhere;
-            word-break: normal;
-            hyphens: auto;
-            min-width: 0;
-        }
-        table th {
-            background: var(--primary-solid);
-            color: #fff;
-            text-align: right;
-            white-space: nowrap;
-        }
-        table tr:nth-child(even) td { background: var(--table-stripe); }
-        table tr:hover td { background: var(--table-hover); }
-
-        /* On Urdu (RTL) pages, column 1 = ✅/○ (center),
-           column 2 = German text (must stay LTR + left-aligned),
-           column 3 = Urdu text (RTL, right-aligned via page direction).
-           Without this fix, dir="rtl" on <html> makes the German column
-           also right-aligned, which looks broken. */
-        [dir="rtl"] table td:nth-child(2),
-        [dir="rtl"] table th:nth-child(2) {
-            direction: ltr;
-            text-align: left;
-        }
-        [dir="rtl"] table td:nth-child(1),
-        [dir="rtl"] table th:nth-child(1) {
-            text-align: center;
-        }
-        /* Ensure all table cells on Urdu/Arabic pages use the Nastaleeq font,
-           not a Bootstrap-overridden fallback */
-        [dir="rtl"] table td,
-        [dir="rtl"] table th {
-            font-family: 'Indopak Nastaleeq', serif;
-        }
-        [dir="rtl"] table td:nth-child(2),
-        [dir="rtl"] table th:nth-child(2) {
-            font-family: 'Inter', system-ui, sans-serif;
-        }
-
-        @media (max-width: 720px) {
-            .table-wrap table {
-                min-width: 540px;
-            }
-            table th, table td {
-                padding: 0.6rem 0.75rem;
-                font-size: 0.92rem;
-            }
-        }
-        code {
-            background: var(--table-stripe);
-            padding: 0.15rem 0.4rem;
-            border-radius: 0.25rem;
-            color: var(--primary);
-        }
-        a { color: var(--primary); }
-        a:hover { color: var(--primary-hover); }
-        blockquote {
-            border-right: 4px solid var(--primary);
-            margin: 1rem 0;
-            padding: 0.5rem 1rem;
-            background: var(--table-stripe);
-            color: var(--muted-text);
-        }
-        footer {
-            margin-top: 3rem;
-            padding: 1.75rem 1rem 1.5rem;
-            background: var(--card-bg);
-            border-top: 1px solid var(--border);
-            color: var(--muted-text);
-            font-size: 0.9rem;
-        }
-        footer .foot-row {
-            max-width: 960px;
-            margin: 0 auto;
-            padding: 0 1rem;
-            display: flex;
-            flex-wrap: wrap;
-            gap: 1rem;
-            align-items: center;
-            justify-content: space-between;
-        }
-        footer .foot-brand .title {
-            font-weight: 600;
-            color: var(--page-text);
-            margin-bottom: 0.15rem;
-        }
-        footer .foot-brand .sub {
-            font-size: 0.85rem;
-        }
-        footer .foot-links {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 0.5rem;
-            justify-content: center;
-        }
-        footer .btn-foot {
-            display: inline-block;
-            padding: 0.35rem 0.85rem;
-            border-radius: 0.4rem;
-            border: 1px solid var(--border);
-            color: var(--muted-text);
-            text-decoration: none;
-            font-size: 0.85rem;
-            background: transparent;
-        }
-        footer .btn-foot:hover {
-            background: var(--primary-solid);
-            color: #fff;
-            border-color: var(--primary-solid);
-        }
-        footer .btn-foot.foot-highlight {
-            background: linear-gradient(135deg, #f59e0b 0%, #ea580c 100%);
-            color: #fff;
-            border-color: transparent;
-            font-weight: 700;
-            padding: 0.4rem 1rem;
-            box-shadow: 0 2px 10px rgba(234,88,12,0.35);
-        }
-        footer .btn-foot.foot-highlight:hover {
-            background: linear-gradient(135deg, #ea580c 0%, #c2410c 100%);
-            transform: translateY(-1px);
-        }
-        footer .btn-foot.foot-wordfeather {
-            background: linear-gradient(135deg, #1d4ed8 0%, #7c3aed 100%);
-            color: #fff;
-            border-color: transparent;
-            font-weight: 700;
-            padding: 0.4rem 1rem;
-        }
-        footer .btn-foot.foot-wordfeather:hover {
-            background: linear-gradient(135deg, #7c3aed 0%, #1d4ed8 100%);
-            transform: translateY(-1px);
-        }
-        footer .foot-meta {
-            max-width: 960px;
-            margin: 1rem auto 0;
-            padding: 0 1rem;
-            text-align: center;
-            font-size: 0.8rem;
-            color: var(--muted-text);
-        }
-        @media (max-width: 600px) {
-            footer .foot-row { flex-direction: column; text-align: center; gap: 0.75rem; }
-            footer .foot-links { justify-content: center; }
-        }
-        footer a { text-decoration: none; }
-        .nav-pager {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 0.6rem;
-            align-items: center;
-            justify-content: space-between;
-            margin: 1.25rem 0;
-            padding: 0.85rem 1rem;
-            background: var(--card-bg);
-            border: 1px solid var(--border);
-            border-radius: 0.65rem;
-        }
-        .nav-pager .pager-btn {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.4rem;
-            padding: 0.5rem 0.9rem;
-            background: transparent;
-            color: var(--page-text);
-            border: 1px solid var(--border);
-            border-radius: 0.45rem;
-            text-decoration: none;
-            font-size: 0.9rem;
-            font-weight: 500;
-            transition: background 0.15s ease, border-color 0.15s ease;
-        }
-        .nav-pager .pager-btn:hover:not(.disabled) {
-            background: var(--primary-solid);
-            color: #fff;
-            border-color: var(--primary-solid);
-        }
-        .nav-pager .pager-btn.disabled {
-            opacity: 0.4;
-            pointer-events: none;
-            cursor: not-allowed;
-        }
-        .nav-pager .pager-jump {
-            flex: 1 1 200px;
-            min-width: 0;
-        }
-        .nav-pager--jump-only .pager-jump {
-            flex: 1 1 auto;
-            width: 100%;
-        }
-        .nav-pager .pager-jump select {
-            width: 100%;
-            padding: 0.5rem 0.75rem;
-            background: var(--card-bg);
-            color: var(--page-text);
-            border: 1px solid var(--border);
-            border-radius: 0.45rem;
-            font-size: 0.9rem;
-            font-family: inherit;
-            cursor: pointer;
-        }
-        .nav-pager .pager-jump select:focus {
-            outline: 2px solid var(--primary);
-            outline-offset: 1px;
-        }
-        @media (max-width: 600px) {
-            .nav-pager { gap: 0.5rem; }
-            .nav-pager .pager-btn { font-size: 0.85rem; padding: 0.45rem 0.7rem; }
-        }
-        /* ── Progress tracker ────────────────────────────── */
-        .mark-learned-btn {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.35rem;
-            margin: 0.5rem 0 1.25rem;
-            padding: 0.35rem 0.85rem;
-            font-size: 0.82rem;
-            font-weight: 600;
-            border-radius: 999px;
-            border: 1.5px solid var(--border);
-            background: transparent;
-            color: var(--muted-text);
-            cursor: pointer;
-            transition: all 0.15s ease;
-            font-family: inherit;
-        }
-        .mark-learned-btn:hover {
-            border-color: var(--primary);
-            color: var(--primary);
-        }
-        .mark-learned-btn.learned {
-            background: #059669;
-            border-color: #059669;
-            color: #fff;
-        }
-        .mark-learned-btn.learned:hover {
-            background: #047857;
-            border-color: #047857;
-        }
-        /* Progress bar on index page */
-        .progress-tracker {
-            background: var(--card-bg);
-            border: 1px solid var(--border);
-            border-radius: 0.75rem;
-            padding: 1rem 1.25rem;
-            margin-bottom: 1.5rem;
-        }
-        .progress-tracker .pt-header {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            font-size: 0.9rem;
-            font-weight: 600;
-            margin-bottom: 0.6rem;
-            color: var(--page-text);
-        }
-        .progress-tracker .pt-pct {
-            color: var(--primary);
-            font-size: 0.95rem;
-        }
-        .progress-tracker .pt-bar-bg {
-            background: var(--border);
-            border-radius: 999px;
-            height: 10px;
-            overflow: hidden;
-            margin-bottom: 0.6rem;
-        }
-        .progress-tracker .pt-bar-fill {
-            height: 100%;
-            background: #059669;
-            border-radius: 999px;
-            transition: width 0.4s ease;
-            min-width: 0;
-        }
-        .progress-tracker .pt-reset {
-            font-size: 0.78rem;
-            color: var(--muted-text);
-            background: none;
-            border: none;
-            cursor: pointer;
-            padding: 0;
-            text-decoration: underline;
-        }
-        .progress-tracker .pt-reset:hover { color: var(--primary); }
-        .back-to-top {
-            position: fixed;
-            bottom: 1.5rem;
-            left: 1.5rem;
-            width: 3.25rem;
-            height: 3.25rem;
-            border-radius: 50%;
-            background: var(--primary-solid);
-            color: #fff;
-            border: 2px solid var(--card-bg);
-            font-size: 1.5rem;
-            font-weight: 700;
-            box-shadow: 0 0.5rem 1.25rem rgba(0, 0, 0, 0.35);
-            cursor: pointer;
-            opacity: 0;
-            pointer-events: none;
-            transform: translateY(0.5rem);
-            transition: opacity 0.2s ease, transform 0.2s ease, background 0.2s ease;
-            z-index: 1050;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            line-height: 1;
-        }
-        .back-to-top.visible {
-            opacity: 1;
-            pointer-events: auto;
-            transform: translateY(0);
-        }
-        .back-to-top:hover { background: var(--primary-hover); }
-
-        /* Feature 9 — Report error button */
-        .report-btn {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.4rem;
-            margin-top: 2rem;
-            padding: 0.45rem 0.9rem;
-            font-size: 0.85rem;
-            color: var(--muted-text);
-            border: 1px solid var(--border);
-            border-radius: 0.4rem;
-            text-decoration: none;
-            background: transparent;
-        }
-        .report-btn:hover {
-            color: #dc2626;
-            border-color: #dc2626;
-        }
-
-        /* Feature 8 — Print / Save as PDF styles */
-        @media print {
-            /* always print with the light palette, even if the reader is in dark mode */
-            :root, html[data-bs-theme="dark"] {
-                --page-bg: #fff; --page-text: #000; --muted-text: #475569;
-                --card-bg: #fff; --card-shadow: none; --border: #e5e7eb;
-                --table-stripe: #f8fafc; --table-hover: #fff;
-                --primary: #1d4ed8; --primary-hover: #1e40af;
-                --primary-solid: #1d4ed8; --primary-solid-hover: #1e40af;
-            }
-            .site-nav, .nav-pager, .back-to-top, footer,
-            .report-btn, .mark-learned-btn, .progress-tracker,
-            .wf-banner, #installBanner, .install-banner-wrap,
-            #updateBanner, #installHint, #pwaBar { display: none !important; }
-            body { background: #fff; color: #000; font-size: 11pt; }
-            .content-card {
-                box-shadow: none;
-                border: none;
-                padding: 0;
-            }
-            main { max-width: 100%; margin: 0; padding: 0; }
-            table th { background: #1d4ed8 !important; color: #fff !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
-            table tr:nth-child(even) td { background: #f8fafc !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
-            a { color: #000; text-decoration: none; }
-            a[href]::after { content: ''; } /* suppress URL printing */
-            h1, h2, h3 { page-break-after: avoid; }
-            table { page-break-inside: avoid; }
-            .table-wrap { overflow: visible; }
-        }
-    </style>
+    <link href="../assets/site.css?v=41f3974ea5" rel="stylesheet">
 </head>
 <body>
     <nav class="site-nav">
@@ -706,18 +133,18 @@
             <div class="nav-actions">
                 <a class="btn-quiz" href="../quiz.html?lang=ar" title="اختبار التدريب">🎯 Quiz</a>
                 <div class="lang-dropdown" id="langDrop">
-                    <button class="lang-dropdown-btn" onclick="document.getElementById('langDrop').classList.toggle('open')" aria-haspopup="true" aria-label="تغيير اللغة">
+                    <button class="lang-dropdown-btn" aria-haspopup="true" aria-label="تغيير اللغة">
                         <span class="fi fi-sa"></span> AR ▾
                     </button>
                     <div class="lang-dropdown-menu" role="menu">
-                        <a href="../en/questions-001-050.html"  role="menuitem"><span class="fi fi-gb"></span> English</a>
-                        <a href="../de/questions-001-050.html"  role="menuitem"><span class="fi fi-de"></span> Deutsch</a>
-                        <a href="../tr/questions-001-050.html"  role="menuitem"><span class="fi fi-tr"></span> Türkçe</a>
-                        <a href="../ru/questions-001-050.html"  role="menuitem"><span class="fi fi-ru"></span> Русский</a>
-                        <a href="../uk/questions-001-050.html"  role="menuitem"><span class="fi fi-ua"></span> Українська</a>
-                        <a href="../ur/questions-001-050.html"  role="menuitem" style="font-family:'Jameel Noori Nastaleeq',serif;font-size:22.4px;line-height:1.2;"><span class="fi fi-pk"></span> اردو</a>
-                        <a href="../fa/questions-001-050.html"  role="menuitem" style="font-family:'Vazirmatn',serif;font-size:19.2px;line-height:1.2;"><span class="fi fi-ir"></span> فارسی</a>
-                        <a href="../ar/questions-001-050.html" class="active" role="menuitem" style="font-family:'Indopak Nastaleeq',serif;font-size:19.2px;line-height:1.2;"><span class="fi fi-sa"></span> عربي</a>
+                        <a href="../en/questions-001-050.html" lang="en" hreflang="en" role="menuitem"><span class="fi fi-gb"></span> English</a>
+                        <a href="../de/questions-001-050.html" lang="de" hreflang="de" role="menuitem"><span class="fi fi-de"></span> Deutsch</a>
+                        <a href="../tr/questions-001-050.html" lang="tr" hreflang="tr" role="menuitem"><span class="fi fi-tr"></span> Türkçe</a>
+                        <a href="../ru/questions-001-050.html" lang="ru" hreflang="ru" role="menuitem"><span class="fi fi-ru"></span> Русский</a>
+                        <a href="../uk/questions-001-050.html" lang="uk" hreflang="uk" role="menuitem"><span class="fi fi-ua"></span> Українська</a>
+                        <a href="../ur/questions-001-050.html" lang="ur" hreflang="ur" role="menuitem"><span class="fi fi-pk"></span> اردو</a>
+                        <a href="../fa/questions-001-050.html" lang="fa" hreflang="fa" role="menuitem"><span class="fi fi-ir"></span> فارسی</a>
+                        <a href="../ar/questions-001-050.html" lang="ar" hreflang="ar" class="active" role="menuitem"><span class="fi fi-sa"></span> عربي</a>
                     </div>
                 </div>
                 <button class="btn-theme" id="themeToggle" aria-label="تبديل المظهر">🌓</button>
@@ -733,76 +160,6 @@
             <button class="wf-banner-close" id="wfBannerClose" aria-label="إغلاق">×</button>
         </div>
     </div>
-    <style>
-        .wf-banner {
-            background: linear-gradient(135deg, #1d4ed8 0%, #7c3aed 100%);
-            color: #fff;
-            padding: 0.55rem 1.25rem;
-        }
-        [data-bs-theme="dark"] .wf-banner {
-            background: linear-gradient(135deg, #1e3a8a 0%, #6d28d9 100%);
-        }
-        .wf-banner-inner {
-            display: flex;
-            align-items: center;
-            gap: 0.6rem;
-            max-width: 900px;
-            margin: 0 auto;
-            flex-wrap: wrap;
-        }
-        .wf-banner-icon { font-size: 1rem; flex-shrink: 0; }
-        .wf-banner-text { flex: 1 1 auto; font-size: 0.85rem; font-weight: 500; min-width: 12rem; }
-        .wf-banner-cta {
-            background: rgba(255,255,255,0.2);
-            color: #fff;
-            text-decoration: none;
-            font-weight: 700;
-            font-size: 0.82rem;
-            padding: 0.3rem 0.75rem;
-            border-radius: 0.4rem;
-            white-space: nowrap;
-            flex-shrink: 0;
-        }
-        .wf-banner-cta:hover { background: rgba(255,255,255,0.32); }
-        .wf-banner-close {
-            background: rgba(255,255,255,0.18);
-            border: 0;
-            color: #fff;
-            border-radius: 0.4rem;
-            width: 1.6rem;
-            height: 1.6rem;
-            font-size: 0.95rem;
-            line-height: 1;
-            cursor: pointer;
-            flex-shrink: 0;
-        }
-        .wf-banner-close:hover { background: rgba(255,255,255,0.3); }
-        .wf-banner.wf-banner-hidden { display: none; }
-    </style>
-    <script>
-    (function () {
-        var bar = document.getElementById('wfBanner');
-        if (!bar) return;
-        var closeBtn = document.getElementById('wfBannerClose');
-        var dismissed = false;
-        try { dismissed = localStorage.getItem('wfBannerDismissed') === '1'; } catch (e) {}
-        if (dismissed) {
-            bar.classList.add('wf-banner-hidden');
-            return;
-        }
-        closeBtn.addEventListener('click', function () {
-            bar.classList.add('wf-banner-hidden');
-            try { localStorage.setItem('wfBannerDismissed', '1'); } catch (e) {}
-        });
-    })();
-    </script>
-    <script>
-    // Close lang dropdown when clicking outside
-    document.addEventListener('click', function(e) {
-        var d = document.getElementById('langDrop');
-        if (d && !d.contains(e.target)) d.classList.remove('open');
-    });
-    </script>
 
     <main>
         <p><a href="./index.html">العودة إلى الرئيسية ←</a></p>
@@ -817,7 +174,7 @@
                 <optgroup label="الولايات"><option value="./baden-wuerttemberg.html">بادن-فورتمبرغ</option><option value="./bayern.html">بافاريا</option><option value="./berlin.html">برلين</option><option value="./brandenburg.html">براندنبورغ</option><option value="./bremen.html">بريمن</option><option value="./hamburg.html">هامبورغ</option><option value="./hessen.html">هيسن</option><option value="./mecklenburg-vorpommern.html">مكلنبورغ-فوربومرن</option><option value="./niedersachsen.html">سكسونيا السفلى</option><option value="./nordrhein-westfalen.html">شمال الراين-وستفاليا</option><option value="./rheinland-pfalz.html">راينلاند-بفالتس</option><option value="./saarland.html">زارلاند</option><option value="./sachsen.html">ساكسونيا</option><option value="./sachsen-anhalt.html">ساكسونيا-أنهالت</option><option value="./schleswig-holstein.html">شليسفيغ-هولشتاين</option><option value="./thueringen.html">تورينغن</option></optgroup>
             </select>
         </div>
-            <button class="pager-btn" onclick="goRandom()" style="white-space:nowrap;">🎲 سؤال عشوائي</button>
+            <button type="button" class="pager-btn pager-random">🎲 سؤال عشوائي</button>
             <a class="pager-btn" href="./questions-051-100.html" rel="next">الأسئلة 51–100 التالي ←</a>
         </nav>
         <article class="content-card">
@@ -2640,13 +1997,13 @@
                 <optgroup label="الولايات"><option value="./baden-wuerttemberg.html">بادن-فورتمبرغ</option><option value="./bayern.html">بافاريا</option><option value="./berlin.html">برلين</option><option value="./brandenburg.html">براندنبورغ</option><option value="./bremen.html">بريمن</option><option value="./hamburg.html">هامبورغ</option><option value="./hessen.html">هيسن</option><option value="./mecklenburg-vorpommern.html">مكلنبورغ-فوربومرن</option><option value="./niedersachsen.html">سكسونيا السفلى</option><option value="./nordrhein-westfalen.html">شمال الراين-وستفاليا</option><option value="./rheinland-pfalz.html">راينلاند-بفالتس</option><option value="./saarland.html">زارلاند</option><option value="./sachsen.html">ساكسونيا</option><option value="./sachsen-anhalt.html">ساكسونيا-أنهالت</option><option value="./schleswig-holstein.html">شليسفيغ-هولشتاين</option><option value="./thueringen.html">تورينغن</option></optgroup>
             </select>
         </div>
-            <button class="pager-btn" onclick="goRandom()" style="white-space:nowrap;">🎲 سؤال عشوائي</button>
+            <button type="button" class="pager-btn pager-random">🎲 سؤال عشوائي</button>
             <a class="pager-btn" href="./questions-051-100.html" rel="next">الأسئلة 51–100 التالي ←</a>
         </nav>
         
-        <div style="display:flex;flex-wrap:wrap;gap:0.5rem;margin-top:0.75rem;">
+        <div class="page-actions">
             <a class="report-btn" href="https://github.com/abdullahbutt/leben-in-deutschland-test/issues/new?title=Correction%3A%20%D8%A7%D9%84%D8%A3%D8%B3%D8%A6%D9%84%D8%A9%201%E2%80%9350&body=**Page%3A**%20https%3A%2F%2Fleben.wordfeather.com%2Far%2Fquestions-001-050.html%0A%0A**Issue%3A**%0A%0A" target="_blank" rel="noopener">⚠️ الإبلاغ عن خطأ</a>
-            <button class="report-btn" onclick="window.print()" style="cursor:pointer;border:1px solid var(--border);">🖨️ طباعة / حفظ PDF</button>
+            <button type="button" class="report-btn" data-print>🖨️ طباعة / حفظ PDF</button>
         </div>
     </main>
 
@@ -2665,12 +2022,12 @@
                 <a class="btn-foot" href="../privacy.html">الخصوصية والبيانات</a>
             </div>
         </div>
-        <div class="foot-meta">آخر تحديث: 2026-10-28</div>
+        <div class="foot-meta">آخر تحديث: 2026-12-04</div>
     </footer>
 
     <button class="back-to-top" id="backToTop" aria-label="العودة إلى الأعلى" title="العودة إلى الأعلى">↑</button>
 
-    <script defer src="../assets/page.js?v=325dc48cf2"></script>
+    <script defer src="../assets/page.js?v=ecc14fbd09"></script>
 
     <!-- Cloudflare Web Analytics (privacy-friendly, no cookies, GDPR-compliant) -->
     <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "d435b2572b82459cb083e37f7c734b75"}'></script>

@@ -17,6 +17,88 @@
         window.location.href = './' + pick + '.html';
     };
 
+    const LANG = document.documentElement.lang;
+    const tr = table => (table && (table[LANG] !== undefined ? table[LANG] : table.en));
+    const save = (key, value) => { try { localStorage.setItem(key, value); } catch (e) {} };
+
+    // Language dropdown in the nav: open/close on click, close when clicking elsewhere
+    (function () {
+        const drop = document.getElementById('langDrop');
+        if (!drop) return;
+        drop.querySelector('.lang-dropdown-btn').addEventListener('click', () => drop.classList.toggle('open'));
+        document.addEventListener('click', e => { if (!drop.contains(e.target)) drop.classList.remove('open'); });
+    })();
+
+    // Closable top banners: "learn German at wordFeather" (content pages) and "install as app"
+    // (language home page). The inline <head> script already hid dismissed banners via a class
+    // on <html> (no flash); here only the close buttons are wired up.
+    [['wfBannerClose', 'wfBannerDismissed', 'wf-banner-off'],
+     ['installBannerClose', 'leben_install_banner_dismissed', 'install-banner-off']].forEach(([id, key, cls]) => {
+        const btn = document.getElementById(id);
+        if (!btn) return;
+        btn.addEventListener('click', e => {
+            e.stopPropagation();
+            document.documentElement.classList.add(cls);
+            save(key, '1');
+        });
+    });
+
+    // Buttons: random question, print, reset progress
+    document.querySelectorAll('.pager-random').forEach(b => b.addEventListener('click', window.goRandom));
+    document.querySelectorAll('[data-print]').forEach(b => b.addEventListener('click', () => window.print()));
+    document.querySelectorAll('[data-reset-progress]').forEach(b => b.addEventListener('click', () => {
+        if (confirm(b.getAttribute('data-reset-progress'))) {
+            try { localStorage.removeItem('gct_learned'); } catch (e) {}
+            location.reload();
+        }
+    }));
+
+    // Language home page: search all questions (index loaded on first keystroke)
+    (function () {
+        const input = document.getElementById('searchInput');
+        const results = document.getElementById('searchResults');
+        if (!input || !results) return;
+        const searchField = tr(I18N.searchField);
+        let searchData = null;
+
+        const esc = s => String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+        function highlight(text, query) {
+            const i = (text || '').toLowerCase().indexOf(query.toLowerCase());
+            if (!query || i === -1) return esc(text);
+            return esc(text.slice(0, i)) + '<mark class="idx-search-mark">' + esc(text.slice(i, i + query.length)) +
+                '</mark>' + esc(text.slice(i + query.length));
+        }
+        function loadIndex(cb) {
+            if (searchData) { cb(); return; }
+            fetch('../search-index.json')
+                .then(r => r.json())
+                .then(d => { searchData = d; cb(); })
+                .catch(() => { searchData = []; });
+        }
+        function doSearch(q) {
+            const lq = q.toLowerCase();
+            const has = v => v && v.toLowerCase().includes(lq);
+            const matches = searchData.filter(item => has(item.de) || has(item[searchField || 'en'])).slice(0, 10);
+            results.innerHTML = matches.length
+                ? matches.map(item =>
+                    '<a class="idx-search-result" href="' + esc('./' + item.slug + '.html#q-' + item.id) + '">' +
+                    '<div class="idx-search-result-num">' + esc(tr(I18N.questionWord)) + item.id + '</div>' +
+                    '<div class="idx-search-result-text">' + highlight(searchField ? (item[searchField] || item.de) : item.de, q) + '</div>' +
+                    '</a>').join('')
+                : '<div class="idx-search-empty">' + esc(tr(I18N.noResults)) + '</div>';
+            results.classList.add('visible');
+        }
+
+        input.addEventListener('input', function () {
+            const q = this.value.trim();
+            if (q.length < 2) { results.classList.remove('visible'); return; }
+            loadIndex(() => doSearch(q));
+        });
+        document.addEventListener('click', e => {
+            if (!input.contains(e.target) && !results.contains(e.target)) results.classList.remove('visible');
+        });
+    })();
+
     // Progress tracker — mark questions as learned
     (function () {
         const KEY = 'gct_learned';
@@ -70,12 +152,21 @@
         });
     })();
 
-    // Index page: per-state and total state-question progress (stored ids are "<slug>-<n>")
+    // Index page: general (1-300) and state-question progress, plus per-state "n/10" badges
+    // (general ids are plain numbers, state ids are "<slug>-<n>")
     (function () {
         const fill = document.getElementById('ptStateFill');
         if (!fill) return;
         let learned = [];
         try { learned = JSON.parse(localStorage.getItem('gct_learned') || '[]'); } catch (e) {}
+        if (!Array.isArray(learned)) learned = [];
+        const setBar = (prefix, n, max) => {
+            const pct = Math.min(100, Math.round(n / max * 100));
+            document.getElementById(prefix + 'Count').textContent = n;
+            document.getElementById(prefix + 'Pct').textContent = pct + '%';
+            document.getElementById(prefix + 'Fill').style.width = pct + '%';
+        };
+        setBar('pt', learned.filter(v => typeof v === 'number' && v >= 1 && v <= 300).length, 300);
         const ids = new Set(Array.isArray(learned) ? learned.filter(v => typeof v === 'string') : []);
         let total = 0;
         document.querySelectorAll('[data-count-for]').forEach(el => {
@@ -86,10 +177,7 @@
             el.textContent = n ? n + '/10' : '';
             el.classList.toggle('done', n === 10);
         });
-        const pct = Math.min(100, Math.round(total / 160 * 100));
-        document.getElementById('ptStateCount').textContent = total;
-        document.getElementById('ptStatePct').textContent = pct + '%';
-        fill.style.width = pct + '%';
+        setBar('ptState', total, 160);
     })();
 
     // Theme already applied by inline script in <head> — this handles the toggle click

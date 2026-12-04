@@ -12,6 +12,7 @@ exclude:
   - strings.js
   - languages.js
   - page.template.js
+  - site.template.css
   - sw.template.js
   - package.json
   - package-lock.json

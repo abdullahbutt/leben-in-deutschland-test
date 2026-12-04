@@ -23,6 +23,7 @@ const PRECACHE_URLS = [
   './quiz.html',
   './quiz-data.json',
   './assets/page.js?v=__SHARED_JS_HASH__',
+  './assets/site.css?v=__SHARED_CSS_HASH__',
   './privacy.html',
   './sitemap.xml',
   './robots.txt',

@@ -605,10 +605,44 @@ const SHARED_JS = fs.readFileSync(path.join(ROOT, 'page.template.js'), 'utf8')
         mark: Object.fromEntries(buildLangs().map(c => [c, t('markLabel', c)])),
         // question heading word of every language ("Question 5", "Frage 5", ...)
         questionWords: ['Question', ...buildLangs().map(c => t('questionWord', c).trim())].filter((w, i, a) => a.indexOf(w) === i),
+        // home-page search
+        questionWord: Object.fromEntries(buildLangs().map(c => [c, t('questionWord', c)])),
+        noResults: Object.fromEntries(buildLangs().map(c => [c, t('noResults', c)])),
+        searchField: Object.fromEntries(buildLangs().map(c => [c, LANGS[c].searchField || null])),
     }));
-const SHARED_JS_HASH = require('crypto').createHash('sha1').update(SHARED_JS).digest('hex').slice(0, 10);
+const contentHash = text => require('crypto').createHash('sha1').update(text).digest('hex').slice(0, 10);
+const SHARED_JS_HASH = contentHash(SHARED_JS);
 fs.mkdirSync(path.join(ROOT, 'assets'), { recursive: true });
 fs.writeFileSync(path.join(ROOT, 'assets', 'page.js'), SHARED_JS);
+
+// ---------- Shared stylesheet ----------
+// All page CSS lives in site.template.css; only the per-language font rules (from the
+// language registry) are generated and appended here. Same ?v= hash scheme as page.js.
+function langFontCss() {
+    return buildLangs().filter(c => LANGS[c].font).map(c => {
+        const f = LANGS[c].font;
+        const sel = `html[lang="${c}"]`;
+        const menuPx = Math.round(parseFloat(f.menuSize) * 16 * 10) / 10;
+        return `/* ${LANGS[c].name} (${c}) */
+@font-face {
+    font-family: '${f.family}';
+    src: url('../fonts/${f.file}') format('woff2');
+    font-weight: ${f.weight || 'normal'};
+    font-style: normal;
+    font-display: swap;
+}
+${f.comment.replace(/^ {4}/gm, '')}${sel} { font-size: ${f.rootSize}; }
+${sel} body { font-family: '${f.family}', serif; line-height: ${f.lineHeight}; }
+${sel} table td, ${sel} table th { font-family: '${f.family}', serif; }
+${sel} .state-intro { line-height: 2.1; }
+.lang-dropdown-menu a[lang="${c}"] { font-family: '${f.family}', serif; font-size: ${menuPx}px; line-height: 1.2; }`;
+    }).join('\n\n');
+}
+const SHARED_CSS = fs.readFileSync(path.join(ROOT, 'site.template.css'), 'utf8')
+    .replace(/\r\n/g, '\n')
+    .replace('/*__LANG_FONTS__*/', () => '/* ---------- Per-language fonts (generated from languages.js) ---------- */\n' + langFontCss());
+const SHARED_CSS_HASH = contentHash(SHARED_CSS);
+fs.writeFileSync(path.join(ROOT, 'assets', 'site.css'), SHARED_CSS);
 
 // ---------- Navigation pager ----------
 function renderNavPager({ lang, slug }) {
@@ -637,7 +671,7 @@ function renderNavPager({ lang, slug }) {
         return `
         <nav class="nav-pager nav-pager--jump-only" aria-label="${(A11Y[lang] || A11Y.en).jump}">
             ${jumpSelect}
-            <button class="pager-btn" onclick="goRandom()" style="white-space:nowrap;">${escapeHtml(ui.randomBtn)}</button>
+            <button type="button" class="pager-btn pager-random">${escapeHtml(ui.randomBtn)}</button>
         </nav>`;
     }
 
@@ -658,7 +692,7 @@ function renderNavPager({ lang, slug }) {
         <nav class="nav-pager" aria-label="${(A11Y[lang] || A11Y.en).pager}">
             ${prevBtn}
             ${jumpSelect}
-            <button class="pager-btn" onclick="goRandom()" style="white-space:nowrap;">${escapeHtml(ui.randomBtn)}</button>
+            <button type="button" class="pager-btn pager-random">${escapeHtml(ui.randomBtn)}</button>
             ${nextBtn}
         </nav>`;
 }
@@ -1097,7 +1131,7 @@ function renderPwaBar(lang) {
     const ui = UI[lang] || UI.en;
     const dir = LANGS[lang].dir;
     return `
-    <div id="installBanner" class="install-banner-wrap" style="display:none;" dir="${dir}">
+    <div id="installBanner" class="install-banner-wrap" dir="${dir}">
         <div class="container">
             <div class="install-banner">
                 <div class="install-banner-bar">
@@ -1123,57 +1157,7 @@ function renderPwaBar(lang) {
                 </div>
             </div>
         </div>
-    </div>
-    <style>
-        .install-banner-wrap { background: linear-gradient(135deg, #1d4ed8 0%, #7c3aed 100%); color: #fff; }
-        .install-banner { position: relative; padding: .5rem 2.2rem .5rem .25rem; }
-        .install-banner-bar { display: flex; align-items: center; gap: .5rem; width: 100%; padding: .2rem .25rem; font-size: .85rem; }
-        .install-banner-icon { font-size: 1.1rem; line-height: 1; }
-        .install-banner-text { font-weight: 600; flex: 1; }
-        .install-banner-close {
-            position: absolute;
-            ${dir === 'rtl' ? 'left' : 'right'}: .35rem;
-            top: .35rem;
-            background: none;
-            border: none;
-            color: #fff;
-            opacity: .7;
-            font-size: 1rem;
-            line-height: 1;
-            cursor: pointer;
-            padding: .2rem .4rem;
-        }
-        .install-banner-close:hover { opacity: 1; }
-        .install-banner-panel { padding-top: .5rem; }
-        .install-banner-card {
-            background: rgba(255,255,255,.15);
-            border-radius: .6rem;
-            padding: .5rem .7rem;
-            font-size: .78rem;
-            line-height: 1.4;
-            height: 100%;
-            text-align: ${dir === 'rtl' ? 'right' : 'left'};
-        }
-        .install-banner-card-title { font-weight: 700; margin-bottom: .15rem; }
-    </style>
-    <script>
-    (function () {
-        var KEY = 'leben_install_banner_dismissed';
-        var banner = document.getElementById('installBanner');
-        if (!banner) return;
-        var isStandalone = (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches) || window.navigator.standalone === true;
-        var dismissed = false;
-        try { dismissed = localStorage.getItem(KEY) === '1'; } catch (e) {}
-        if (isStandalone || dismissed) return;
-        banner.style.display = 'block';
-        var closeBtn = document.getElementById('installBannerClose');
-        closeBtn.addEventListener('click', function (e) {
-            e.stopPropagation();
-            try { localStorage.setItem(KEY, '1'); } catch (e2) {}
-            banner.style.display = 'none';
-        });
-    })();
-    </script>`;
+    </div>`;
 }
 
 // ---------- Closable "Learn Deutsch at wordFeather" top banner ----------
@@ -1190,102 +1174,16 @@ function renderWordfeatherBanner(lang) {
             <a class="wf-banner-cta" href="${WORDFEATHER_URL}" target="_blank" rel="noopener">${escapeHtml(ui.wfBannerCta)}</a>
             <button class="wf-banner-close" id="wfBannerClose" aria-label="${escapeHtml(ui.pwaClose)}">×</button>
         </div>
-    </div>
-    <style>
-        .wf-banner {
-            background: linear-gradient(135deg, #1d4ed8 0%, #7c3aed 100%);
-            color: #fff;
-            padding: 0.55rem 1.25rem;
-        }
-        [data-bs-theme="dark"] .wf-banner {
-            background: linear-gradient(135deg, #1e3a8a 0%, #6d28d9 100%);
-        }
-        .wf-banner-inner {
-            display: flex;
-            align-items: center;
-            gap: 0.6rem;
-            max-width: 900px;
-            margin: 0 auto;
-            flex-wrap: wrap;
-        }
-        .wf-banner-icon { font-size: 1rem; flex-shrink: 0; }
-        .wf-banner-text { flex: 1 1 auto; font-size: 0.85rem; font-weight: 500; min-width: 12rem; }
-        .wf-banner-cta {
-            background: rgba(255,255,255,0.2);
-            color: #fff;
-            text-decoration: none;
-            font-weight: 700;
-            font-size: 0.82rem;
-            padding: 0.3rem 0.75rem;
-            border-radius: 0.4rem;
-            white-space: nowrap;
-            flex-shrink: 0;
-        }
-        .wf-banner-cta:hover { background: rgba(255,255,255,0.32); }
-        .wf-banner-close {
-            background: rgba(255,255,255,0.18);
-            border: 0;
-            color: #fff;
-            border-radius: 0.4rem;
-            width: 1.6rem;
-            height: 1.6rem;
-            font-size: 0.95rem;
-            line-height: 1;
-            cursor: pointer;
-            flex-shrink: 0;
-        }
-        .wf-banner-close:hover { background: rgba(255,255,255,0.3); }
-        .wf-banner.wf-banner-hidden { display: none; }
-    </style>
-    <script>
-    (function () {
-        var bar = document.getElementById('wfBanner');
-        if (!bar) return;
-        var closeBtn = document.getElementById('wfBannerClose');
-        var dismissed = false;
-        try { dismissed = localStorage.getItem('wfBannerDismissed') === '1'; } catch (e) {}
-        if (dismissed) {
-            bar.classList.add('wf-banner-hidden');
-            return;
-        }
-        closeBtn.addEventListener('click', function () {
-            bar.classList.add('wf-banner-hidden');
-            try { localStorage.setItem('wfBannerDismissed', '1'); } catch (e) {}
-        });
-    })();
-    </script>`;
+    </div>`;
 }
 
 // ---------- HTML template ----------
-function fontStyleBlock(lang) {
-    const f = LANGS[lang].font;
-    if (!f) return '';
-    return `<style>
-    @font-face {
-        font-family: '${f.family}';
-        src: url('../fonts/${f.file}') format('woff2');
-        font-weight: ${f.weight || 'normal'};
-        font-style: normal;
-        font-display: swap;
-    }
-${f.comment}    html { font-size: ${f.rootSize}; }
-    </style>`;
-}
-
-function bodyFontCss(lang) {
-    const f = LANGS[lang].font;
-    return f
-        ? `font-family: '${f.family}', serif; line-height: ${f.lineHeight};`
-        : `font-family: 'Inter', system-ui, -apple-system, sans-serif; line-height: 1.7;`;
-}
 
 function renderPage({ lang, title, bodyHtml, slug }) {
     const ui = UI[lang] || UI.en;
     const dir = LANGS[lang].dir;
 
     // Local self-hosted fonts — served from /fonts/ at site root (pages sit in /<lang>/).
-    const urduFont = fontStyleBlock(lang);
-    const bodyFont = bodyFontCss(lang);
 
     const html = `<!DOCTYPE html>
 <html lang="${lang}" dir="${dir}">
@@ -1391,586 +1289,22 @@ function renderPage({ lang, title, bodyHtml, slug }) {
     ${buildFaqSchema(bodyHtml, lang)}
 
     <script>
-        // Anti-flash: apply saved theme before any paint happens
+        // Before first paint: apply the saved theme and hide banners the visitor dismissed (no flash)
         (function () {
+            var d = document.documentElement;
             try {
                 var t = localStorage.getItem('theme');
-                if (t === 'dark' || t === 'light') {
-                    document.documentElement.setAttribute('data-bs-theme', t);
-                }
+                if (t === 'dark' || t === 'light') d.setAttribute('data-bs-theme', t);
+                if (localStorage.getItem('wfBannerDismissed') === '1') d.classList.add('wf-banner-off');
+                if (localStorage.getItem('leben_install_banner_dismissed') === '1' || navigator.standalone === true ||
+                    (window.matchMedia && matchMedia('(display-mode: standalone)').matches)) d.classList.add('install-banner-off');
             } catch (e) {}
         })();
     </script>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/flag-icons@7.2.3/css/flag-icons.min.css" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
-    ${urduFont}
-    <style>
-        :root {
-            --page-bg: #f5f7fb;
-            --page-text: #1f2937;
-            --muted-text: #475569;
-            --card-bg: #ffffff;
-            --card-shadow: 0 0.5rem 1.5rem rgba(15, 23, 42, 0.08);
-            --primary: #1d4ed8;
-            --primary-hover: #1e40af;
-            --primary-solid: #1d4ed8;
-            --primary-solid-hover: #1e40af;
-            --border: #e5e7eb;
-            --table-stripe: #f8fafc;
-            --table-hover: #eaf3ff;
-        }
-        [data-bs-theme="dark"] {
-            --page-bg: #0b1121;
-            --page-text: #e2e8f0;
-            --muted-text: #94a3b8;
-            --card-bg: #111827;
-            --card-shadow: 0 0.5rem 1.5rem rgba(0, 0, 0, 0.45);
-            --primary: #3b82f6;
-            --primary-hover: #2563eb;
-            /* filled controls carry white text: needs a darker blue than the link colour (>= 4.5:1) */
-            --primary-solid: #2563eb;
-            --primary-solid-hover: #1d4ed8;
-            --border: #1f2937;
-            --table-stripe: #172033;
-            --table-hover: #1f2a44;
-        }
-        body {
-            background: var(--page-bg);
-            color: var(--page-text);
-            ${bodyFont}
-        }
-        .site-nav {
-            background: var(--card-bg);
-            border-bottom: 1px solid var(--border);
-            padding: 0.75rem 1rem;
-            position: sticky;
-            top: 0;
-            z-index: 1030;
-        }
-        .site-nav .brand {
-            font-weight: 800;
-            color: var(--page-text);
-            text-decoration: none;
-            min-width: 0;
-            hyphens: auto;
-            overflow-wrap: anywhere;
-        }
-        .nav-actions { display: flex; gap: 0.5rem; align-items: center; flex-shrink: 0; }
-        @media (max-width: 400px) {
-            .site-nav { padding: 0.6rem 0.6rem; }
-            .site-nav .brand { font-size: 0.95rem; }
-            .nav-actions { gap: 0.35rem; }
-            .nav-actions .btn-quiz, .nav-actions .btn-theme { padding: 0.3rem 0.6rem; }
-        }
-        .lang-dropdown {
-            position: relative;
-            display: inline-block;
-        }
-        .lang-dropdown-btn {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.35rem;
-            background: var(--card-bg);
-            border: 1.5px solid var(--border);
-            border-radius: 999px;
-            padding: 0.28rem 0.75rem;
-            font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
-            font-size: 0.82rem;
-            font-weight: 600;
-            color: var(--text);
-            cursor: pointer;
-            white-space: nowrap;
-            transition: border-color 0.15s;
-        }
-        .lang-dropdown-btn:hover { border-color: var(--primary); }
-        .lang-dropdown-menu {
-            display: none;
-            position: absolute;
-            right: 0;
-            top: calc(100% + 6px);
-            background: var(--card-bg);
-            border: 1.5px solid var(--border);
-            border-radius: 0.6rem;
-            min-width: 160px;
-            box-shadow: 0 4px 16px rgba(0,0,0,0.12);
-            z-index: 999;
-            overflow-x: hidden;
-            overflow-y: auto;
-            max-height: 70vh;
-        }
-        /* RTL pages: the dropdown sits at the left edge, so open the menu rightwards (else it overflows the screen) */
-        :root[dir="rtl"] .lang-dropdown-menu { right: auto; left: 0; }
-        .lang-dropdown-menu a {
-            display: flex;
-            align-items: center;
-            gap: 8px;
-            padding: 0 14.4px;
-            height: 41.6px;
-            box-sizing: border-box;
-            font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
-            font-size: 13.6px;
-            font-weight: 500;
-            color: var(--text);
-            text-decoration: none;
-            transition: background 0.1s;
-        }
-        .lang-dropdown-menu a .fi { font-size: 13.6px; flex-shrink: 0; }
-        .lang-dropdown-menu a:hover { background: color-mix(in srgb,var(--primary) 8%,var(--card-bg)); }
-        .lang-dropdown-menu a.active {
-            background: color-mix(in srgb,var(--primary) 12%,var(--card-bg));
-            color: var(--primary);
-            font-weight: 700;
-        }
-        .lang-dropdown.open .lang-dropdown-menu { display: block; }
-        .nav-actions .btn-lang, .nav-actions .btn-theme {
-            background: transparent;
-            border: 1px solid var(--border);
-            color: var(--page-text);
-            border-radius: 999px;
-            padding: 0.35rem 0.9rem;
-            font-size: 0.875rem;
-            text-decoration: none;
-            cursor: pointer;
-        }
-        .nav-actions .btn-lang:hover, .nav-actions .btn-theme:hover {
-            background: var(--primary-solid);
-            color: #fff;
-            border-color: var(--primary-solid);
-        }
-        /* Quiz button — solid accent so it stands out from the other nav items */
-        .nav-actions .btn-quiz {
-            background: var(--primary-solid);
-            color: #fff;
-            border: 1px solid var(--primary-solid);
-            border-radius: 999px;
-            padding: 0.35rem 0.9rem;
-            font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
-            font-size: 0.875rem;
-            font-weight: 700;
-            text-decoration: none;
-            cursor: pointer;
-            white-space: nowrap;
-        }
-        .nav-actions .btn-quiz:hover {
-            background: var(--primary-solid-hover);
-            border-color: var(--primary-solid-hover);
-            color: #fff;
-        }
-        main {
-            max-width: 960px;
-            margin: 2rem auto;
-            padding: 0 1rem;
-            overflow-wrap: break-word; /* long German terms like Ministerpräsident/in must not widen the page */
-        }
-        .content-card {
-            background: var(--card-bg);
-            border: 1px solid var(--border);
-            border-radius: 1rem;
-            box-shadow: var(--card-shadow);
-            padding: clamp(1.25rem, 3vw, 2.5rem);
-        }
-        .content-card img {
-            max-width: 100%;
-            height: auto;
-            display: block;
-            margin: 1rem auto;
-            border-radius: 0.5rem;
-            border: 1px solid var(--border);
-        }
-        h1, h2, h3, h4 {
-            color: var(--page-text);
-            font-weight: 700;
-        }
-        h1 { margin-bottom: 1.25rem; }
-        h2 { margin-top: 2rem; margin-bottom: 1rem; }
-        .table-wrap {
-            overflow-x: auto;
-            -webkit-overflow-scrolling: touch;
-            margin: 1rem 0 1.5rem;
-            border: 1px solid var(--border);
-            border-radius: 0.5rem;
-            background: var(--card-bg);
-        }
-        .table-wrap table {
-            margin: 0;
-            border: 0;
-        }
-        table {
-            width: 100%;
-            border-collapse: collapse;
-            margin: 1rem 0 1.5rem;
-            background: var(--card-bg);
-            table-layout: auto;
-        }
-        table th, table td {
-            padding: 0.75rem 1rem;
-            border: 1px solid var(--border);
-            vertical-align: top;
-            overflow-wrap: anywhere;
-            word-break: normal;
-            hyphens: auto;
-            min-width: 0;
-        }
-        table th {
-            background: var(--primary-solid);
-            color: #fff;
-            text-align: ${dir === 'rtl' ? 'right' : 'left'};
-            white-space: nowrap;
-        }
-        table tr:nth-child(even) td { background: var(--table-stripe); }
-        table tr:hover td { background: var(--table-hover); }
-
-        /* On Urdu (RTL) pages, column 1 = ✅/○ (center),
-           column 2 = German text (must stay LTR + left-aligned),
-           column 3 = Urdu text (RTL, right-aligned via page direction).
-           Without this fix, dir="rtl" on <html> makes the German column
-           also right-aligned, which looks broken. */
-        [dir="rtl"] table td:nth-child(2),
-        [dir="rtl"] table th:nth-child(2) {
-            direction: ltr;
-            text-align: left;
-        }
-        [dir="rtl"] table td:nth-child(1),
-        [dir="rtl"] table th:nth-child(1) {
-            text-align: center;
-        }
-        /* Ensure all table cells on Urdu/Arabic pages use the Nastaleeq font,
-           not a Bootstrap-overridden fallback */
-        [dir="rtl"] table td,
-        [dir="rtl"] table th {
-            font-family: ${LANGS[lang].font ? `'${LANGS[lang].font.family}'` : 'inherit'}, serif;
-        }
-        [dir="rtl"] table td:nth-child(2),
-        [dir="rtl"] table th:nth-child(2) {
-            font-family: 'Inter', system-ui, sans-serif;
-        }
-
-        @media (max-width: 720px) {
-            .table-wrap table {
-                min-width: 540px;
-            }
-            table th, table td {
-                padding: 0.6rem 0.75rem;
-                font-size: 0.92rem;
-            }
-        }
-        code {
-            background: var(--table-stripe);
-            padding: 0.15rem 0.4rem;
-            border-radius: 0.25rem;
-            color: var(--primary);
-        }
-        a { color: var(--primary); }
-        a:hover { color: var(--primary-hover); }
-        blockquote {
-            border-${dir === 'rtl' ? 'right' : 'left'}: 4px solid var(--primary);
-            margin: 1rem 0;
-            padding: 0.5rem 1rem;
-            background: var(--table-stripe);
-            color: var(--muted-text);
-        }
-        footer {
-            margin-top: 3rem;
-            padding: 1.75rem 1rem 1.5rem;
-            background: var(--card-bg);
-            border-top: 1px solid var(--border);
-            color: var(--muted-text);
-            font-size: 0.9rem;
-        }
-        footer .foot-row {
-            max-width: 960px;
-            margin: 0 auto;
-            padding: 0 1rem;
-            display: flex;
-            flex-wrap: wrap;
-            gap: 1rem;
-            align-items: center;
-            justify-content: space-between;
-        }
-        footer .foot-brand .title {
-            font-weight: 600;
-            color: var(--page-text);
-            margin-bottom: 0.15rem;
-        }
-        footer .foot-brand .sub {
-            font-size: 0.85rem;
-        }
-        footer .foot-links {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 0.5rem;
-            justify-content: center;
-        }
-        footer .btn-foot {
-            display: inline-block;
-            padding: 0.35rem 0.85rem;
-            border-radius: 0.4rem;
-            border: 1px solid var(--border);
-            color: var(--muted-text);
-            text-decoration: none;
-            font-size: 0.85rem;
-            background: transparent;
-        }
-        footer .btn-foot:hover {
-            background: var(--primary-solid);
-            color: #fff;
-            border-color: var(--primary-solid);
-        }
-        footer .btn-foot.foot-highlight {
-            background: linear-gradient(135deg, #f59e0b 0%, #ea580c 100%);
-            color: #fff;
-            border-color: transparent;
-            font-weight: 700;
-            padding: 0.4rem 1rem;
-            box-shadow: 0 2px 10px rgba(234,88,12,0.35);
-        }
-        footer .btn-foot.foot-highlight:hover {
-            background: linear-gradient(135deg, #ea580c 0%, #c2410c 100%);
-            transform: translateY(-1px);
-        }
-        footer .btn-foot.foot-wordfeather {
-            background: linear-gradient(135deg, #1d4ed8 0%, #7c3aed 100%);
-            color: #fff;
-            border-color: transparent;
-            font-weight: 700;
-            padding: 0.4rem 1rem;
-        }
-        footer .btn-foot.foot-wordfeather:hover {
-            background: linear-gradient(135deg, #7c3aed 0%, #1d4ed8 100%);
-            transform: translateY(-1px);
-        }
-        footer .foot-meta {
-            max-width: 960px;
-            margin: 1rem auto 0;
-            padding: 0 1rem;
-            text-align: center;
-            font-size: 0.8rem;
-            color: var(--muted-text);
-        }
-        @media (max-width: 600px) {
-            footer .foot-row { flex-direction: column; text-align: center; gap: 0.75rem; }
-            footer .foot-links { justify-content: center; }
-        }
-        footer a { text-decoration: none; }
-        .nav-pager {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 0.6rem;
-            align-items: center;
-            justify-content: space-between;
-            margin: 1.25rem 0;
-            padding: 0.85rem 1rem;
-            background: var(--card-bg);
-            border: 1px solid var(--border);
-            border-radius: 0.65rem;
-        }
-        .nav-pager .pager-btn {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.4rem;
-            padding: 0.5rem 0.9rem;
-            background: transparent;
-            color: var(--page-text);
-            border: 1px solid var(--border);
-            border-radius: 0.45rem;
-            text-decoration: none;
-            font-size: 0.9rem;
-            font-weight: 500;
-            transition: background 0.15s ease, border-color 0.15s ease;
-        }
-        .nav-pager .pager-btn:hover:not(.disabled) {
-            background: var(--primary-solid);
-            color: #fff;
-            border-color: var(--primary-solid);
-        }
-        .nav-pager .pager-btn.disabled {
-            opacity: 0.4;
-            pointer-events: none;
-            cursor: not-allowed;
-        }
-        .nav-pager .pager-jump {
-            flex: 1 1 200px;
-            min-width: 0;
-        }
-        .nav-pager--jump-only .pager-jump {
-            flex: 1 1 auto;
-            width: 100%;
-        }
-        .nav-pager .pager-jump select {
-            width: 100%;
-            padding: 0.5rem 0.75rem;
-            background: var(--card-bg);
-            color: var(--page-text);
-            border: 1px solid var(--border);
-            border-radius: 0.45rem;
-            font-size: 0.9rem;
-            font-family: inherit;
-            cursor: pointer;
-        }
-        .nav-pager .pager-jump select:focus {
-            outline: 2px solid var(--primary);
-            outline-offset: 1px;
-        }
-        @media (max-width: 600px) {
-            .nav-pager { gap: 0.5rem; }
-            .nav-pager .pager-btn { font-size: 0.85rem; padding: 0.45rem 0.7rem; }
-        }
-        /* ── Progress tracker ────────────────────────────── */
-        .mark-learned-btn {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.35rem;
-            margin: 0.5rem 0 1.25rem;
-            padding: 0.35rem 0.85rem;
-            font-size: 0.82rem;
-            font-weight: 600;
-            border-radius: 999px;
-            border: 1.5px solid var(--border);
-            background: transparent;
-            color: var(--muted-text);
-            cursor: pointer;
-            transition: all 0.15s ease;
-            font-family: inherit;
-        }
-        .mark-learned-btn:hover {
-            border-color: var(--primary);
-            color: var(--primary);
-        }
-        .mark-learned-btn.learned {
-            background: #059669;
-            border-color: #059669;
-            color: #fff;
-        }
-        .mark-learned-btn.learned:hover {
-            background: #047857;
-            border-color: #047857;
-        }
-        /* Progress bar on index page */
-        .progress-tracker {
-            background: var(--card-bg);
-            border: 1px solid var(--border);
-            border-radius: 0.75rem;
-            padding: 1rem 1.25rem;
-            margin-bottom: 1.5rem;
-        }
-        .progress-tracker .pt-header {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            font-size: 0.9rem;
-            font-weight: 600;
-            margin-bottom: 0.6rem;
-            color: var(--page-text);
-        }
-        .progress-tracker .pt-pct {
-            color: var(--primary);
-            font-size: 0.95rem;
-        }
-        .progress-tracker .pt-bar-bg {
-            background: var(--border);
-            border-radius: 999px;
-            height: 10px;
-            overflow: hidden;
-            margin-bottom: 0.6rem;
-        }
-        .progress-tracker .pt-bar-fill {
-            height: 100%;
-            background: #059669;
-            border-radius: 999px;
-            transition: width 0.4s ease;
-            min-width: 0;
-        }
-        .progress-tracker .pt-reset {
-            font-size: 0.78rem;
-            color: var(--muted-text);
-            background: none;
-            border: none;
-            cursor: pointer;
-            padding: 0;
-            text-decoration: underline;
-        }
-        .progress-tracker .pt-reset:hover { color: var(--primary); }
-        .back-to-top {
-            position: fixed;
-            bottom: 1.5rem;
-            ${dir === 'rtl' ? 'left' : 'right'}: 1.5rem;
-            width: 3.25rem;
-            height: 3.25rem;
-            border-radius: 50%;
-            background: var(--primary-solid);
-            color: #fff;
-            border: 2px solid var(--card-bg);
-            font-size: 1.5rem;
-            font-weight: 700;
-            box-shadow: 0 0.5rem 1.25rem rgba(0, 0, 0, 0.35);
-            cursor: pointer;
-            opacity: 0;
-            pointer-events: none;
-            transform: translateY(0.5rem);
-            transition: opacity 0.2s ease, transform 0.2s ease, background 0.2s ease;
-            z-index: 1050;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            line-height: 1;
-        }
-        .back-to-top.visible {
-            opacity: 1;
-            pointer-events: auto;
-            transform: translateY(0);
-        }
-        .back-to-top:hover { background: var(--primary-hover); }
-
-        /* Feature 9 — Report error button */
-        .report-btn {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.4rem;
-            margin-top: 2rem;
-            padding: 0.45rem 0.9rem;
-            font-size: 0.85rem;
-            color: var(--muted-text);
-            border: 1px solid var(--border);
-            border-radius: 0.4rem;
-            text-decoration: none;
-            background: transparent;
-        }
-        .report-btn:hover {
-            color: #dc2626;
-            border-color: #dc2626;
-        }
-
-        /* Feature 8 — Print / Save as PDF styles */
-        @media print {
-            /* always print with the light palette, even if the reader is in dark mode */
-            :root, html[data-bs-theme="dark"] {
-                --page-bg: #fff; --page-text: #000; --muted-text: #475569;
-                --card-bg: #fff; --card-shadow: none; --border: #e5e7eb;
-                --table-stripe: #f8fafc; --table-hover: #fff;
-                --primary: #1d4ed8; --primary-hover: #1e40af;
-                --primary-solid: #1d4ed8; --primary-solid-hover: #1e40af;
-            }
-            .site-nav, .nav-pager, .back-to-top, footer,
-            .report-btn, .mark-learned-btn, .progress-tracker,
-            .wf-banner, #installBanner, .install-banner-wrap,
-            #updateBanner, #installHint, #pwaBar { display: none !important; }
-            body { background: #fff; color: #000; font-size: 11pt; }
-            .content-card {
-                box-shadow: none;
-                border: none;
-                padding: 0;
-            }
-            main { max-width: 100%; margin: 0; padding: 0; }
-            table th { background: #1d4ed8 !important; color: #fff !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
-            table tr:nth-child(even) td { background: #f8fafc !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
-            a { color: #000; text-decoration: none; }
-            a[href]::after { content: ''; } /* suppress URL printing */
-            h1, h2, h3 { page-break-after: avoid; }
-            table { page-break-inside: avoid; }
-            .table-wrap { overflow: visible; }
-        }
-    </style>
+    <link href="../assets/site.css?v=${SHARED_CSS_HASH}" rel="stylesheet">
 </head>
 <body>
     <nav class="site-nav">
@@ -1979,11 +1313,11 @@ function renderPage({ lang, title, bodyHtml, slug }) {
             <div class="nav-actions">
                 <a class="btn-quiz" href="../quiz.html?lang=${lang}" title="${(A11Y[lang] || A11Y.en).quiz}">🎯 Quiz</a>
                 <div class="lang-dropdown" id="langDrop">
-                    <button class="lang-dropdown-btn" onclick="document.getElementById('langDrop').classList.toggle('open')" aria-haspopup="true" aria-label="${escapeHtml(ui.pickerHint)}">
+                    <button class="lang-dropdown-btn" aria-haspopup="true" aria-label="${escapeHtml(ui.pickerHint)}">
                         <span class="fi fi-${LANGS[lang].flag}"></span> ${LANGS[lang].short} ▾
                     </button>
                     <div class="lang-dropdown-menu" role="menu">
-                        ${enabledLangs().map(c => { const L = LANGS[c]; const st = L.font ? ` style="font-family:'${L.font.family}',serif;font-size:${Math.round(parseFloat(L.font.menuSize) * 16 * 10) / 10}px;line-height:1.2;"` : ''; return `<a href="../${c}/${slug}.html" ${lang === c ? 'class="active"' : ''} role="menuitem"${st}><span class="fi fi-${L.flag}"></span> ${L.name}</a>`; }).join('\n                        ')}
+                        ${enabledLangs().map(c => { const L = LANGS[c]; return `<a href="../${c}/${slug}.html" lang="${c}" hreflang="${c}"${lang === c ? ' class="active"' : ''} role="menuitem"><span class="fi fi-${L.flag}"></span> ${L.name}</a>`; }).join('\n                        ')}
                     </div>
                 </div>
                 <button class="btn-theme" id="themeToggle" aria-label="${(A11Y[lang] || A11Y.en).theme}">🌓</button>
@@ -1991,13 +1325,6 @@ function renderPage({ lang, title, bodyHtml, slug }) {
         </div>
     </nav>
     ${slug === 'index' ? renderPwaBar(lang) : renderWordfeatherBanner(lang)}
-    <script>
-    // Close lang dropdown when clicking outside
-    document.addEventListener('click', function(e) {
-        var d = document.getElementById('langDrop');
-        if (d && !d.contains(e.target)) d.classList.remove('open');
-    });
-    </script>
 
     <main>
         <p><a href="${slug === 'index' ? '../index.html?stay' : './index.html'}">${escapeHtml(slug === 'index' ? ui.changeLang : ui.back)}</a></p>
@@ -2007,9 +1334,9 @@ function renderPage({ lang, title, bodyHtml, slug }) {
         </article>
         ${renderNavPager({ lang, slug })}
         ${slug !== 'index' ? `
-        <div style="display:flex;flex-wrap:wrap;gap:0.5rem;margin-top:0.75rem;">
+        <div class="page-actions">
             <a class="report-btn" href="${GITHUB_URL}/issues/new?title=${encodeURIComponent(`Correction: ${title}`)}&body=${encodeURIComponent(`**Page:** ${SITE_BASE_URL}/${lang}/${slug}.html\n\n**Issue:**\n\n`)}" target="_blank" rel="noopener">${escapeHtml(ui.reportBtn)}</a>
-            <button class="report-btn" onclick="window.print()" style="cursor:pointer;border:1px solid var(--border);">${escapeHtml(ui.printBtn)}</button>
+            <button type="button" class="report-btn" data-print>${escapeHtml(ui.printBtn)}</button>
         </div>` : ''}
     </main>
 
@@ -2128,80 +1455,8 @@ function renderIndex({ lang, slugs }) {
     const quizCta = `<a class="idx-quiz-cta" href="../quiz.html?lang=${lang}">${t('idxQuizCta', lang)}</a>`;
 
     const body = `
-        <style>
-        /* ── Search ─────────────────────────────────────────── */
-        .idx-search-wrap {
-            margin-bottom: 1.25rem;
-            position: relative;
-        }
-        .idx-search-input {
-            width: 100%;
-            padding: .7rem 1rem .7rem 2.6rem;
-            border: 1.5px solid var(--border);
-            border-radius: .65rem;
-            font-size: .95rem;
-            font-family: inherit;
-            background: var(--card-bg);
-            color: var(--page-text);
-            outline: none;
-            transition: border-color .15s;
-            box-sizing: border-box;
-        }
-        .idx-search-input:focus { border-color: var(--primary); }
-        .idx-search-icon {
-            position: absolute;
-            left: .85rem;
-            top: 50%;
-            transform: translateY(-50%);
-            font-size: 1rem;
-            pointer-events: none;
-            color: var(--muted-text);
-        }
-        .idx-search-results {
-            display: none;
-            margin-top: .5rem;
-            border: 1.5px solid var(--border);
-            border-radius: .65rem;
-            overflow: hidden;
-            background: var(--card-bg);
-        }
-        .idx-search-results.visible { display: block; }
-        .idx-search-result {
-            display: block;
-            padding: .7rem 1rem;
-            border-bottom: 1px solid var(--border);
-            text-decoration: none;
-            color: var(--page-text);
-            transition: background .1s;
-            font-size: .88rem;
-            line-height: 1.5;
-        }
-        .idx-search-result:last-child { border-bottom: none; }
-        .idx-search-result:hover { background: color-mix(in srgb,var(--primary) 8%,var(--card-bg)); }
-        .idx-search-result-num {
-            font-weight: 700;
-            color: var(--primary);
-            font-size: .8rem;
-            margin-bottom: .15rem;
-        }
-        .idx-search-result-text {
-            color: var(--page-text);
-            overflow: hidden;
-            display: -webkit-box;
-            -webkit-line-clamp: 2;
-            -webkit-box-orient: vertical;
-        }
-        .idx-search-empty {
-            padding: 1rem;
-            text-align: center;
-            color: var(--muted-text);
-            font-size: .88rem;
-        }
-        [dir="rtl"] .idx-search-input { padding: .7rem 2.6rem .7rem 1rem; }
-        [dir="rtl"] .idx-search-icon  { left: auto; right: .85rem; }
-        </style>
 
-        <h1 style="margin-bottom:.75rem;">${escapeHtml(ui.siteTitle)}</h1>
+        <h1 class="idx-title">${escapeHtml(ui.siteTitle)}</h1>
 
         <div class="idx-search-wrap">
             <span class="idx-search-icon">🔍</span>
@@ -2210,171 +1465,6 @@ function renderIndex({ lang, slugs }) {
                 autocomplete="off" aria-label="${t('searchAria', lang)}">
             <div class="idx-search-results" id="searchResults" role="listbox"></div>
         </div>
-        <script>
-        (function(){
-            const lang = '${lang}';
-            ${clientLangConsts()}
-            const searchField = ${JSON.stringify(LANGS[lang].searchField || null)};
-            let searchData = null;
-
-            // Load search index lazily on first keypress
-            function loadIndex(cb) {
-                if (searchData) { cb(); return; }
-                fetch('../search-index.json')
-                    .then(r => r.json())
-                    .then(d => { searchData = d; cb(); })
-                    .catch(() => { searchData = []; });
-            }
-
-            function highlight(text, query) {
-                if (!query || !text) return escHtml(text);
-                const lower = text.toLowerCase();
-                const lq    = query.toLowerCase();
-                const idx   = lower.indexOf(lq);
-                if (idx === -1) return escHtml(text);
-                return escHtml(text.slice(0, idx)) +
-                    '<mark style="background:rgba(37,99,235,.15);border-radius:2px;">' +
-                    escHtml(text.slice(idx, idx + query.length)) +
-                    '</mark>' +
-                    escHtml(text.slice(idx + query.length));
-            }
-            function escHtml(s) {
-                return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
-            }
-
-            const input   = document.getElementById('searchInput');
-            const results = document.getElementById('searchResults');
-
-            input.addEventListener('input', function() {
-                const q = this.value.trim();
-                if (q.length < 2) { results.classList.remove('visible'); return; }
-                loadIndex(() => doSearch(q));
-            });
-
-            function doSearch(q) {
-                const lq = q.toLowerCase();
-                const matches = searchData.filter(item =>
-                    (item.de && item.de.toLowerCase().includes(lq)) ||
-                    (searchField ? (item[searchField] && item[searchField].toLowerCase().includes(lq))
-                                 : (item.en && item.en.toLowerCase().includes(lq)))
-                ).slice(0, 10);
-
-                if (!matches.length) {
-                    results.innerHTML = '<div class="idx-search-empty">' +
-                        (${clientChain('noResults')}) + '</div>';
-                    results.classList.add('visible');
-                    return;
-                }
-
-                results.innerHTML = matches.map(item => {
-                    const href = './' + item.slug + '.html#q-' + item.id;
-                    const primary = highlight(searchField ? (item[searchField] || item.de) : item.de, q);
-                    return '<a class="idx-search-result" href="' + escHtml(href) + '">' +
-                        '<div class="idx-search-result-num">' + (${clientChain('questionWord')}) + item.id + '</div>' +
-                        '<div class="idx-search-result-text">' + primary + '</div>' +
-                        '</a>';
-                }).join('');
-                results.classList.add('visible');
-            }
-
-            // Close results when clicking outside
-            document.addEventListener('click', e => {
-                if (!input.contains(e.target) && !results.contains(e.target))
-                    results.classList.remove('visible');
-            });
-        })();
-        </script>
-        <style>
-        .idx-intro {
-            background: color-mix(in srgb, var(--primary) 7%, var(--card-bg));
-            border: 1px solid color-mix(in srgb, var(--primary) 20%, var(--border));
-            border-radius: .75rem;
-            padding: 1.1rem 1.25rem;
-            font-size: .97rem;
-            line-height: 1.7;
-            margin-bottom: 1.25rem;
-        }
-        .idx-stats {
-            display: flex;
-            flex-wrap: wrap;
-            gap: .4rem .9rem;
-            font-size: .85rem;
-            color: var(--muted-text);
-            margin-bottom: 1.5rem;
-        }
-        .idx-how {
-            background: color-mix(in srgb, var(--success, #059669) 8%, var(--card-bg));
-            border: 1px solid color-mix(in srgb, var(--success, #059669) 20%, var(--border));
-            border-radius: .75rem;
-            padding: 1rem 1.25rem;
-            font-size: .92rem;
-            line-height: 1.7;
-            margin-bottom: 1.75rem;
-        }
-        .idx-how strong { color: var(--page-text); }
-        .idx-how a { color: var(--primary); font-weight: 600; }
-        .idx-section-title {
-            font-size: 1.1rem;
-            font-weight: 700;
-            margin: 1.75rem 0 .75rem;
-        }
-        .idx-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(min(145px, 100%), 1fr));
-            gap: .55rem;
-            margin-bottom: .5rem;
-        }
-        .idx-grid--states {
-            grid-template-columns: repeat(auto-fill, minmax(min(170px, 100%), 1fr));
-        }
-        .idx-card {
-            min-width: 0;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            gap: .3rem;
-            padding: .85rem .6rem;
-            background: var(--card-bg);
-            border: 1.5px solid var(--border);
-            border-radius: .65rem;
-            text-decoration: none;
-            color: var(--page-text);
-            font-size: .88rem;
-            font-weight: 600;
-            text-align: center;
-            transition: border-color .15s, background .15s, transform .1s;
-            line-height: 1.4;
-        }
-        .idx-card:hover {
-            border-color: var(--primary);
-            background: color-mix(in srgb, var(--primary) 8%, var(--card-bg));
-            transform: translateY(-1px);
-            color: var(--page-text);
-        }
-        .idx-card-icon { font-size: 1.4rem; }
-        .idx-card--state { flex-direction: row; justify-content: start; gap: .5rem; font-size: .85rem; padding: .7rem .85rem; }
-        .idx-card-count { margin-inline-start: auto; font-size: .72rem; color: var(--muted); white-space: nowrap; }
-        .idx-card-count.done { color: var(--success, #16a34a); font-weight: 700; }
-        .idx-quiz-cta {
-            display: block;
-            margin: 1.75rem 0 .5rem;
-            padding: 1rem 1.25rem;
-            background: var(--primary-solid);
-            color: #fff;
-            font-weight: 700;
-            font-size: 1rem;
-            text-align: center;
-            border-radius: .75rem;
-            text-decoration: none;
-            transition: background .15s;
-        }
-        .idx-quiz-cta:hover { background: var(--primary-solid-hover, #1e40af); color: #fff; }
-        @media (max-width: 480px) {
-            .idx-grid { grid-template-columns: 1fr 1fr; }
-            .idx-grid--states { grid-template-columns: 1fr 1fr; }
-        }
-        </style>
 
         <div class="idx-intro">${INDEX_INTRO[lang] || INDEX_INTRO.en}</div>
 
@@ -2390,25 +1480,13 @@ function renderIndex({ lang, slugs }) {
                 <span class="pt-pct" id="ptPct">0%</span>
             </div>
             <div class="pt-bar-bg"><div class="pt-bar-fill" id="ptFill" style="width:0%"></div></div>
-            <div class="pt-header" style="margin-top:.85rem">
+            <div class="pt-header pt-header--second">
                 <span>${t('stateProgressLabel', lang)} <strong id="ptStateCount">0</strong> / 160 ${t('stateProgressSuffix', lang)}</span>
                 <span class="pt-pct" id="ptStatePct">0%</span>
             </div>
             <div class="pt-bar-bg"><div class="pt-bar-fill" id="ptStateFill" style="width:0%"></div></div>
-            <button class="pt-reset" onclick="if(confirm('${t('resetConfirm', lang)}')){localStorage.removeItem('gct_learned');location.reload();}">${t('resetButton', lang)}</button>
+            <button type="button" class="pt-reset" data-reset-progress="${escapeHtml(t('resetConfirm', lang))}">${t('resetButton', lang)}</button>
         </div>
-        <script>
-        (function(){
-            try {
-                var learned = JSON.parse(localStorage.getItem('gct_learned')||'[]');
-                var n = learned.filter(function(v){ return typeof v === 'number' && v >= 1 && v <= 300; }).length;
-                var pct = Math.min(100, Math.round(n/300*100));
-                document.getElementById('ptCount').textContent = n;
-                document.getElementById('ptPct').textContent = pct+'%';
-                document.getElementById('ptFill').style.width = pct+'%';
-            } catch(e){}
-        })();
-        </script>
 
         <p class="idx-section-title">${escapeHtml(h.qs)}</p>
         <div class="idx-grid">${qCards}</div>
@@ -2664,8 +1742,7 @@ function buildLang(lang) {
         if (isStatePage && STATE_INTROS[slug]) {
             const intro = STATE_INTROS[slug][lang] || STATE_INTROS[slug].en;
             const dir = LANGS[lang].dir;
-            const fontStyle = LANGS[lang].font ? `font-family:'${LANGS[lang].font.family}',serif;line-height:2.1;` : '';
-            const introHtml = `<div class="state-intro" dir="${dir}" style="background:color-mix(in srgb,var(--primary) 7%,var(--card-bg));border:1px solid color-mix(in srgb,var(--primary) 20%,var(--border));border-radius:.75rem;padding:1rem 1.25rem;margin-bottom:1.5rem;font-size:.96rem;line-height:1.75;${fontStyle}">${intro}</div>`;
+            const introHtml = `<div class="state-intro" dir="${dir}">${intro}</div>`;
             bodyHtml = introHtml + bodyHtml;
         }
 
@@ -2726,7 +1803,8 @@ function stampServiceWorker() {
     const stamped = source
         .replace(/^[ \t]*\/\/ __PAGE_URLS__.*$/m, () => pageUrls)
         .replace(/__BUILD_ID__/g, BUILD_ID)
-        .replace(/__SHARED_JS_HASH__/g, SHARED_JS_HASH);
+        .replace(/__SHARED_JS_HASH__/g, SHARED_JS_HASH)
+        .replace(/__SHARED_CSS_HASH__/g, SHARED_CSS_HASH);
     fs.writeFileSync(outPath, stamped);
     console.log(`✓ sw.js stamped with build ID: ${BUILD_ID}`);
 }

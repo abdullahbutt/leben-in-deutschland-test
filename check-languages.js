@@ -90,9 +90,13 @@ function checkLanguage(code, ctx) {
     }
 
     // --- static pages -------------------------------------------------------------
-    const quiz = fs.readFileSync(path.join(ROOT, 'quiz.html'), 'utf8');
-    if (!new RegExp(`^    ${code}: \\{ name:`, 'm').test(quiz)) add('quiz.html', 'not in LANGUAGES');
-    if (!new RegExp(`^    ${code}: \\{\\s*$`, 'm').test(quiz)) add('quiz.html', 'no UI block');
+    // The quiz language menu is generated from languages.js; only its UI strings are hand-written.
+    const quiz = fs.readFileSync(path.join(ROOT, 'src', 'quiz.js'), 'utf8');
+    if (!new RegExp(`^    ${code}: \\{\\s*$`, 'm').test(quiz)) add('src/quiz.js', 'no UI block');
+    const notFound = fs.readFileSync(path.join(ROOT, '404.html'), 'utf8');
+    if (!notFound.includes(`href="/${code}/index.html"`)) add('404.html', 'no language link');
+    const notFoundJs = fs.readFileSync(path.join(ROOT, 'src', '404.js'), 'utf8');
+    if (!new RegExp(`^        ${code}: \\{ title:`, 'm').test(notFoundJs)) add('src/404.js', 'no 404 strings');
     const root = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
     if (!root.includes(`data-lang="${code}"`)) add('index.html', 'no language button in the root picker');
     if (L.font) {

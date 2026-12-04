@@ -22,8 +22,7 @@ const PRECACHE_URLS = [
   './index.html',
   './quiz.html',
   './quiz-data.json',
-  './assets/page.js?v=__SHARED_JS_HASH__',
-  './assets/site.css?v=__SHARED_CSS_HASH__',
+  // __ASSET_URLS__ (build.js: every assets/ file with its ?v= content hash)
   './privacy.html',
   './sitemap.xml',
   './robots.txt',

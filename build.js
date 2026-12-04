@@ -592,57 +592,116 @@ const ORDERED_STATES = [
 ];
 const ORDERED_ALL = [...ORDERED_QUESTIONS, ...ORDERED_STATES];
 
-// ---------- Shared page script ----------
-// Tracker, theme toggle, random nav, back-to-top and SW registration live in one
-// external file instead of being inlined into every page. The content hash is used
-// as a ?v= cache-buster, so pages only change when this script does.
-// Line endings are normalised so the hash is identical on Windows and Linux (CI) checkouts.
-const SHARED_JS = fs.readFileSync(path.join(ROOT, 'page.template.js'), 'utf8')
-    .replace(/\r\n/g, '\n')
-    .replace('/*__ORDERED_ALL__*/[]', JSON.stringify(ORDERED_ALL))
-    .replace('/*__I18N__*/{}', () => JSON.stringify({
-        learned: Object.fromEntries(buildLangs().map(c => [c, t('learnedLabel', c)])),
-        mark: Object.fromEntries(buildLangs().map(c => [c, t('markLabel', c)])),
-        // question heading word of every language ("Question 5", "Frage 5", ...)
-        questionWords: ['Question', ...buildLangs().map(c => t('questionWord', c).trim())].filter((w, i, a) => a.indexOf(w) === i),
-        // home-page search
-        questionWord: Object.fromEntries(buildLangs().map(c => [c, t('questionWord', c)])),
-        noResults: Object.fromEntries(buildLangs().map(c => [c, t('noResults', c)])),
-        searchField: Object.fromEntries(buildLangs().map(c => [c, LANGS[c].searchField || null])),
-    }));
+// ---------- Client assets (src/ -> assets/) ----------
+// Every page's CSS and JS lives in src/; the build fills the placeholders from the language
+// registry and writes assets/<name>. Pages reference assets/<name>?v=<content hash>, so a page
+// only changes when an asset it uses changes; the same URLs go into the sw.js precache list.
+// Line endings are normalised so hashes are identical on Windows and Linux checkouts.
+const SRC_DIR = path.join(ROOT, 'src');
+const readSrc = file => fs.readFileSync(path.join(SRC_DIR, file), 'utf8').replace(/\r\n/g, '\n');
 const contentHash = text => require('crypto').createHash('sha1').update(text).digest('hex').slice(0, 10);
-const SHARED_JS_HASH = contentHash(SHARED_JS);
-fs.mkdirSync(path.join(ROOT, 'assets'), { recursive: true });
-fs.writeFileSync(path.join(ROOT, 'assets', 'page.js'), SHARED_JS);
+const ASSET_HASH = {};                                   // 'page.js' -> '41f3974ea5'
+const assetUrl = (name, prefix = '../') => `${prefix}assets/${name}?v=${ASSET_HASH[name]}`;
+const fontLangs = () => buildLangs().filter(c => LANGS[c].font);
 
-// ---------- Shared stylesheet ----------
-// All page CSS lives in site.template.css; only the per-language font rules (from the
-// language registry) are generated and appended here. Same ?v= hash scheme as page.js.
-function langFontCss() {
-    return buildLangs().filter(c => LANGS[c].font).map(c => {
-        const f = LANGS[c].font;
-        const sel = `html[lang="${c}"]`;
-        const menuPx = Math.round(parseFloat(f.menuSize) * 16 * 10) / 10;
-        return `/* ${LANGS[c].name} (${c}) */
-@font-face {
+// The inline <head> script (theme + dismissed banners before first paint), comments stripped.
+let HEAD_SCRIPT = '';
+
+function fontFaceCss(c) {
+    const f = LANGS[c].font;
+    return `@font-face {
     font-family: '${f.family}';
     src: url('../fonts/${f.file}') format('woff2');
     font-weight: ${f.weight || 'normal'};
     font-style: normal;
     font-display: swap;
+}`;
 }
+// Language names in a dropdown menu are shown in their own font (`unit`: px on content pages,
+// whose root size is fixed per page; rem in the quiz, as it was before).
+function menuFontRule(c, selector, unit) {
+    const f = LANGS[c].font;
+    const size = unit === 'px' ? `${Math.round(parseFloat(f.menuSize) * 16 * 10) / 10}px` : f.menuSize;
+    return `${selector}[lang="${c}"] { font-family: '${f.family}', serif; font-size: ${size}; line-height: 1.2; }`;
+}
+// Content pages: font, root size and table/intro rules per language.
+function langFontCss() {
+    return fontLangs().map(c => {
+        const f = LANGS[c].font;
+        const sel = `html[lang="${c}"]`;
+        return `/* ${LANGS[c].name} (${c}) */
+${fontFaceCss(c)}
 ${f.comment.replace(/^ {4}/gm, '')}${sel} { font-size: ${f.rootSize}; }
 ${sel} body { font-family: '${f.family}', serif; line-height: ${f.lineHeight}; }
 ${sel} table td, ${sel} table th { font-family: '${f.family}', serif; }
 ${sel} .state-intro { line-height: 2.1; }
-.lang-dropdown-menu a[lang="${c}"] { font-family: '${f.family}', serif; font-size: ${menuPx}px; line-height: 1.2; }`;
+${menuFontRule(c, '.lang-dropdown-menu a', 'px')}`;
     }).join('\n\n');
 }
-const SHARED_CSS = fs.readFileSync(path.join(ROOT, 'site.template.css'), 'utf8')
-    .replace(/\r\n/g, '\n')
-    .replace('/*__LANG_FONTS__*/', () => '/* ---------- Per-language fonts (generated from languages.js) ---------- */\n' + langFontCss());
-const SHARED_CSS_HASH = contentHash(SHARED_CSS);
-fs.writeFileSync(path.join(ROOT, 'assets', 'site.css'), SHARED_CSS);
+
+function buildAssets() {
+    fs.mkdirSync(path.join(ROOT, 'assets'), { recursive: true });
+    const emit = (name, text) => {
+        fs.writeFileSync(path.join(ROOT, 'assets', name), text);
+        ASSET_HASH[name] = contentHash(text);
+    };
+    const fontFaces = '/* Language fonts (generated from languages.js) */\n' + fontLangs().map(fontFaceCss).join('\n');
+    const core = readSrc('core.js');
+
+    HEAD_SCRIPT = readSrc('head.js').trim().split('\n').filter(l => !/^\s*\/\//.test(l)).map(l => '    ' + l).join('\n');
+
+    emit('core.js', core);
+    emit('page.js', core + '\n' + readSrc('page.js')
+        .replace('/*__ORDERED_ALL__*/[]', JSON.stringify(ORDERED_ALL))
+        .replace('/*__I18N__*/{}', () => JSON.stringify({
+            learned: Object.fromEntries(buildLangs().map(c => [c, t('learnedLabel', c)])),
+            mark: Object.fromEntries(buildLangs().map(c => [c, t('markLabel', c)])),
+            // question heading word of every language ("Question 5", "Frage 5", ...)
+            questionWords: ['Question', ...buildLangs().map(c => t('questionWord', c).trim())].filter((w, i, a) => a.indexOf(w) === i),
+            // home-page search
+            questionWord: Object.fromEntries(buildLangs().map(c => [c, t('questionWord', c)])),
+            noResults: Object.fromEntries(buildLangs().map(c => [c, t('noResults', c)])),
+            searchField: Object.fromEntries(buildLangs().map(c => [c, LANGS[c].searchField || null])),
+        })));
+    emit('site.css', readSrc('site.css')
+        .replace('/*__LANG_FONTS__*/', () => '/* ---------- Per-language fonts (generated from languages.js) ---------- */\n' + langFontCss()));
+
+    // Quiz: language menu + header name + RTL font per language, from the registry
+    const quizLanguages = Object.fromEntries(enabledLangs().map(c => {
+        const L = LANGS[c], f = L.font;
+        const entry = { name: L.name, flag: L.flag, brand: (UI[c] || UI.en).siteTitle };
+        if (L.dir === 'rtl') entry.rtl = true;
+        if (f) Object.assign(entry, { font: `'${f.family}'`, size: f.rootSize });
+        if (c === 'ur') entry.explClass = 'ur-text';
+        return [c, entry];
+    }));
+    emit('quiz.css', readSrc('quiz.css')
+        .replace('/*__FONT_FACES__*/', () => fontFaces)
+        .replace('/*__MENU_FONTS__*/', () => '/* Language names in the menu, each in its own font (generated from languages.js) */\n' + fontLangs().map(c => menuFontRule(c, '.ql-drop-menu button', 'rem')).join('\n')));
+    emit('quiz.js', readSrc('quiz.js').replace('/*__LANGUAGES__*/{}', () => JSON.stringify(quizLanguages, null, 4)));
+    for (const page of ['home', 'privacy', '404']) {
+        emit(`${page}.css`, readSrc(`${page}.css`).replace('/*__FONT_FACES__*/', () => fontFaces));
+        emit(`${page}.js`, readSrc(`${page}.js`));
+    }
+}
+
+// The four hand-written pages at the root keep their own HTML; the build only refreshes
+// the inline head script (between <script data-head> tags) and the ?v= hashes of assets/ URLs.
+const STATIC_PAGES = ['index.html', 'quiz.html', 'privacy.html', '404.html'];
+function stampStaticPages() {
+    for (const file of STATIC_PAGES) {
+        const full = path.join(ROOT, file);
+        const before = fs.readFileSync(full, 'utf8');
+        const after = before
+            .replace(/(<script data-head>)[\s\S]*?(<\/script>)/, (m, a, b) => `${a}\n${HEAD_SCRIPT}\n    ${b}`)
+            .replace(/assets\/([\w.-]+)\?v=[0-9a-f]*/g, (m, name) => {
+                if (!ASSET_HASH[name]) throw new Error(`${file} references assets/${name}, which src/ does not build`);
+                return `assets/${name}?v=${ASSET_HASH[name]}`;
+            });
+        if (after !== before) fs.writeFileSync(full, after);
+        console.log(`  ${after !== before ? '✓' : '·'} ${file}${after !== before ? ' (assets/head script stamped)' : ' (unchanged)'}`);
+    }
+}
 
 // ---------- Navigation pager ----------
 function renderNavPager({ lang, slug }) {
@@ -1138,7 +1197,7 @@ function renderPwaBar(lang) {
                     <span class="install-banner-icon">📱</span>
                     <span class="install-banner-text">${escapeHtml(ui.pwaTitle)}</span>
                 </div>
-                <button type="button" id="installBannerClose" class="install-banner-close" aria-label="${escapeHtml(ui.pwaClose)}">✕</button>
+                <button type="button" id="installBannerClose" class="install-banner-close" data-dismiss="install-banner-off" data-dismiss-key="leben_install_banner_dismissed" aria-label="${escapeHtml(ui.pwaClose)}">✕</button>
                 <div id="installBannerPanel" class="install-banner-panel">
                     <div class="row g-2">
                         <div class="col-6 col-lg-3">
@@ -1172,7 +1231,7 @@ function renderWordfeatherBanner(lang) {
             <span class="wf-banner-icon">📚</span>
             <span class="wf-banner-text">${escapeHtml(ui.wfBannerText)}</span>
             <a class="wf-banner-cta" href="${WORDFEATHER_URL}" target="_blank" rel="noopener">${escapeHtml(ui.wfBannerCta)}</a>
-            <button class="wf-banner-close" id="wfBannerClose" aria-label="${escapeHtml(ui.pwaClose)}">×</button>
+            <button type="button" class="wf-banner-close" id="wfBannerClose" data-dismiss="wf-banner-off" data-dismiss-key="wfBannerDismissed" aria-label="${escapeHtml(ui.pwaClose)}">×</button>
         </div>
     </div>`;
 }
@@ -1288,23 +1347,13 @@ function renderPage({ lang, title, bodyHtml, slug }) {
     </script>
     ${buildFaqSchema(bodyHtml, lang)}
 
-    <script>
-        // Before first paint: apply the saved theme and hide banners the visitor dismissed (no flash)
-        (function () {
-            var d = document.documentElement;
-            try {
-                var t = localStorage.getItem('theme');
-                if (t === 'dark' || t === 'light') d.setAttribute('data-bs-theme', t);
-                if (localStorage.getItem('wfBannerDismissed') === '1') d.classList.add('wf-banner-off');
-                if (localStorage.getItem('leben_install_banner_dismissed') === '1' || navigator.standalone === true ||
-                    (window.matchMedia && matchMedia('(display-mode: standalone)').matches)) d.classList.add('install-banner-off');
-            } catch (e) {}
-        })();
+    <script data-head>
+${HEAD_SCRIPT}
     </script>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/flag-icons@7.2.3/css/flag-icons.min.css" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
-    <link href="../assets/site.css?v=${SHARED_CSS_HASH}" rel="stylesheet">
+    <link href="${assetUrl('site.css')}" rel="stylesheet">
 </head>
 <body>
     <nav class="site-nav">
@@ -1312,15 +1361,15 @@ function renderPage({ lang, title, bodyHtml, slug }) {
             <a class="brand" href="./index.html">${escapeHtml(ui.siteTitle)}</a>
             <div class="nav-actions">
                 <a class="btn-quiz" href="../quiz.html?lang=${lang}" title="${(A11Y[lang] || A11Y.en).quiz}">🎯 Quiz</a>
-                <div class="lang-dropdown" id="langDrop">
-                    <button class="lang-dropdown-btn" aria-haspopup="true" aria-label="${escapeHtml(ui.pickerHint)}">
+                <div class="lang-dropdown" id="langDrop" data-dropdown>
+                    <button type="button" class="lang-dropdown-btn" data-dropdown-toggle aria-haspopup="true" aria-label="${escapeHtml(ui.pickerHint)}">
                         <span class="fi fi-${LANGS[lang].flag}"></span> ${LANGS[lang].short} ▾
                     </button>
                     <div class="lang-dropdown-menu" role="menu">
                         ${enabledLangs().map(c => { const L = LANGS[c]; return `<a href="../${c}/${slug}.html" lang="${c}" hreflang="${c}"${lang === c ? ' class="active"' : ''} role="menuitem"><span class="fi fi-${L.flag}"></span> ${L.name}</a>`; }).join('\n                        ')}
                     </div>
                 </div>
-                <button class="btn-theme" id="themeToggle" aria-label="${(A11Y[lang] || A11Y.en).theme}">🌓</button>
+                <button type="button" class="btn-theme" id="themeToggle" data-theme-toggle aria-label="${(A11Y[lang] || A11Y.en).theme}">🌓</button>
             </div>
         </div>
     </nav>
@@ -1360,7 +1409,7 @@ function renderPage({ lang, title, bodyHtml, slug }) {
 
     <button class="back-to-top" id="backToTop" aria-label="${escapeHtml(ui.backToTop)}" title="${escapeHtml(ui.backToTop)}">↑</button>
 
-    <script defer src="../assets/page.js?v=${SHARED_JS_HASH}"></script>
+    <script defer src="${assetUrl('page.js')}"></script>
 
     <!-- Cloudflare Web Analytics (privacy-friendly, no cookies, GDPR-compliant) -->
     <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "${CLOUDFLARE_ANALYTICS_TOKEN}"}'></script>
@@ -1789,22 +1838,16 @@ function generateSearchIndex() {
 }
 
 function stampServiceWorker() {
-    const srcPath = path.join(ROOT, 'sw.template.js');
     const outPath = path.join(ROOT, 'sw.js');
-    // If a template file exists, prefer that. Otherwise read sw.js itself
-    // (which has __BUILD_ID__ as a placeholder) and stamp it.
-    const source = fs.existsSync(srcPath)
-        ? fs.readFileSync(srcPath, 'utf8')
-        : fs.readFileSync(outPath, 'utf8');
+    const source = readSrc('sw.js');
     // Precache every page of every language (~0.3 MB gzipped per language).
     const pageUrls = buildLangs()
         .flatMap(l => [`./${l}/index.html`, ...ORDERED_ALL.map(slug => `./${l}/${slug}.html`)])
         .map(u => `  '${u}',`).join('\n');
     const stamped = source
         .replace(/^[ \t]*\/\/ __PAGE_URLS__.*$/m, () => pageUrls)
-        .replace(/__BUILD_ID__/g, BUILD_ID)
-        .replace(/__SHARED_JS_HASH__/g, SHARED_JS_HASH)
-        .replace(/__SHARED_CSS_HASH__/g, SHARED_CSS_HASH);
+        .replace(/^[ \t]*\/\/ __ASSET_URLS__.*$/m, () => Object.keys(ASSET_HASH).map(n => `  '${assetUrl(n, './')}',`).join('\n'))
+        .replace(/__BUILD_ID__/g, BUILD_ID);
     fs.writeFileSync(outPath, stamped);
     console.log(`✓ sw.js stamped with build ID: ${BUILD_ID}`);
 }
@@ -2011,6 +2054,7 @@ function runLanguageChecks() {
 
 function main() {
     runLanguageChecks();
+    buildAssets();
     console.log('Building bilingual site...\n');
     for (const lang of buildLangs()) {
         console.log(`[${lang}]`);
@@ -2030,6 +2074,8 @@ function main() {
         console.log('✓ favicon.ico copied to site root');
     }
 
+    console.log('[static pages]');
+    stampStaticPages();
     reportPhraseCoverage();
     buildSitemap();
     generateQuizData();

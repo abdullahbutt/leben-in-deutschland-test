@@ -11,9 +11,7 @@ exclude:
   - check-languages.js
   - strings.js
   - languages.js
-  - page.template.js
-  - site.template.css
-  - sw.template.js
+  - src
   - package.json
   - package-lock.json
   - de-explanations.json

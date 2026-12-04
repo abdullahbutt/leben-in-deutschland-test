@@ -1,0 +1,125 @@
+/* 404 page (served by GitHub Pages for any missing URL, so assets use root-absolute paths).
+   Build writes assets/404.css. Edit THIS file, then run `npm run build`. */
+
+:root {
+    --bg: #f0f4ff;
+    --text: #1e293b;
+    --muted: #475569;
+    --card-bg: #ffffff;
+    --card-shadow: 0 1rem 3rem rgba(15, 23, 42, 0.08);
+    --primary: #1d4ed8;
+    --primary-hover: #1e40af;
+    --border: #e2e8f0;
+}
+[data-bs-theme="dark"] {
+    --bg: #0b1121;
+    --text: #e2e8f0;
+    --muted: #94a3b8;
+    --card-bg: #111827;
+    --card-shadow: 0 1rem 3rem rgba(0, 0, 0, 0.45);
+    --primary: #3b82f6;
+    --primary-hover: #2563eb;
+    --border: #1f2937;
+}
+* { box-sizing: border-box; }
+body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem 1.25rem;
+    text-align: center;
+}
+.theme-toggle {
+    position: fixed;
+    top: 1rem;
+    right: 1rem;
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 50%;
+    width: 2.75rem;
+    height: 2.75rem;
+    font-size: 1.15rem;
+    cursor: pointer;
+    box-shadow: var(--card-shadow);
+}
+.error-code {
+    font-size: 5.5rem;
+    font-weight: 800;
+    line-height: 1;
+    background: linear-gradient(135deg, var(--primary) 0%, #7c3aed 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 0.25rem;
+}
+.error-emoji { font-size: 2.75rem; margin-bottom: 0.5rem; }
+h1 {
+    font-size: 1.4rem;
+    font-weight: 800;
+    margin: 0 0 0.5rem;
+}
+p.lede {
+    color: var(--muted);
+    font-size: 1rem;
+    max-width: 34rem;
+    margin: 0 auto 1.75rem;
+    line-height: 1.6;
+}
+.card {
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 1rem;
+    box-shadow: var(--card-shadow);
+    padding: 1.75rem;
+    max-width: 30rem;
+    width: 100%;
+}
+.home-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: var(--primary);
+    color: #fff;
+    text-decoration: none;
+    font-weight: 700;
+    padding: 0.75rem 1.5rem;
+    border-radius: 0.6rem;
+    font-size: 0.95rem;
+}
+.home-btn:hover { background: var(--primary-hover); }
+.lang-list {
+    margin-top: 1.5rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--border);
+}
+.lang-list p {
+    color: var(--muted);
+    font-size: 0.85rem;
+    margin: 0 0 0.75rem;
+}
+.lang-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    justify-content: center;
+}
+.lang-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    background: var(--bg);
+    border: 1px solid var(--border);
+    color: var(--text);
+    text-decoration: none;
+    padding: 0.4rem 0.85rem;
+    border-radius: 2rem;
+    font-size: 0.85rem;
+}
+.lang-pill:hover { border-color: var(--primary); color: var(--primary); }
+.lang-pill .fi { width: 1.1rem; height: 0.825rem; border-radius: 2px; }

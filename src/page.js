@@ -1,5 +1,6 @@
-// Shared client script for all generated content pages (every enabled language).
-// Source file: build.js replaces the ORDERED_ALL placeholder and writes assets/page.js.
+// Client script for the generated content pages (every enabled language): learned tracker,
+// home-page search and progress, random/print/reset buttons, back-to-top.
+// Build: src/core.js is prepended, the placeholders are filled, output is assets/page.js.
 // Edit THIS file (not assets/page.js), then run `npm run build`.
 (function () {
     'use strict';
@@ -19,29 +20,6 @@
 
     const LANG = document.documentElement.lang;
     const tr = table => (table && (table[LANG] !== undefined ? table[LANG] : table.en));
-    const save = (key, value) => { try { localStorage.setItem(key, value); } catch (e) {} };
-
-    // Language dropdown in the nav: open/close on click, close when clicking elsewhere
-    (function () {
-        const drop = document.getElementById('langDrop');
-        if (!drop) return;
-        drop.querySelector('.lang-dropdown-btn').addEventListener('click', () => drop.classList.toggle('open'));
-        document.addEventListener('click', e => { if (!drop.contains(e.target)) drop.classList.remove('open'); });
-    })();
-
-    // Closable top banners: "learn German at wordFeather" (content pages) and "install as app"
-    // (language home page). The inline <head> script already hid dismissed banners via a class
-    // on <html> (no flash); here only the close buttons are wired up.
-    [['wfBannerClose', 'wfBannerDismissed', 'wf-banner-off'],
-     ['installBannerClose', 'leben_install_banner_dismissed', 'install-banner-off']].forEach(([id, key, cls]) => {
-        const btn = document.getElementById(id);
-        if (!btn) return;
-        btn.addEventListener('click', e => {
-            e.stopPropagation();
-            document.documentElement.classList.add(cls);
-            save(key, '1');
-        });
-    });
 
     // Buttons: random question, print, reset progress
     document.querySelectorAll('.pager-random').forEach(b => b.addEventListener('click', window.goRandom));
@@ -180,17 +158,6 @@
         setBar('ptState', total, 160);
     })();
 
-    // Theme already applied by inline script in <head> — this handles the toggle click
-    const root = document.documentElement;
-    const themeToggle = document.getElementById('themeToggle');
-    if (themeToggle) {
-        themeToggle.addEventListener('click', () => {
-            const next = root.getAttribute('data-bs-theme') === 'dark' ? 'light' : 'dark';
-            root.setAttribute('data-bs-theme', next);
-            try { localStorage.setItem('theme', next); } catch (e) {}
-        });
-    }
-
     // Back-to-top button — appears once user scrolls a bit
     const btt = document.getElementById('backToTop');
     if (btt) {
@@ -202,56 +169,4 @@
         });
     }
 
-    // Register PWA service worker — enables offline study mode + auto-update
-    if ('serviceWorker' in navigator) {
-        window.addEventListener('load', async () => {
-            try {
-                const reg = await navigator.serviceWorker.register(new URL('../sw.js', location.href).href);
-                // Force an immediate update check on every page load
-                reg.update().catch(() => {});
-                // Re-check periodically while page is open
-                setInterval(() => reg.update().catch(() => {}), 60 * 60 * 1000);
-
-                // When SW broadcasts that an update is live, show a banner
-                navigator.serviceWorker.addEventListener('message', (e) => {
-                    if (e.data && e.data.type === 'SW_UPDATED') showUpdateBanner();
-                });
-
-                // Also detect updates the standard way (waiting worker)
-                reg.addEventListener('updatefound', () => {
-                    const nw = reg.installing;
-                    if (!nw) return;
-                    nw.addEventListener('statechange', () => {
-                        if (nw.state === 'installed' && navigator.serviceWorker.controller) {
-                            // A new SW is installed alongside the active one
-                            showUpdateBanner(nw);
-                        }
-                    });
-                });
-
-                // Auto-reload when the controlling SW changes (after user taps "Refresh")
-                let reloading = false;
-                navigator.serviceWorker.addEventListener('controllerchange', () => {
-                    if (reloading) return;
-                    reloading = true;
-                    window.location.reload();
-                });
-            } catch (e) { /* SW unavailable, no problem */ }
-        });
-
-        function showUpdateBanner(waitingWorker) {
-            if (document.getElementById('updateBanner')) return;
-            const bar = document.createElement('div');
-            bar.id = 'updateBanner';
-            bar.setAttribute('role', 'status');
-            bar.innerHTML = '🔄 New version available — <button id="updateBtn">Refresh</button>';
-            bar.style.cssText = 'position:fixed;left:50%;bottom:1rem;transform:translateX(-50%);background:#1d4ed8;color:#fff;padding:0.6rem 1rem;border-radius:0.5rem;font-size:0.9rem;box-shadow:0 0.5rem 1.25rem rgba(0,0,0,0.3);z-index:1060;display:flex;gap:0.6rem;align-items:center';
-            document.body.appendChild(bar);
-            document.getElementById('updateBtn').style.cssText = 'background:#fff;color:#1d4ed8;border:0;padding:0.3rem 0.75rem;border-radius:0.35rem;font-weight:600;cursor:pointer;font-size:0.85rem';
-            document.getElementById('updateBtn').addEventListener('click', () => {
-                if (waitingWorker) waitingWorker.postMessage({ type: 'SKIP_WAITING' });
-                else window.location.reload();
-            });
-        }
-    }
 })();

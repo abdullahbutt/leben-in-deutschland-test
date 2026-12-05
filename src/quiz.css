@@ -366,6 +366,8 @@ body {
     margin: 2rem auto;
     padding: 0 1rem 4rem;
     width: 100%;
+    /* long German compounds in the review ("Ministerpräsidentin/Ministerpräsident") must wrap on phones */
+    overflow-wrap: anywhere;
 }
 .verdict {
     border-radius: 1rem;

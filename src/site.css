@@ -55,13 +55,9 @@ body {
     hyphens: auto;
     overflow-wrap: anywhere;
 }
-.nav-actions { display: flex; gap: 0.5rem; align-items: center; flex-shrink: 0; }
-@media (max-width: 400px) {
-    .site-nav { padding: 0.6rem 0.6rem; }
-    .site-nav .brand { font-size: 0.95rem; }
-    .nav-actions { gap: 0.35rem; }
-    .nav-actions .btn-quiz, .nav-actions .btn-theme { padding: 0.3rem 0.6rem; }
-}
+/* Header buttons are sized in px, not rem: ur/ar pages scale the root font up 25-30%, which made the
+   three buttons fill a phone screen and squeezed the site name into a one-letter column. */
+.nav-actions { display: flex; gap: 8px; align-items: center; flex-shrink: 0; }
 .lang-dropdown {
     position: relative;
     display: inline-block;
@@ -69,13 +65,13 @@ body {
 .lang-dropdown-btn {
     display: inline-flex;
     align-items: center;
-    gap: 0.35rem;
+    gap: 5.6px;
     background: var(--card-bg);
     border: 1.5px solid var(--border);
     border-radius: 999px;
-    padding: 0.28rem 0.75rem;
+    padding: 4.48px 12px;
     font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
-    font-size: 0.82rem;
+    font-size: 13.12px;
     font-weight: 600;
     color: var(--text);
     cursor: pointer;
@@ -127,8 +123,8 @@ body {
     border: 1px solid var(--border);
     color: var(--page-text);
     border-radius: 999px;
-    padding: 0.35rem 0.9rem;
-    font-size: 0.875rem;
+    padding: 5.6px 14.4px;
+    font-size: 14px;
     text-decoration: none;
     cursor: pointer;
 }
@@ -143,9 +139,9 @@ body {
     color: #fff;
     border: 1px solid var(--primary-solid);
     border-radius: 999px;
-    padding: 0.35rem 0.9rem;
+    padding: 5.6px 14.4px;
     font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
-    font-size: 0.875rem;
+    font-size: 14px;
     font-weight: 700;
     text-decoration: none;
     cursor: pointer;
@@ -155,6 +151,14 @@ body {
     background: var(--primary-solid-hover);
     border-color: var(--primary-solid-hover);
     color: #fff;
+}
+/* Phones: tighter header. Must come after the button rules above (same specificity). */
+@media (max-width: 400px) {
+    .site-nav { padding: 0.6rem 0.6rem; }
+    .site-nav .brand { font-size: 0.95rem; }
+    .nav-actions { gap: 5.6px; }
+    .nav-actions .btn-quiz, .nav-actions .btn-theme { padding: 4.8px 9.6px; }
+    .lang-dropdown-btn { padding: 4.48px 9.6px; }
 }
 main {
     max-width: 960px;

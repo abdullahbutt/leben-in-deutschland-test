@@ -182,6 +182,23 @@ function main() {
     fail(`Total question count is ${total}, expected ${expectedTotal} (${EXPECTED_GENERAL_COUNT} general + ${EXPECTED_STATE_COUNT}x${EXPECTED_QUESTIONS_PER_STATE} state)`);
   }
 
+  // ---- Per-language files the quiz loads (quiz-data/<lang>.json, written by build.js) ----
+  const langDir = path.join(path.dirname(QUIZ_DATA_PATH), 'quiz-data');
+  const langFiles = fs.existsSync(langDir) ? fs.readdirSync(langDir).filter(f => f.endsWith('.json')) : [];
+  if (!langFiles.length) fail('quiz-data/<lang>.json files are missing (run npm run build)');
+  for (const f of langFiles) {
+    const L = f.replace(/\.json$/, '');
+    const d = JSON.parse(fs.readFileSync(path.join(langDir, f), 'utf8'));
+    const qs = [...(d.general || []), ...Object.values(d.states || {}).flatMap(st => st.questions || [])];
+    if (qs.length !== expectedTotal) fail(`quiz-data/${f}: ${qs.length} questions, expected ${expectedTotal}`);
+    const bad = qs.filter(q => !q.de || !q['exp_' + L] || !q.options || q.options.some(o => !o.de) || (L !== 'de' && !q[L]));
+    if (bad.length) fail(`quiz-data/${f}: ${bad.length} questions lack German text, ${L} text or explanation (e.g. ${bad[0].id})`);
+    const full = new Map([...data.general, ...Object.values(data.states).flatMap(st => st.questions)].map(q => [q.id, q]));
+    const moved = qs.filter(q => !full.has(q.id) || full.get(q.id).correct !== q.correct || full.get(q.id).de !== q.de);
+    if (moved.length) fail(`quiz-data/${f}: ${moved.length} questions differ from quiz-data.json (e.g. ${moved[0].id})`);
+  }
+  console.log(`Per-language quiz files: ${langFiles.length} (${langFiles.map(f => f.replace('.json', '')).join(', ')})`);
+
   // ---- Report ----
   console.log(`Checked ${QUIZ_DATA_PATH}`);
   console.log(`General questions: ${totalGeneral}/${EXPECTED_GENERAL_COUNT}`);

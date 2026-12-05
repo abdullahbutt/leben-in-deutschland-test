@@ -50,7 +50,7 @@ A dependency-light static site: no framework, no server, no tracking. Content is
 
 ```
 sources/ (markdown) ─┐
-*-questions.json     ├─► build.js ─► 192 static HTML pages, quiz-data.json,
+*-questions.json     ├─► build.js ─► 192 static HTML pages, quiz-data/<lang>.json,
 *-explanations.json ─┘               search-index.json, sitemap.xml, sw.js
 languages.js (registry of languages) ─┘
 ```
@@ -89,7 +89,7 @@ npm install
 npm run build
 ```
 
-`build.js` reads `sources/{english,urdu,arabic}` plus the `*-questions.json` / `*-explanations.json` dictionaries and writes the full static site: HTML pages for all 8 languages (192 pages), `quiz-data.json`, `search-index.json`, `sitemap.xml`, and a stamped `sw.js` service worker. Commit the result and push `html`; GitHub Pages deploys from there.
+`build.js` reads `sources/{english,urdu,arabic}` plus the `*-questions.json` / `*-explanations.json` dictionaries and writes the full static site: HTML pages for all 8 languages (192 pages), `quiz-data.json` (all languages, build input only) and `quiz-data/<lang>.json` (what the quiz loads: German plus one language), `search-index.json`, `sitemap.xml`, minified `assets/` (CSS/JS from `src/`, each with a content hash), and a stamped `sw.js` service worker. Bootstrap is self-hosted as a trimmed copy (`src/bootstrap.css`); after using a new Bootstrap class, run `node tools/trim-bootstrap.js` before the build. Commit the result and push `html`; GitHub Pages deploys from there.
 
 `check-quiz-data.js` runs a structural/content sanity check afterward (question counts, missing translations, broken image references, etc.) — worth running after any content change:
 

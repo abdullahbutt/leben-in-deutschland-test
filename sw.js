@@ -13,7 +13,7 @@
 
 // Cache key includes a build timestamp so every deploy invalidates the cache.
 // The build timestamp is replaced at build time by build.js.
-const CACHE_VERSION = '2026-12-05T11-47-54-317Z';
+const CACHE_VERSION = '2026-12-05T22-10-05-525Z';
 const CACHE_NAME = `gct-cache-${CACHE_VERSION}`;
 
 // All same-origin pages to pre-cache on install
@@ -21,18 +21,26 @@ const PRECACHE_URLS = [
   './',
   './index.html',
   './quiz.html',
-  './quiz-data.json',
-  './assets/core.js?v=35733fc22d',
-  './assets/page.js?v=10cff81f41',
-  './assets/site.css?v=e1761af31f',
-  './assets/quiz.css?v=16b15f2bfc',
-  './assets/quiz.js?v=236711b659',
-  './assets/home.css?v=3b66948664',
-  './assets/home.js?v=c7104b66d2',
-  './assets/privacy.css?v=2953a4c653',
-  './assets/privacy.js?v=07f9aed1a0',
-  './assets/404.css?v=1004da075b',
-  './assets/404.js?v=a4ea21e0f8',
+  './quiz-data/en.json?v=5e45210ea0',
+  './quiz-data/de.json?v=87503b0d8c',
+  './quiz-data/tr.json?v=013dd9a86e',
+  './quiz-data/ru.json?v=1bfdfbd8e1',
+  './quiz-data/uk.json?v=d8e366ae51',
+  './quiz-data/ur.json?v=da22eb7557',
+  './quiz-data/fa.json?v=5f300a6a72',
+  './quiz-data/ar.json?v=d516113663',
+  './assets/bootstrap.css?v=f1789c22c2',
+  './assets/core.js?v=d7bdd37d45',
+  './assets/page.js?v=6c7c412275',
+  './assets/site.css?v=b2713f252a',
+  './assets/quiz.css?v=320acee4f7',
+  './assets/quiz.js?v=3771c9799c',
+  './assets/home.css?v=02d44a2f43',
+  './assets/home.js?v=725488ea1f',
+  './assets/privacy.css?v=d0f128aee8',
+  './assets/privacy.js?v=8e2ceadf89',
+  './assets/404.css?v=e96ae3c29f',
+  './assets/404.js?v=4e7cd909f1',
   './privacy.html',
   './sitemap.xml',
   './robots.txt',

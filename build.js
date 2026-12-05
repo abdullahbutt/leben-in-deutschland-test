@@ -602,6 +602,41 @@ const readSrc = file => fs.readFileSync(path.join(SRC_DIR, file), 'utf8').replac
 const contentHash = text => require('crypto').createHash('sha1').update(text).digest('hex').slice(0, 10);
 const ASSET_HASH = {};                                   // 'page.js' -> '41f3974ea5'
 const assetUrl = (name, prefix = '../') => `${prefix}assets/${name}?v=${ASSET_HASH[name]}`;
+// Assets are minified (esbuild); licence comments (/*! ... */) are kept.
+const minifyAsset = (name, text) => require('esbuild').transformSync(text, {
+    loader: name.endsWith('.css') ? 'css' : 'js', minify: true, legalComments: 'inline', charset: 'utf8',
+}).code;
+
+// Quiz data per language: quiz-data.json holds every language (~1.9 MB); the quiz only needs German plus
+// the language it shows, so the build writes quiz-data/<lang>.json and quiz.js loads that one file.
+const QUIZ_DATA_URL = {};                                // 'fa' -> 'quiz-data/fa.json?v=<hash>'
+function writeQuizLangData() {
+    const all = JSON.parse(fs.readFileSync(path.join(ROOT, 'quiz-data.json'), 'utf8'));
+    const dir = path.join(ROOT, 'quiz-data');
+    fs.mkdirSync(dir, { recursive: true });
+    const langs = enabledLangs();
+    for (const f of fs.readdirSync(dir)) if (!langs.includes(f.replace(/\.json$/, ''))) fs.unlinkSync(path.join(dir, f));
+    const slim = (q, L) => {
+        const o = { id: q.id, de: q.de };
+        if (L !== 'de' && q[L]) o[L] = q[L];
+        if (q.image) o.image = q.image;
+        o.correct = q.correct;
+        o.options = q.options.map(opt => (L !== 'de' && opt[L] ? { de: opt.de, [L]: opt[L] } : { de: opt.de }));
+        o['exp_' + L] = q['exp_' + L] || q.exp_en;    // quiz.js falls back to English the same way
+        if (!o['exp_' + L]) throw new Error(`quiz-data: question ${q.id} has no explanation for ${L}`);
+        return o;
+    };
+    for (const L of langs) {
+        const states = Object.fromEntries(Object.entries(all.states).map(([slug, st]) => [slug, {
+            slug, name_de: st.name_de, ['name_' + L]: st['name_' + L] || st.name_de, questions: st.questions.map(q => slim(q, L)),
+        }]));
+        const text = JSON.stringify({ version: all.version, lang: L, general: all.general.map(q => slim(q, L)), states });
+        const file = path.join(dir, `${L}.json`);
+        if (!fs.existsSync(file) || fs.readFileSync(file, 'utf8') !== text) fs.writeFileSync(file, text);
+        QUIZ_DATA_URL[L] = `quiz-data/${L}.json?v=${contentHash(text)}`;
+    }
+    console.log(`✓ quiz-data/<lang>.json for ${langs.join(', ')} (${langs.map(L => Math.round(fs.statSync(path.join(dir, L + '.json')).size / 1024) + ' KB').join(', ')})`);
+}
 const fontLangs = () => buildLangs().filter(c => LANGS[c].font);
 
 // The inline <head> script (theme + dismissed banners before first paint), comments stripped.
@@ -659,9 +694,12 @@ ${menuFontRule(c, '.lang-dropdown-menu a', 'px')}`;
 function buildAssets() {
     fs.mkdirSync(path.join(ROOT, 'assets'), { recursive: true });
     const emit = (name, text) => {
-        fs.writeFileSync(path.join(ROOT, 'assets', name), text);
+        text = minifyAsset(name, text);
+        const file = path.join(ROOT, 'assets', name);
+        if (!fs.existsSync(file) || fs.readFileSync(file, 'utf8') !== text) fs.writeFileSync(file, text);
         ASSET_HASH[name] = contentHash(text);
     };
+    emit('bootstrap.css', readSrc('bootstrap.css'));     // trimmed copy, see tools/trim-bootstrap.js
     const fontFaces = INTER_FACES + '\n/* Language fonts (generated from languages.js) */\n' + fontLangs().map(fontFaceCss).join('\n');
     const core = readSrc('core.js');
 
@@ -695,7 +733,9 @@ function buildAssets() {
     emit('quiz.css', readSrc('quiz.css')
         .replace('/*__FONT_FACES__*/', () => fontFaces)
         .replace('/*__MENU_FONTS__*/', () => '/* Language names in the menu, each in its own font (generated from languages.js) */\n' + fontLangs().map(c => menuFontRule(c, '.ql-drop-menu button', 'rem')).join('\n')));
-    emit('quiz.js', readSrc('quiz.js').replace('/*__LANGUAGES__*/{}', () => JSON.stringify(quizLanguages, null, 4)));
+    emit('quiz.js', readSrc('quiz.js')
+        .replace('/*__LANGUAGES__*/{}', () => JSON.stringify(quizLanguages, null, 4))
+        .replace('/*__QUIZ_DATA__*/{}', () => JSON.stringify(QUIZ_DATA_URL)));
     for (const page of ['home', 'privacy', '404']) {
         emit(`${page}.css`, readSrc(`${page}.css`).replace('/*__FONT_FACES__*/', () => fontFaces));
         emit(`${page}.js`, readSrc(`${page}.js`));
@@ -1367,7 +1407,7 @@ function renderPage({ lang, title, bodyHtml, slug }) {
     <script data-head>
 ${HEAD_SCRIPT}
     </script>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="${assetUrl('bootstrap.css')}" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/flag-icons@7.2.3/css/flag-icons.min.css" rel="stylesheet">
     <link href="${assetUrl('site.css')}" rel="stylesheet">
 </head>
@@ -1863,6 +1903,7 @@ function stampServiceWorker() {
     const stamped = source
         .replace(/^[ \t]*\/\/ __PAGE_URLS__.*$/m, () => pageUrls)
         .replace(/^[ \t]*\/\/ __ASSET_URLS__.*$/m, () => Object.keys(ASSET_HASH).map(n => `  '${assetUrl(n, './')}',`).join('\n'))
+        .replace(/^[ \t]*\/\/ __QUIZ_DATA_URLS__.*$/m, () => Object.values(QUIZ_DATA_URL).map(u => `  './${u}',`).join('\n'))
         .replace(/__BUILD_ID__/g, BUILD_ID);
     fs.writeFileSync(outPath, stamped);
     console.log(`✓ sw.js stamped with build ID: ${BUILD_ID}`);
@@ -2079,6 +2120,8 @@ function runLanguageChecks() {
 
 function main() {
     runLanguageChecks();
+    generateQuizData();       // before the assets: quiz.js carries the hashed URL of each language's quiz data
+    writeQuizLangData();
     buildAssets();
     console.log('Building bilingual site...\n');
     for (const lang of buildLangs()) {
@@ -2103,7 +2146,6 @@ function main() {
     stampStaticPages();
     reportPhraseCoverage();
     buildSitemap();
-    generateQuizData();
     generateSearchIndex();
     stampServiceWorker();
     console.log('\nDone. Commit and push the `html` branch, then enable GitHub Pages.');

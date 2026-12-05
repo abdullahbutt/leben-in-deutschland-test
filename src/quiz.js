@@ -37,7 +37,9 @@ function updateQuizLangDropdown(lang) {
 }
 
 // ── Data & state ──────────────────────────────────────────────────────────────
-let DATA = null;         // quiz-data.json
+// Quiz data of each language (German + that language), hashed URLs filled in by the build.
+const QUIZ_DATA = /*__QUIZ_DATA__*/{};
+let DATA = null;         // quiz-data/<LANG>.json
 let LANG = 'en';        // 'en' | 'ur' | 'de'
 let quiz = {            // active quiz session
     questions: [],      // array of {q, shuffledOptions, correctIndex, yourAnswer}
@@ -422,8 +424,7 @@ async function init() {
 
     // Load quiz data
     try {
-        const r = await fetch('quiz-data.json');
-        DATA = await r.json();
+        DATA = await loadQuizData(LANG);
     } catch(e) {
         alert('Could not load quiz data. Please check your connection and reload.');
         return;
@@ -475,11 +476,30 @@ function applyUiLang() {
 }
 
 // Switch the quiz language (from the language menu)
-function setQuizLang(lang) {
+async function loadQuizData(lang) {
+    const r = await fetch(QUIZ_DATA[lang] || QUIZ_DATA.en);
+    if (!r.ok) throw new Error('quiz data ' + r.status);
+    return r.json();
+}
+
+async function setQuizLang(lang) {
     LANG = lang;
     try { localStorage.setItem('preferredLang', LANG); } catch(e){}
     updateQuizLangDropdown(LANG);
     applyUiLang();
+    // Load the new language's translations and explanations; a quiz in progress keeps its
+    // questions and answers, only the question objects are swapped for the new language's.
+    let data;
+    try { data = await loadQuizData(lang); } catch(e) { data = null; }
+    if (lang !== LANG) return;               // another language was picked meanwhile
+    if (data) {
+        DATA = data;
+        const byId = new Map();
+        DATA.general.forEach(q => byId.set(q.id, q));
+        Object.values(DATA.states).forEach(st => st.questions.forEach(q => byId.set(q.id, q)));
+        quiz.questions.forEach(item => { item.q = byId.get(item.q.id) || item.q; });
+        if (quiz.weakQuestions) quiz.weakQuestions = quiz.weakQuestions.map(q => byId.get(q.id) || q);
+    }
     buildStateGrid();
     buildGenGrid();
 }
@@ -746,7 +766,7 @@ function answerQuestion(shufflePos) {
 
     // Explanation
     const q = item.q;
-    // quiz-data.json carries exp_<lang> for every UI language; fall back to English if one is missing
+    // quiz-data/<lang>.json carries exp_<lang> (English where a translation is missing)
     const explText = q['exp_' + LANG] || q.exp_en;
     const explEl = document.getElementById('explBox');
     explEl.textContent = explText || '';
@@ -917,7 +937,7 @@ function finishQuiz() {
     // "Practice wrong answers" button — only show if there are wrong answers
     const weakBtn = document.getElementById('btnPracticeWeak');
     if (wrong.length > 0) {
-        weakBtn.textContent = `📌 ${u.practiceWeak} (${wrong.length})`;
+        weakBtn.textContent = `${u.practiceWeak} (${wrong.length})`; // the label starts with its own pin
         weakBtn.style.display = 'block';
         // Store weak question IDs for use when button is clicked
         quiz.weakQuestions = wrong.map(item => item.q);

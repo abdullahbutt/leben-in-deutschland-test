@@ -9,5 +9,10 @@
   },
   "dependencies": {
     "marked": "^12.0.2"
+  },
+  "devDependencies": {
+    "bootstrap": "^5.3.3",
+    "esbuild": "^0.24.2",
+    "purgecss": "^6.0.0"
   }
 }

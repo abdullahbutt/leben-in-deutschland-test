@@ -5,6 +5,8 @@ exclude:
   - build.js
   - bump-sw.js
   - check-quiz-data.js
+  - quiz-data.json
+  - node_modules
   - generate-quiz.js
   - locales
   - tools

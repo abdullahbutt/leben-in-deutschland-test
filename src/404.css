@@ -1,5 +1,6 @@
 /* 404 page (served by GitHub Pages for any missing URL, so assets use root-absolute paths).
    Build writes assets/404.css. Edit THIS file, then run `npm run build`. */
+/*__FONT_FACES__*/
 
 :root {
     --bg: #f0f4ff;

@@ -607,6 +607,23 @@ const fontLangs = () => buildLangs().filter(c => LANGS[c].font);
 // The inline <head> script (theme + dismissed banners before first paint), comments stripped.
 let HEAD_SCRIPT = '';
 
+// Inter (Latin + Cyrillic UI font) is served from fonts/ like the language fonts, so no page
+// sends visitors' IP addresses to Google. Variable font (weights 100-900), @fontsource-variable/inter 5.3.0, OFL 1.1.
+const INTER_SUBSETS = [
+    ['cyrillic-ext', 'U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F'],
+    ['cyrillic', 'U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116'],
+    ['latin-ext', 'U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF'],
+    ['latin', 'U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD'],
+];
+const INTER_FACES = '/* Inter, self-hosted */\n' + INTER_SUBSETS.map(([name, range]) => `@font-face {
+    font-family: 'Inter';
+    src: url('../fonts/inter-${name}-wght-normal.woff2') format('woff2');
+    font-weight: 100 900;
+    font-style: normal;
+    font-display: swap;
+    unicode-range: ${range};
+}`).join('\n');
+
 function fontFaceCss(c) {
     const f = LANGS[c].font;
     return `@font-face {
@@ -645,7 +662,7 @@ function buildAssets() {
         fs.writeFileSync(path.join(ROOT, 'assets', name), text);
         ASSET_HASH[name] = contentHash(text);
     };
-    const fontFaces = '/* Language fonts (generated from languages.js) */\n' + fontLangs().map(fontFaceCss).join('\n');
+    const fontFaces = INTER_FACES + '\n/* Language fonts (generated from languages.js) */\n' + fontLangs().map(fontFaceCss).join('\n');
     const core = readSrc('core.js');
 
     HEAD_SCRIPT = readSrc('head.js').trim().split('\n').filter(l => !/^\s*\/\//.test(l)).map(l => '    ' + l).join('\n');
@@ -664,7 +681,7 @@ function buildAssets() {
             searchField: Object.fromEntries(buildLangs().map(c => [c, LANGS[c].searchField || null])),
         })));
     emit('site.css', readSrc('site.css')
-        .replace('/*__LANG_FONTS__*/', () => '/* ---------- Per-language fonts (generated from languages.js) ---------- */\n' + langFontCss()));
+        .replace('/*__LANG_FONTS__*/', () => INTER_FACES + '\n\n/* ---------- Per-language fonts (generated from languages.js) ---------- */\n' + langFontCss()));
 
     // Quiz: language menu + header name + RTL font per language, from the registry
     const quizLanguages = Object.fromEntries(enabledLangs().map(c => {
@@ -1352,7 +1369,6 @@ ${HEAD_SCRIPT}
     </script>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/flag-icons@7.2.3/css/flag-icons.min.css" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
     <link href="${assetUrl('site.css')}" rel="stylesheet">
 </head>
 <body>
@@ -1914,6 +1930,15 @@ function buildSitemap() {
     <lastmod>${quizHtmlDate}</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.95</priority>
+  </url>`;
+
+    // Privacy policy & Impressum (one page, all languages as tabs)
+    urls += `
+  <url>
+    <loc>${SITE_BASE_URL}/privacy.html</loc>
+    <lastmod>${fileLastMod('privacy.html')}</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
   </url>`;
 
     // Per-language index pages

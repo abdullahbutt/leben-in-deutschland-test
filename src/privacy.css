@@ -76,6 +76,21 @@ main {
     margin-top: 1.75rem;
     margin-bottom: 0.6rem;
 }
+.doc h3 {
+    font-size: 1rem;
+    font-weight: 700;
+    margin-top: 1.25rem;
+    margin-bottom: 0.4rem;
+}
+.doc .address {
+    padding-inline-start: 0.9rem;
+    border-inline-start: 3px solid var(--border);
+}
+/* email addresses, URLs and German law names stay left-to-right inside rtl text */
+.doc .ltr { direction: ltr; unicode-bidi: isolate; }
+.doc a, .doc .address { overflow-wrap: anywhere; }
+/* long German words ("Datenschutzerklärung") must wrap in the heading on small phones */
+.doc h1, .doc h2, .doc h3 { overflow-wrap: break-word; hyphens: auto; }
 .doc[lang="ur"] {
     font-family: 'Jameel Noori Nastaleeq', 'Inter', serif;
     line-height: 2.2;

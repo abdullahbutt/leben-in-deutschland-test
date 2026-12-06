@@ -98,7 +98,7 @@ function applyUiLang() {
     set('txt-mode2sub',   u.mode2sub);
     set('txt-mode3title', u.mode3title);
     set('txt-mode3sub',   u.mode3sub);
-        set('txt-back',       u.back);
+    document.querySelectorAll('.txt-back').forEach(el => { el.textContent = u.back; });
     set('txt-stateTitle', u.stateTitle);
     set('txt-stateSub',   u.stateSub);
     set('txt-genTitle',   u.genTitle);

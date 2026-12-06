@@ -488,4 +488,18 @@ body {
     .btn-next, .btn-restart, .btn-secondary, .btn-pill, .timer, .ql-drop, .lang-toggle, .back-link, #btnNext { display: none !important; }
 }
 
+/* Urdu/Farsi/Arabic UI text in the LTR quiz page: without this the browser reorders numbers and
+   punctuation ("33 سوالات · 60 منٹ" showed as "سوالات · 3360 منٹ"). plaintext takes each line's
+   direction from its own first letter; text-align keeps the existing left alignment. */
+.ui-rtl :is(#txt-quizTitle, #txt-quizSub, #txt-mode1title, #txt-mode1sub, #txt-mode2title, #txt-mode2sub,
+    #txt-mode3title, #txt-mode3sub, #txt-stateTitle, #txt-stateSub, #txt-genTitle, #txt-genSub,
+    #qProgress, #qNum, #verdictWord, #scoreSub, .review-title, #btnPracticeWeak) {
+    unicode-bidi: plaintext;
+}
+.ui-rtl :is(#txt-quizTitle, #txt-quizSub, #txt-mode1title, #txt-mode1sub, #txt-mode2title, #txt-mode2sub,
+    #txt-mode3title, #txt-mode3sub, #txt-stateTitle, #txt-stateSub, #txt-genTitle, #txt-genSub,
+    #qNum, .review-title) {
+    text-align: left;
+}
+
 /*__MENU_FONTS__*/

@@ -465,6 +465,8 @@ function applyUiLang() {
     // Quiz content is always German (LTR), so never apply RTL to the body.
     // Arabic mode changes font and font-size only — not direction.
     document.body.style.direction = 'ltr';
+    // RTL UI text inside that LTR page: quiz.css lays it out per line (.ui-rtl), see there.
+    document.documentElement.classList.toggle('ui-rtl', !!(LANGUAGES[LANG] && LANGUAGES[LANG].rtl));
     var LF = LANGUAGES[LANG];
     if (LF && LF.font) {
         document.body.style.fontFamily = LF.font + ", Inter, serif";
@@ -926,8 +928,8 @@ function finishQuiz() {
             div.innerHTML = `
                 <div class="review-q">${escHtml(qText || q.de)}</div>
                 ${imgHtml}
-                <div class="review-your">✗ ${escHtml(u.yourAnswer)} ${escHtml(yourOptText)}</div>
-                <div class="review-correct">✓ ${escHtml(u.correctAnswer)} ${escHtml(correctText)}</div>
+                <div class="review-your">✗ ${uiLabel(u.yourAnswer)} ${escHtml(yourOptText)}</div>
+                <div class="review-correct">✓ ${uiLabel(u.correctAnswer)} ${escHtml(correctText)}</div>
                 ${transHtml}
             `;
             reviewEl.appendChild(div);
@@ -964,6 +966,12 @@ document.getElementById('btnRestart').addEventListener('click', () => {
 });
 
 // ── Helpers ───────────────────────────────────────────────────────────────────
+// A UI label in front of German text: <bdi> keeps an RTL label (ur/fa/ar) in its own direction,
+// so the colon stays between the label and the German answer instead of jumping to the other end.
+function uiLabel(label) {
+    return `<bdi>${escHtml(label.replace(/:\s*$/, ''))}</bdi>:`;
+}
+
 function escHtml(s) {
     return String(s||'')
         .replace(/&/g,'&amp;').replace(/</g,'&lt;')

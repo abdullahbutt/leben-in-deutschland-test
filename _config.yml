@@ -10,6 +10,7 @@ exclude:
   - generate-quiz.js
   - locales
   - tools
+  - lib
   - check-languages.js
   - strings.js
   - languages.js

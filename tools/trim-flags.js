@@ -15,6 +15,7 @@ const { LANGS } = require('../languages.js');
 // Flags used anywhere: language registry + every fi-xx class in sources, root pages and built pages.
 const used = new Set(Object.values(LANGS).map(l => l.flag).filter(Boolean));
 const files = ['build.js', 'index.html', 'quiz.html', 'privacy.html', '404.html',
+    ...fs.readdirSync(path.join(ROOT, 'lib'), { recursive: true }).filter(f => f.endsWith('.js')).map(f => 'lib/' + f.split(path.sep).join('/')),
     ...fs.readdirSync(path.join(ROOT, 'src')).filter(f => f !== 'flags.css').map(f => 'src/' + f)];
 for (const d of fs.readdirSync(ROOT)) {
     const dir = path.join(ROOT, d);

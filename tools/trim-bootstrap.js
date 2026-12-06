@@ -17,6 +17,7 @@ const { buildLangs } = require('../languages.js');
     const content = [
         ...['index.html', 'quiz.html', 'privacy.html', '404.html'].map(f => path.join(ROOT, f)),
         path.join(ROOT, 'build.js'),
+        ...fs.readdirSync(path.join(ROOT, 'lib'), { recursive: true }).filter(f => f.endsWith('.js')).map(f => path.join(ROOT, 'lib', f)),
         ...fs.readdirSync(path.join(ROOT, 'src')).map(f => path.join(ROOT, 'src', f)),
     ];
     for (const lang of buildLangs()) {

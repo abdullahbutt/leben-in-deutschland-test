@@ -90,13 +90,19 @@ function checkLanguage(code, ctx) {
     }
 
     // --- static pages -------------------------------------------------------------
-    // The quiz language menu is generated from languages.js; only its UI strings are hand-written.
-    const quiz = fs.readFileSync(path.join(ROOT, 'src', 'quiz.js'), 'utf8');
-    if (!new RegExp(`^    ${code}: \\{\\s*$`, 'm').test(quiz)) add('src/quiz.js', 'no UI block');
+    // Quiz UI text: locales/quiz.json needs a block per language with every key the English one has.
+    const quizUi = JSON.parse(fs.readFileSync(path.join(ROOT, 'locales', 'quiz.json'), 'utf8'));
+    if (!quizUi[code]) add('locales/quiz.json', 'no block');
+    else {
+        const missing = Object.keys(quizUi.en).filter(k => !quizUi[code][k]);
+        if (missing.length) add('locales/quiz.json', 'missing ' + missing.join(', '));
+    }
     const notFound = fs.readFileSync(path.join(ROOT, '404.html'), 'utf8');
     if (!notFound.includes(`href="/${code}/index.html"`)) add('404.html', 'no language link');
     const notFoundJs = fs.readFileSync(path.join(ROOT, 'src', '404.js'), 'utf8');
     if (!new RegExp(`^        ${code}: \\{ title:`, 'm').test(notFoundJs)) add('src/404.js', 'no 404 strings');
+    const coreJs = fs.readFileSync(path.join(ROOT, 'src', 'core.js'), 'utf8');
+    if (!new RegExp(`^        ${code}: \\['[^']+', '[^']+'\\],`, 'm').test(coreJs)) add('src/core.js', 'no update-banner text (UPDATE_TEXT)');
     const root = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
     if (!root.includes(`data-lang="${code}"`)) add('index.html', 'no language button in the root picker');
     if (L.font) {

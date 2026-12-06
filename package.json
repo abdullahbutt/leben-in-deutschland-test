@@ -13,6 +13,7 @@
   "devDependencies": {
     "bootstrap": "^5.3.3",
     "esbuild": "^0.24.2",
+    "flag-icons": "7.2.3",
     "purgecss": "^6.0.0"
   }
 }

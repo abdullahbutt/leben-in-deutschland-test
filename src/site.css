@@ -251,15 +251,22 @@ table tr:hover td { background: var(--table-hover); }
 [dir="rtl"] main span[lang="de"] { /* the German question line above each table (build.js isolates it) */
     font-family: 'Inter', system-ui, sans-serif;
 }
+[dir="rtl"] main span[lang="de"] { hyphens: auto; } /* long compounds break as German, so a trailing '…' never wraps alone */
 
 @media (max-width: 720px) {
-    .table-wrap table {
-        min-width: 540px;
-    }
+    /* Tables fit the screen (they used to be 540px wide and had to be swiped sideways on phones);
+       the answer cells wrap and German words hyphenate. */
     table th, table td {
         padding: 0.6rem 0.75rem;
         font-size: 0.92rem;
     }
+}
+@media (max-width: 400px) {
+    table th, table td { padding: 0.5rem 0.45rem; } /* ur/ar (larger root font) still needed 9-14px more at 320px */
+}
+@media (max-width: 720px) {
+    /* ur/ar pages scale the root font by 25-30%: keep the German column at the size other languages use */
+    [dir="rtl"] table td:nth-child(2), [dir="rtl"] table th:nth-child(2), [dir="rtl"] main span[lang="de"] { font-size: 14.72px; }
 }
 code {
     background: var(--table-stripe);
@@ -637,6 +644,11 @@ button.report-btn { cursor: pointer; }
 .wf-banner-close:hover { background: rgba(255,255,255,0.3); }
 /* dismissed banners: class set on <html> by the inline <head> script */
 .wf-banner-off .wf-banner, .install-banner-off .install-banner-wrap { display: none; }
+/* Text for screen readers only (e.g. the 'Questions' <h2> on state pages) */
+.visually-hidden {
+    position: absolute !important; width: 1px !important; height: 1px !important; padding: 0 !important; margin: -1px !important;
+    overflow: hidden !important; clip: rect(0, 0, 0, 0) !important; white-space: nowrap !important; border: 0 !important;
+}
 
 /* ---------- Top banner: install as app (language home page only) ---------- */
 .install-banner-wrap { background: linear-gradient(135deg, #1d4ed8 0%, #7c3aed 100%); color: #fff; }

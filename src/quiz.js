@@ -701,6 +701,9 @@ function renderQuestion() {
     // Question image — some questions (coat of arms, map/state identification) require a picture
     const qImageEl = document.getElementById('qImage');
     if (q.image) {
+        // Reserve the image's space before it loads (quiz-data carries the .webp size)
+        if (q.imageSize) { qImageEl.width = q.imageSize[0]; qImageEl.height = q.imageSize[1]; }
+        else { qImageEl.removeAttribute('width'); qImageEl.removeAttribute('height'); }
         qImageEl.src = q.image;
         qImageEl.alt = q.de || '';
         qImageEl.style.display = 'block';
@@ -924,7 +927,7 @@ function finishQuiz() {
                     ${cTrans ? `<div class="review-correct">✓ ${escHtml(cTrans)}</div>` : ''}
                     ${explText ? `<div class="rt-expl">${escHtml(explText)}</div>` : ''}
                 </div>` : '';
-            const imgHtml = q.image ? `<img class="review-image" src="${escHtml(q.image)}" alt="">` : '';
+            const imgHtml = q.image ? `<img class="review-image" src="${escHtml(q.image)}" alt="" loading="lazy" decoding="async">` : '';
             div.innerHTML = `
                 <div class="review-q">${escHtml(qText || q.de)}</div>
                 ${imgHtml}

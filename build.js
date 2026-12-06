@@ -599,6 +599,8 @@ const ORDERED_ALL = [...ORDERED_QUESTIONS, ...ORDERED_STATES];
 // Line endings are normalised so hashes are identical on Windows and Linux checkouts.
 const SRC_DIR = path.join(ROOT, 'src');
 const readSrc = file => fs.readFileSync(path.join(SRC_DIR, file), 'utf8').replace(/\r\n/g, '\n');
+// Width/height of the .webp copies of images/*.png (written by tools/make-webp.py).
+const IMAGE_SIZES = fs.existsSync(path.join(SRC_DIR, 'image-sizes.json')) ? JSON.parse(readSrc('image-sizes.json')) : {};
 const contentHash = text => require('crypto').createHash('sha1').update(text).digest('hex').slice(0, 10);
 const ASSET_HASH = {};                                   // 'page.js' -> '41f3974ea5'
 const assetUrl = (name, prefix = '../') => `${prefix}assets/${name}?v=${ASSET_HASH[name]}`;
@@ -619,7 +621,11 @@ function writeQuizLangData() {
     const slim = (q, L) => {
         const o = { id: q.id, de: q.de };
         if (L !== 'de' && q[L]) o[L] = q[L];
-        if (q.image) o.image = q.image;
+        if (q.image) {
+            // The site shows the smaller .webp copy (tools/make-webp.py); its size lets the quiz reserve the space.
+            const webp = q.image.replace(/\.png$/, '.webp'), size = IMAGE_SIZES[path.basename(webp)];
+            if (size) { o.image = webp; o.imageSize = size; } else o.image = q.image;
+        }
         o.correct = q.correct;
         o.options = q.options.map(opt => (L !== 'de' && opt[L] ? { de: opt.de, [L]: opt[L] } : { de: opt.de }));
         o['exp_' + L] = q['exp_' + L] || q.exp_en;    // quiz.js falls back to English the same way
@@ -701,6 +707,7 @@ function buildAssets() {
         ASSET_HASH[name] = contentHash(text);
     };
     emit('bootstrap.css', readSrc('bootstrap.css'));     // trimmed copy, see tools/trim-bootstrap.js
+    emit('flags.css', readSrc('flags.css'));             // self-hosted flag icons, see tools/trim-flags.js
     const fontFaces = INTER_FACES + '\n/* Language fonts (generated from languages.js) */\n' + fontLangs().map(fontFaceCss).join('\n');
     const core = readSrc('core.js');
 
@@ -1145,6 +1152,15 @@ function applyFlagIcons(html, lang) {
         .replace(/(<p><strong><span class="fi fi-de"[^>]*><\/span>[^<]*<\/strong> [^\n<]*?) …(?=<br>|<\/p>)/g, '$1 …')
         // On right-to-left pages the German sentence is isolated as left-to-right, otherwise its
         // trailing "…" (and other punctuation) jumped to the far end of the line.
+        // Question images: the smaller .webp copy, its size (no jump while it loads) and lazy loading.
+        .replace(/<img src="((?:\.\.\/)?images\/[^"]+)\.png"([^>]*)>/g, (m, base, rest) => {
+            const size = IMAGE_SIZES[base.split('/').pop() + '.webp'];
+            return size ? `<img src="${base}.webp" width="${size[0]}" height="${size[1]}" loading="lazy" decoding="async"${rest}>` : m;
+        })
+        // Answer tables: column 2 is German. lang="de" lets the browser hyphenate German compounds
+        // properly on narrow phones instead of cutting them anywhere ("Geschichtsu|nterricht").
+        .replace(/<div class="table-wrap"><table>[\s\S]*?<\/table><\/div>/g, t => !/<th>Deutsch<\/th>/.test(t) ? t
+            : t.replace(/(<tr>\s*<td>[^<]*<\/td>\s*)<td>/g, '$1<td lang="de">'))
         .replace(/(<p><strong><span class="fi fi-de"[^>]*><\/span>[^<]*<\/strong> )([^\n<]+?)(?=<br>|<\/p>)/g,
             (m, head, text) => LANGS[lang] && LANGS[lang].dir === 'rtl' ? `${head}<span dir="ltr" lang="de">${text}</span>` : m);
 }
@@ -1419,7 +1435,7 @@ function renderPage({ lang, title, bodyHtml, slug }) {
 ${HEAD_SCRIPT}
     </script>
     <link href="${assetUrl('bootstrap.css')}" rel="stylesheet">
-    <link href="https://cdn.jsdelivr.net/npm/flag-icons@7.2.3/css/flag-icons.min.css" rel="stylesheet">
+    <link href="${assetUrl('flags.css')}" rel="stylesheet">
     <link href="${assetUrl('site.css')}" rel="stylesheet">
 </head>
 <body>
@@ -1862,7 +1878,13 @@ function buildLang(lang) {
             const dir = LANGS[lang].dir;
             const introHtml = `<div class="state-intro" dir="${dir}">${intro}</div>`;
             bodyHtml = introHtml + bodyHtml;
+            // The questions are <h3>: give screen readers the missing <h2> level (state pages have no topic heading).
+            bodyHtml = bodyHtml.replace(/<h3 id="q-/, `<h2 class="visually-hidden">${escapeHtml((UI[lang] || UI.en).navQuestions)}</h2>\n<h3 id="q-`);
         }
+        // Every page needs one <h1>: a source without a heading (LICENSE-CONTENT) gets its first paragraph as the title.
+        if (!/<h1[\s>]/.test(bodyHtml)) bodyHtml = bodyHtml.replace(/<p>([^<]{1,200})<\/p>/, '<h1>$1</h1>');
+        // The licence text is English in every language: keep it left-to-right on ur/fa/ar pages.
+        if (slug === 'LICENSE-CONTENT' && LANGS[lang].dir === 'rtl') bodyHtml = `<div dir="ltr" lang="en">${bodyHtml}</div>`;
 
         const html = () => renderPage({ lang, title, bodyHtml, slug });
         const wrote = writeIfChanged(path.join(outDir, `${slug}.html`), html, `${lang}/${slug}.html`);
@@ -1909,14 +1931,14 @@ function generateSearchIndex() {
 function stampServiceWorker() {
     const outPath = path.join(ROOT, 'sw.js');
     const source = readSrc('sw.js');
-    // Precache every page of every language (~0.3 MB gzipped per language).
-    const pageUrls = buildLangs()
-        .flatMap(l => [`./${l}/index.html`, ...ORDERED_ALL.map(slug => `./${l}/${slug}.html`)])
-        .map(u => `  '${u}',`).join('\n');
+    // Per language: its pages (index first: the SW checks it to see which languages a visitor has) + quiz data.
+    const langUrls = Object.fromEntries(buildLangs().map(l => [l, [
+        `./${l}/index.html`, ...ORDERED_ALL.map(slug => `./${l}/${slug}.html`), `./${l}/LICENSE-CONTENT.html`,
+        ...(QUIZ_DATA_URL[l] ? [`./${QUIZ_DATA_URL[l]}`] : []),
+    ]]));
     const stamped = source
-        .replace(/^[ \t]*\/\/ __PAGE_URLS__.*$/m, () => pageUrls)
         .replace(/^[ \t]*\/\/ __ASSET_URLS__.*$/m, () => Object.keys(ASSET_HASH).map(n => `  '${assetUrl(n, './')}',`).join('\n'))
-        .replace(/^[ \t]*\/\/ __QUIZ_DATA_URLS__.*$/m, () => Object.values(QUIZ_DATA_URL).map(u => `  './${u}',`).join('\n'))
+        .replace('/*__LANG_URLS__*/{}', () => JSON.stringify(langUrls, null, 2))
         .replace(/__BUILD_ID__/g, BUILD_ID);
     fs.writeFileSync(outPath, stamped);
     console.log(`✓ sw.js stamped with build ID: ${BUILD_ID}`);

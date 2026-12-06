@@ -2,7 +2,7 @@
  * Service Worker — caches the entire site for offline use.
  *
  * Strategy:
- *   - On install: pre-cache all critical pages (the "shell")
+ *   - On install: pre-cache the shell; a language's pages + quiz data once that language is used
  *   - On fetch: try network first for HTML (fresh content when online),
  *     fall back to cache when offline.
  *   - For images, fonts, CSS from CDNs: cache-first (rarely change).
@@ -13,28 +13,21 @@
 
 // Cache key includes a build timestamp so every deploy invalidates the cache.
 // The build timestamp is replaced at build time by build.js.
-const CACHE_VERSION = '2026-12-06T10-27-18-935Z';
+const CACHE_VERSION = '2026-12-06T12-45-22-091Z';
 const CACHE_NAME = `gct-cache-${CACHE_VERSION}`;
 
-// All same-origin pages to pre-cache on install
+// The shell, pre-cached on install (small: root pages, assets, icons)
 const PRECACHE_URLS = [
   './',
   './index.html',
   './quiz.html',
-  './quiz-data/en.json?v=5e45210ea0',
-  './quiz-data/de.json?v=87503b0d8c',
-  './quiz-data/tr.json?v=013dd9a86e',
-  './quiz-data/ru.json?v=1bfdfbd8e1',
-  './quiz-data/uk.json?v=d8e366ae51',
-  './quiz-data/ur.json?v=da22eb7557',
-  './quiz-data/fa.json?v=5f300a6a72',
-  './quiz-data/ar.json?v=d516113663',
   './assets/bootstrap.css?v=f1789c22c2',
-  './assets/core.js?v=d7bdd37d45',
-  './assets/page.js?v=6c7c412275',
-  './assets/site.css?v=9887a0eb3e',
-  './assets/quiz.css?v=7c175ea817',
-  './assets/quiz.js?v=e4a44278be',
+  './assets/flags.css?v=3e425316da',
+  './assets/core.js?v=da90bb1773',
+  './assets/page.js?v=0b0976b52d',
+  './assets/site.css?v=bd22a99ef9',
+  './assets/quiz.css?v=a164999acc',
+  './assets/quiz.js?v=ed2e6fbfe7',
   './assets/home.css?v=60dbd3c65b',
   './assets/home.js?v=725488ea1f',
   './assets/privacy.css?v=e24ff4103e',
@@ -49,193 +42,239 @@ const PRECACHE_URLS = [
   './icons/192.png',
   './icons/512.png',
   './icons/180.png',
-  './en/index.html',
-  './en/questions-001-050.html',
-  './en/questions-051-100.html',
-  './en/questions-101-150.html',
-  './en/questions-151-200.html',
-  './en/questions-201-250.html',
-  './en/questions-251-300.html',
-  './en/baden-wuerttemberg.html',
-  './en/bayern.html',
-  './en/berlin.html',
-  './en/brandenburg.html',
-  './en/bremen.html',
-  './en/hamburg.html',
-  './en/hessen.html',
-  './en/mecklenburg-vorpommern.html',
-  './en/niedersachsen.html',
-  './en/nordrhein-westfalen.html',
-  './en/rheinland-pfalz.html',
-  './en/saarland.html',
-  './en/sachsen.html',
-  './en/sachsen-anhalt.html',
-  './en/schleswig-holstein.html',
-  './en/thueringen.html',
-  './ur/index.html',
-  './ur/questions-001-050.html',
-  './ur/questions-051-100.html',
-  './ur/questions-101-150.html',
-  './ur/questions-151-200.html',
-  './ur/questions-201-250.html',
-  './ur/questions-251-300.html',
-  './ur/baden-wuerttemberg.html',
-  './ur/bayern.html',
-  './ur/berlin.html',
-  './ur/brandenburg.html',
-  './ur/bremen.html',
-  './ur/hamburg.html',
-  './ur/hessen.html',
-  './ur/mecklenburg-vorpommern.html',
-  './ur/niedersachsen.html',
-  './ur/nordrhein-westfalen.html',
-  './ur/rheinland-pfalz.html',
-  './ur/saarland.html',
-  './ur/sachsen.html',
-  './ur/sachsen-anhalt.html',
-  './ur/schleswig-holstein.html',
-  './ur/thueringen.html',
-  './ar/index.html',
-  './ar/questions-001-050.html',
-  './ar/questions-051-100.html',
-  './ar/questions-101-150.html',
-  './ar/questions-151-200.html',
-  './ar/questions-201-250.html',
-  './ar/questions-251-300.html',
-  './ar/baden-wuerttemberg.html',
-  './ar/bayern.html',
-  './ar/berlin.html',
-  './ar/brandenburg.html',
-  './ar/bremen.html',
-  './ar/hamburg.html',
-  './ar/hessen.html',
-  './ar/mecklenburg-vorpommern.html',
-  './ar/niedersachsen.html',
-  './ar/nordrhein-westfalen.html',
-  './ar/rheinland-pfalz.html',
-  './ar/saarland.html',
-  './ar/sachsen.html',
-  './ar/sachsen-anhalt.html',
-  './ar/schleswig-holstein.html',
-  './ar/thueringen.html',
-  './de/index.html',
-  './de/questions-001-050.html',
-  './de/questions-051-100.html',
-  './de/questions-101-150.html',
-  './de/questions-151-200.html',
-  './de/questions-201-250.html',
-  './de/questions-251-300.html',
-  './de/baden-wuerttemberg.html',
-  './de/bayern.html',
-  './de/berlin.html',
-  './de/brandenburg.html',
-  './de/bremen.html',
-  './de/hamburg.html',
-  './de/hessen.html',
-  './de/mecklenburg-vorpommern.html',
-  './de/niedersachsen.html',
-  './de/nordrhein-westfalen.html',
-  './de/rheinland-pfalz.html',
-  './de/saarland.html',
-  './de/sachsen.html',
-  './de/sachsen-anhalt.html',
-  './de/schleswig-holstein.html',
-  './de/thueringen.html',
-  './tr/index.html',
-  './tr/questions-001-050.html',
-  './tr/questions-051-100.html',
-  './tr/questions-101-150.html',
-  './tr/questions-151-200.html',
-  './tr/questions-201-250.html',
-  './tr/questions-251-300.html',
-  './tr/baden-wuerttemberg.html',
-  './tr/bayern.html',
-  './tr/berlin.html',
-  './tr/brandenburg.html',
-  './tr/bremen.html',
-  './tr/hamburg.html',
-  './tr/hessen.html',
-  './tr/mecklenburg-vorpommern.html',
-  './tr/niedersachsen.html',
-  './tr/nordrhein-westfalen.html',
-  './tr/rheinland-pfalz.html',
-  './tr/saarland.html',
-  './tr/sachsen.html',
-  './tr/sachsen-anhalt.html',
-  './tr/schleswig-holstein.html',
-  './tr/thueringen.html',
-  './ru/index.html',
-  './ru/questions-001-050.html',
-  './ru/questions-051-100.html',
-  './ru/questions-101-150.html',
-  './ru/questions-151-200.html',
-  './ru/questions-201-250.html',
-  './ru/questions-251-300.html',
-  './ru/baden-wuerttemberg.html',
-  './ru/bayern.html',
-  './ru/berlin.html',
-  './ru/brandenburg.html',
-  './ru/bremen.html',
-  './ru/hamburg.html',
-  './ru/hessen.html',
-  './ru/mecklenburg-vorpommern.html',
-  './ru/niedersachsen.html',
-  './ru/nordrhein-westfalen.html',
-  './ru/rheinland-pfalz.html',
-  './ru/saarland.html',
-  './ru/sachsen.html',
-  './ru/sachsen-anhalt.html',
-  './ru/schleswig-holstein.html',
-  './ru/thueringen.html',
-  './uk/index.html',
-  './uk/questions-001-050.html',
-  './uk/questions-051-100.html',
-  './uk/questions-101-150.html',
-  './uk/questions-151-200.html',
-  './uk/questions-201-250.html',
-  './uk/questions-251-300.html',
-  './uk/baden-wuerttemberg.html',
-  './uk/bayern.html',
-  './uk/berlin.html',
-  './uk/brandenburg.html',
-  './uk/bremen.html',
-  './uk/hamburg.html',
-  './uk/hessen.html',
-  './uk/mecklenburg-vorpommern.html',
-  './uk/niedersachsen.html',
-  './uk/nordrhein-westfalen.html',
-  './uk/rheinland-pfalz.html',
-  './uk/saarland.html',
-  './uk/sachsen.html',
-  './uk/sachsen-anhalt.html',
-  './uk/schleswig-holstein.html',
-  './uk/thueringen.html',
-  './fa/index.html',
-  './fa/questions-001-050.html',
-  './fa/questions-051-100.html',
-  './fa/questions-101-150.html',
-  './fa/questions-151-200.html',
-  './fa/questions-201-250.html',
-  './fa/questions-251-300.html',
-  './fa/baden-wuerttemberg.html',
-  './fa/bayern.html',
-  './fa/berlin.html',
-  './fa/brandenburg.html',
-  './fa/bremen.html',
-  './fa/hamburg.html',
-  './fa/hessen.html',
-  './fa/mecklenburg-vorpommern.html',
-  './fa/niedersachsen.html',
-  './fa/nordrhein-westfalen.html',
-  './fa/rheinland-pfalz.html',
-  './fa/saarland.html',
-  './fa/sachsen.html',
-  './fa/sachsen-anhalt.html',
-  './fa/schleswig-holstein.html',
-  './fa/thueringen.html',
 ];
 
-// Install: pre-cache all known pages
+// Each language's pages + its quiz data (generated by build.js). They are cached once the visitor
+// uses that language (core.js sends CACHE_LANG), not all languages on install (that was ~1.7 MB).
+const LANG_URLS = {
+  "en": [
+    "./en/index.html",
+    "./en/questions-001-050.html",
+    "./en/questions-051-100.html",
+    "./en/questions-101-150.html",
+    "./en/questions-151-200.html",
+    "./en/questions-201-250.html",
+    "./en/questions-251-300.html",
+    "./en/baden-wuerttemberg.html",
+    "./en/bayern.html",
+    "./en/berlin.html",
+    "./en/brandenburg.html",
+    "./en/bremen.html",
+    "./en/hamburg.html",
+    "./en/hessen.html",
+    "./en/mecklenburg-vorpommern.html",
+    "./en/niedersachsen.html",
+    "./en/nordrhein-westfalen.html",
+    "./en/rheinland-pfalz.html",
+    "./en/saarland.html",
+    "./en/sachsen.html",
+    "./en/sachsen-anhalt.html",
+    "./en/schleswig-holstein.html",
+    "./en/thueringen.html",
+    "./en/LICENSE-CONTENT.html",
+    "./quiz-data/en.json?v=533ca7c2af"
+  ],
+  "ur": [
+    "./ur/index.html",
+    "./ur/questions-001-050.html",
+    "./ur/questions-051-100.html",
+    "./ur/questions-101-150.html",
+    "./ur/questions-151-200.html",
+    "./ur/questions-201-250.html",
+    "./ur/questions-251-300.html",
+    "./ur/baden-wuerttemberg.html",
+    "./ur/bayern.html",
+    "./ur/berlin.html",
+    "./ur/brandenburg.html",
+    "./ur/bremen.html",
+    "./ur/hamburg.html",
+    "./ur/hessen.html",
+    "./ur/mecklenburg-vorpommern.html",
+    "./ur/niedersachsen.html",
+    "./ur/nordrhein-westfalen.html",
+    "./ur/rheinland-pfalz.html",
+    "./ur/saarland.html",
+    "./ur/sachsen.html",
+    "./ur/sachsen-anhalt.html",
+    "./ur/schleswig-holstein.html",
+    "./ur/thueringen.html",
+    "./ur/LICENSE-CONTENT.html",
+    "./quiz-data/ur.json?v=1150e3fa93"
+  ],
+  "ar": [
+    "./ar/index.html",
+    "./ar/questions-001-050.html",
+    "./ar/questions-051-100.html",
+    "./ar/questions-101-150.html",
+    "./ar/questions-151-200.html",
+    "./ar/questions-201-250.html",
+    "./ar/questions-251-300.html",
+    "./ar/baden-wuerttemberg.html",
+    "./ar/bayern.html",
+    "./ar/berlin.html",
+    "./ar/brandenburg.html",
+    "./ar/bremen.html",
+    "./ar/hamburg.html",
+    "./ar/hessen.html",
+    "./ar/mecklenburg-vorpommern.html",
+    "./ar/niedersachsen.html",
+    "./ar/nordrhein-westfalen.html",
+    "./ar/rheinland-pfalz.html",
+    "./ar/saarland.html",
+    "./ar/sachsen.html",
+    "./ar/sachsen-anhalt.html",
+    "./ar/schleswig-holstein.html",
+    "./ar/thueringen.html",
+    "./ar/LICENSE-CONTENT.html",
+    "./quiz-data/ar.json?v=65790c03b8"
+  ],
+  "de": [
+    "./de/index.html",
+    "./de/questions-001-050.html",
+    "./de/questions-051-100.html",
+    "./de/questions-101-150.html",
+    "./de/questions-151-200.html",
+    "./de/questions-201-250.html",
+    "./de/questions-251-300.html",
+    "./de/baden-wuerttemberg.html",
+    "./de/bayern.html",
+    "./de/berlin.html",
+    "./de/brandenburg.html",
+    "./de/bremen.html",
+    "./de/hamburg.html",
+    "./de/hessen.html",
+    "./de/mecklenburg-vorpommern.html",
+    "./de/niedersachsen.html",
+    "./de/nordrhein-westfalen.html",
+    "./de/rheinland-pfalz.html",
+    "./de/saarland.html",
+    "./de/sachsen.html",
+    "./de/sachsen-anhalt.html",
+    "./de/schleswig-holstein.html",
+    "./de/thueringen.html",
+    "./de/LICENSE-CONTENT.html",
+    "./quiz-data/de.json?v=7a0780524c"
+  ],
+  "tr": [
+    "./tr/index.html",
+    "./tr/questions-001-050.html",
+    "./tr/questions-051-100.html",
+    "./tr/questions-101-150.html",
+    "./tr/questions-151-200.html",
+    "./tr/questions-201-250.html",
+    "./tr/questions-251-300.html",
+    "./tr/baden-wuerttemberg.html",
+    "./tr/bayern.html",
+    "./tr/berlin.html",
+    "./tr/brandenburg.html",
+    "./tr/bremen.html",
+    "./tr/hamburg.html",
+    "./tr/hessen.html",
+    "./tr/mecklenburg-vorpommern.html",
+    "./tr/niedersachsen.html",
+    "./tr/nordrhein-westfalen.html",
+    "./tr/rheinland-pfalz.html",
+    "./tr/saarland.html",
+    "./tr/sachsen.html",
+    "./tr/sachsen-anhalt.html",
+    "./tr/schleswig-holstein.html",
+    "./tr/thueringen.html",
+    "./tr/LICENSE-CONTENT.html",
+    "./quiz-data/tr.json?v=224a950018"
+  ],
+  "ru": [
+    "./ru/index.html",
+    "./ru/questions-001-050.html",
+    "./ru/questions-051-100.html",
+    "./ru/questions-101-150.html",
+    "./ru/questions-151-200.html",
+    "./ru/questions-201-250.html",
+    "./ru/questions-251-300.html",
+    "./ru/baden-wuerttemberg.html",
+    "./ru/bayern.html",
+    "./ru/berlin.html",
+    "./ru/brandenburg.html",
+    "./ru/bremen.html",
+    "./ru/hamburg.html",
+    "./ru/hessen.html",
+    "./ru/mecklenburg-vorpommern.html",
+    "./ru/niedersachsen.html",
+    "./ru/nordrhein-westfalen.html",
+    "./ru/rheinland-pfalz.html",
+    "./ru/saarland.html",
+    "./ru/sachsen.html",
+    "./ru/sachsen-anhalt.html",
+    "./ru/schleswig-holstein.html",
+    "./ru/thueringen.html",
+    "./ru/LICENSE-CONTENT.html",
+    "./quiz-data/ru.json?v=b654201f3d"
+  ],
+  "uk": [
+    "./uk/index.html",
+    "./uk/questions-001-050.html",
+    "./uk/questions-051-100.html",
+    "./uk/questions-101-150.html",
+    "./uk/questions-151-200.html",
+    "./uk/questions-201-250.html",
+    "./uk/questions-251-300.html",
+    "./uk/baden-wuerttemberg.html",
+    "./uk/bayern.html",
+    "./uk/berlin.html",
+    "./uk/brandenburg.html",
+    "./uk/bremen.html",
+    "./uk/hamburg.html",
+    "./uk/hessen.html",
+    "./uk/mecklenburg-vorpommern.html",
+    "./uk/niedersachsen.html",
+    "./uk/nordrhein-westfalen.html",
+    "./uk/rheinland-pfalz.html",
+    "./uk/saarland.html",
+    "./uk/sachsen.html",
+    "./uk/sachsen-anhalt.html",
+    "./uk/schleswig-holstein.html",
+    "./uk/thueringen.html",
+    "./uk/LICENSE-CONTENT.html",
+    "./quiz-data/uk.json?v=b7b56bc32d"
+  ],
+  "fa": [
+    "./fa/index.html",
+    "./fa/questions-001-050.html",
+    "./fa/questions-051-100.html",
+    "./fa/questions-101-150.html",
+    "./fa/questions-151-200.html",
+    "./fa/questions-201-250.html",
+    "./fa/questions-251-300.html",
+    "./fa/baden-wuerttemberg.html",
+    "./fa/bayern.html",
+    "./fa/berlin.html",
+    "./fa/brandenburg.html",
+    "./fa/bremen.html",
+    "./fa/hamburg.html",
+    "./fa/hessen.html",
+    "./fa/mecklenburg-vorpommern.html",
+    "./fa/niedersachsen.html",
+    "./fa/nordrhein-westfalen.html",
+    "./fa/rheinland-pfalz.html",
+    "./fa/saarland.html",
+    "./fa/sachsen.html",
+    "./fa/sachsen-anhalt.html",
+    "./fa/schleswig-holstein.html",
+    "./fa/thueringen.html",
+    "./fa/LICENSE-CONTENT.html",
+    "./quiz-data/fa.json?v=db5881af23"
+  ]
+};
+
+async function cacheLanguage(lang) {
+  const urls = LANG_URLS[lang];
+  if (!urls) return;
+  const cache = await caches.open(CACHE_NAME);
+  await Promise.allSettled(urls.map(async (u) => {
+    if (!(await cache.match(u))) await cache.add(u);
+  }));
+}
+
+// Install: pre-cache the shell
 self.addEventListener('install', (event) => {
   event.waitUntil(
     caches.open(CACHE_NAME).then((cache) => {
@@ -252,7 +291,16 @@ self.addEventListener('install', (event) => {
 self.addEventListener('activate', (event) => {
   event.waitUntil((async () => {
     const keys = await caches.keys();
-    await Promise.all(keys.filter((k) => k !== CACHE_NAME).map((k) => caches.delete(k)));
+    const oldKeys = keys.filter((k) => k !== CACHE_NAME);
+    // Languages the visitor already had offline stay offline after an update.
+    const keepLangs = [];
+    for (const k of oldKeys) {
+      const old = await caches.open(k);
+      for (const lang of Object.keys(LANG_URLS)) {
+        if (!keepLangs.includes(lang) && await old.match(LANG_URLS[lang][0])) keepLangs.push(lang);
+      }
+    }
+    await Promise.all(oldKeys.map((k) => caches.delete(k)));
     await self.clients.claim();
     // Tell every open client that a new SW just took over so the page can show
     // an "update available — tap to refresh" banner.
@@ -260,6 +308,7 @@ self.addEventListener('activate', (event) => {
     for (const c of allClients) {
       c.postMessage({ type: 'SW_UPDATED', version: CACHE_VERSION });
     }
+    for (const lang of keepLangs) await cacheLanguage(lang);
   })());
 });
 
@@ -267,6 +316,10 @@ self.addEventListener('activate', (event) => {
 self.addEventListener('message', (event) => {
   if (event.data && event.data.type === 'SKIP_WAITING') {
     self.skipWaiting();
+  }
+  // A page of language X was opened: keep all of X's pages and quiz data offline
+  if (event.data && event.data.type === 'CACHE_LANG') {
+    event.waitUntil(cacheLanguage(event.data.lang));
   }
 });
 
@@ -324,10 +377,7 @@ self.addEventListener('fetch', (event) => {
       if (cached) return cached;
       return fetch(req).then((response) => {
         // Only cache successful, basic-type responses
-        if (response.ok && (url.origin === self.location.origin ||
-                            url.hostname.includes('jsdelivr.net') ||
-                            url.hostname.includes('googleapis.com') ||
-                            url.hostname.includes('gstatic.com'))) {
+        if (response.ok && url.origin === self.location.origin) { // everything is self-hosted now
           const respClone = response.clone();
           caches.open(CACHE_NAME).then((cache) => cache.put(req, respClone));
         }

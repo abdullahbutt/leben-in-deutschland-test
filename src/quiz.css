@@ -131,7 +131,7 @@ body {
     padding: 0 1rem;
     width: 100%;
 }
-.mode-title { font-size: 1.75rem; font-weight: 800; margin-bottom: .5rem; }
+.mode-title { font-size: 1.75rem; font-weight: 800; margin-bottom: .5rem; line-height: inherit; color: inherit; } /* an <h1> that looks like the old <p> */
 .mode-sub   { color: var(--muted); margin-bottom: 2rem; }
 .mode-card {
     background: var(--card);
@@ -147,7 +147,7 @@ body {
 }
 .mode-card:hover { border-color: var(--primary); box-shadow: var(--shadow); transform: translateY(-2px); }
 .mode-icon { font-size: 2rem; flex-shrink: 0; }
-.mode-card h3 { font-size: 1.1rem; font-weight: 700; margin: 0 0 .3rem; }
+.mode-card h2 { font-size: 1.1rem; font-weight: 700; margin: 0 0 .3rem; }
 .mode-card p  { font-size: .9rem; color: var(--muted); margin: 0; }
 /* Language toggle */
 .lang-toggle {
@@ -462,7 +462,7 @@ body {
 .back-link:hover { color: var(--primary); }
 #quizBackHome { margin-bottom: 1rem; }
 #btnNewQuiz { margin-top: .5rem; }
-.q-image { max-width: 100%; border-radius: .5rem; margin: .75rem 0; }
+.q-image { max-width: 100%; height: auto; border-radius: .5rem; margin: .75rem 0; }
 .info-badge {
     display: inline-block;
     background: color-mix(in srgb, var(--primary) 12%, transparent);

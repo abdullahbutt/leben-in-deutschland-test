@@ -34,13 +34,26 @@
     const swUrl = document.currentScript && new URL('../sw.js', document.currentScript.src).href;
     if (!swUrl || !('serviceWorker' in navigator)) return;
 
+    const UPDATE_TEXT = {
+        en: ['New version available', 'Refresh'],
+        de: ['Neue Version verfügbar', 'Aktualisieren'],
+        tr: ['Yeni sürüm mevcut', 'Yenile'],
+        ru: ['Доступна новая версия', 'Обновить'],
+        uk: ['Доступна нова версія', 'Оновити'],
+        ur: ['نیا ورژن دستیاب ہے', 'ریفریش کریں'],
+        fa: ['نسخهٔ جدید آماده است', 'بارگذاری دوباره'],
+        ar: ['يتوفر إصدار جديد', 'تحديث'],
+    };
+
     function showUpdateBanner(waitingWorker) {
         if (document.getElementById('updateBanner')) return;
         const bar = document.createElement('div');
         bar.id = 'updateBanner';
         bar.setAttribute('role', 'status');
-        bar.innerHTML = '🔄 New version available — <button id="updateBtn">Refresh</button>';
-        bar.style.cssText = 'position:fixed;left:50%;bottom:1rem;transform:translateX(-50%);background:#1d4ed8;color:#fff;padding:0.6rem 1rem;border-radius:0.5rem;font-size:0.9rem;box-shadow:0 0.5rem 1.25rem rgba(0,0,0,0.3);z-index:1060;display:flex;gap:0.6rem;align-items:center';
+        // In the page language (the quiz keeps <html lang> in step with its language menu). New language: add it here.
+        const t = UPDATE_TEXT[document.documentElement.lang] || UPDATE_TEXT.en;
+        bar.innerHTML = '<span>🔄 ' + t[0] + '</span> <button id="updateBtn">' + t[1] + '</button>';
+        bar.style.cssText = 'position:fixed;left:50%;bottom:1rem;transform:translateX(-50%);width:max-content;max-width:calc(100% - 2rem);background:#1d4ed8;color:#fff;padding:0.6rem 1rem;border-radius:0.5rem;font-size:0.9rem;box-shadow:0 0.5rem 1.25rem rgba(0,0,0,0.3);z-index:1060;display:flex;gap:0.6rem;align-items:center';
         document.body.appendChild(bar);
         const btn = document.getElementById('updateBtn');
         btn.style.cssText = 'background:#fff;color:#1d4ed8;border:0;padding:0.3rem 0.75rem;border-radius:0.35rem;font-weight:600;cursor:pointer;font-size:0.85rem';
@@ -76,6 +89,15 @@
                 reloading = true;
                 window.location.reload();
             });
+
+            // Keep this visitor's language offline (its pages + quiz data), not all 8 languages:
+            // language pages live in /<lang>/, the quiz uses ?lang= or the saved preference.
+            const m = location.pathname.match(/\/([a-z]{2})\/[^/]*$/);
+            let lang = m && m[1];
+            if (!lang && /\/quiz\.html$/.test(location.pathname)) {
+                try { lang = new URLSearchParams(location.search).get('lang') || localStorage.getItem('preferredLang') || 'en'; } catch (e) { lang = 'en'; }
+            }
+            if (lang) navigator.serviceWorker.ready.then(r => r.active && r.active.postMessage({ type: 'CACHE_LANG', lang }));
         } catch (e) { /* SW unavailable, no problem */ }
     });
 })();

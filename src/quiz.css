@@ -109,6 +109,7 @@ body {
 .ql-drop-menu button .fi { font-size: .85rem; flex-shrink: 0; }
 .ql-drop-menu button:hover { background: color-mix(in srgb,var(--primary) 8%,var(--card)); }
 .ql-drop-menu button.active { background: color-mix(in srgb,var(--primary) 12%,var(--card)); color: var(--primary); font-weight: 700; }
+[data-bs-theme="dark"] .ql-drop-menu button.active { color: #60a5fa; } /* --primary was 4.16:1 in dark mode */
 .ql-drop.open .ql-drop-menu { display: block; }
 .btn-pill {
     background: transparent;

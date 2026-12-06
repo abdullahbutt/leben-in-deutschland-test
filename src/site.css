@@ -787,6 +787,7 @@ button.report-btn { cursor: pointer; }
 .idx-how strong { color: var(--page-text); }
 .idx-how a { color: var(--primary); font-weight: 600; }
 [data-bs-theme="dark"] .idx-how a { color: #60a5fa; } /* --primary was 4.44:1 on the green box in dark mode */
+[data-bs-theme="dark"] .lang-dropdown-menu a.active { color: #60a5fa; } /* --primary was 4.16:1 on the selected row in dark mode */
 .idx-section-title {
     font-size: 1.1rem;
     font-weight: 700;

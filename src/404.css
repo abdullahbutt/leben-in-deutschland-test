@@ -94,6 +94,9 @@ p.lede {
     font-size: 0.95rem;
 }
 .home-btn:hover { background: var(--primary-hover); }
+/* Dark mode: white text needs a darker blue than --primary (#3b82f6 gives 3.7:1, #2563eb 5.2:1) */
+[data-bs-theme="dark"] .home-btn { background: #2563eb; }
+[data-bs-theme="dark"] .home-btn:hover { background: #1d4ed8; }
 .lang-list {
     margin-top: 1.5rem;
     padding-top: 1.5rem;

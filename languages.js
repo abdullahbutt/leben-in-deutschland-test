@@ -74,6 +74,9 @@ const LANGS = {
         font: {
             family: 'Indopak Nastaleeq',
             file: 'Indopak-nastaleeq-hanafi-normal-v4.2.2-with-waqf-lazmi.woff2',
+            // This font has EMPTY glyphs for ( ) - and the dashes U+2010-2014, so they rendered invisible
+            // ("(Bayern)" showed as "Bayern"). Leave them out so the next font in the stack draws them.
+            unicodeRange: 'U+0000-0027, U+002A-002C, U+002E-200F, U+2015-10FFFF',
             rootSize: '125%',
             lineHeight: 2,
             menuSize: '1.2rem',

@@ -208,6 +208,7 @@ footer {
     line-height: 1;
     cursor: pointer;
     padding: .2rem .4rem;
+    min-width: 28px; min-height: 28px; /* tap target (was 26x22) */
 }
 .install-banner-close:hover { opacity: 1; }
 .install-banner-panel { padding-top: .5rem; }

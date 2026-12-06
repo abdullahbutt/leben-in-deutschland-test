@@ -458,7 +458,7 @@ body {
 /* Misc */
 .section-title { font-weight: 800; font-size: 1.3rem; margin-bottom: .4rem; }
 .section-sub   { color: var(--muted); margin-bottom: 1.5rem; font-size: .9rem; }
-.back-link { color: var(--muted); font-size: .9rem; cursor: pointer; border: 0; background: transparent; margin-bottom: 1.25rem; display: inline-block; }
+.back-link { color: var(--muted); font-size: .9rem; cursor: pointer; border: 0; background: transparent; margin-bottom: 1.25rem; display: inline-block; min-height: 24px; /* tap target */ }
 .back-link:hover { color: var(--primary); }
 #quizBackHome { margin-bottom: 1rem; }
 #btnNewQuiz { margin-top: .5rem; }

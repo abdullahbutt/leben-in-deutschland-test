@@ -160,6 +160,12 @@ body {
     .nav-actions .btn-quiz, .nav-actions .btn-theme { padding: 4.8px 9.6px; }
     .lang-dropdown-btn { padding: 4.48px 9.6px; }
 }
+/* Narrow phones: the site name gets its own row and the buttons go underneath. Side by side, the name
+   was squeezed into a 60-130px column (ru 6 lines, de/uk 5, Urdu split the word 'شہریت' in two). */
+@media (max-width: 360px) {
+    .site-nav .container-fluid { flex-wrap: wrap; row-gap: 6px; }
+    .site-nav .brand { flex: 1 0 100%; }
+}
 main {
     max-width: 960px;
     margin: 2rem auto;
@@ -241,7 +247,8 @@ table tr:hover td { background: var(--table-hover); }
 /* Table cells on ur/fa/ar pages use the language font (generated rules at the end of
    this file); the German column (2) stays in Inter. */
 [dir="rtl"] table td:nth-child(2),
-[dir="rtl"] table th:nth-child(2) {
+[dir="rtl"] table th:nth-child(2),
+[dir="rtl"] main span[lang="de"] { /* the German question line above each table (build.js isolates it) */
     font-family: 'Inter', system-ui, sans-serif;
 }
 
@@ -487,6 +494,7 @@ footer a { text-decoration: none; }
     border: none;
     cursor: pointer;
     padding: 0;
+    min-height: 24px; /* tap target */
     text-decoration: underline;
 }
 .progress-tracker .pt-reset:hover { color: var(--primary); }
@@ -648,6 +656,7 @@ button.report-btn { cursor: pointer; }
     line-height: 1;
     cursor: pointer;
     padding: .2rem .4rem;
+    min-width: 28px; min-height: 28px; /* tap target (was 26x22) */
 }
 .install-banner-close:hover { opacity: 1; }
 .install-banner-panel { padding-top: .5rem; }
@@ -765,6 +774,7 @@ button.report-btn { cursor: pointer; }
 }
 .idx-how strong { color: var(--page-text); }
 .idx-how a { color: var(--primary); font-weight: 600; }
+[data-bs-theme="dark"] .idx-how a { color: #60a5fa; } /* --primary was 4.44:1 on the green box in dark mode */
 .idx-section-title {
     font-size: 1.1rem;
     font-weight: 700;

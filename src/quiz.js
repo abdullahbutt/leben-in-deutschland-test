@@ -389,7 +389,7 @@ const UI = {
         tryAgain: '🔄 دوباره تلاش کنید',
         cancelQuiz: 'لغو',
         newQuiz: '→ انتخاب آزمون دیگر',
-        backHome: '→ بازگشت به راهنما',
+        backHome: '← بازگشت به راهنما',
         correctLabel: '✓ درست!',
         wrongLabel: '✗ نادرست',
         practiceWeak: '📌 تمرین اشتباه‌ها',

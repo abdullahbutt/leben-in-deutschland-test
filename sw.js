@@ -13,7 +13,7 @@
 
 // Cache key includes a build timestamp so every deploy invalidates the cache.
 // The build timestamp is replaced at build time by build.js.
-const CACHE_VERSION = '2026-12-06T09-28-56-244Z';
+const CACHE_VERSION = '2026-12-06T10-27-18-935Z';
 const CACHE_NAME = `gct-cache-${CACHE_VERSION}`;
 
 // All same-origin pages to pre-cache on install
@@ -32,14 +32,14 @@ const PRECACHE_URLS = [
   './assets/bootstrap.css?v=f1789c22c2',
   './assets/core.js?v=d7bdd37d45',
   './assets/page.js?v=6c7c412275',
-  './assets/site.css?v=0156118890',
-  './assets/quiz.css?v=75a5829f03',
-  './assets/quiz.js?v=92346b26a9',
-  './assets/home.css?v=02d44a2f43',
+  './assets/site.css?v=9887a0eb3e',
+  './assets/quiz.css?v=7c175ea817',
+  './assets/quiz.js?v=e4a44278be',
+  './assets/home.css?v=60dbd3c65b',
   './assets/home.js?v=725488ea1f',
-  './assets/privacy.css?v=d0f128aee8',
+  './assets/privacy.css?v=e24ff4103e',
   './assets/privacy.js?v=8e2ceadf89',
-  './assets/404.css?v=e96ae3c29f',
+  './assets/404.css?v=12b59480bd',
   './assets/404.js?v=4e7cd909f1',
   './privacy.html',
   './sitemap.xml',

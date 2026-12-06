@@ -298,8 +298,8 @@ const UI = {
         siteTitle: 'جرمن شہریت کا امتحان',
         home: 'ہوم',
         switchTo: 'English',
-        back: 'ہوم پر واپس →',
-        changeLang: 'زبان تبدیل کریں →',
+        back: '→ ہوم پر واپس',
+        changeLang: '→ زبان تبدیل کریں',
         backToTop: 'اوپر جائیں',
         pickerHint: 'زبان تبدیل کریں',
         questionsHeading: 'سوالات',
@@ -316,8 +316,8 @@ const UI = {
         wfBannerText: 'شہریت کی تیاری کر رہے ہیں؟ wordFeather کے ساتھ جرمن الفاظ سیکھیں۔',
         wfBannerCta: 'مفت آزمائیں ↗',
         lastUpdated: 'آخری اپڈیٹ',
-        navPrev: 'پچھلا →',
-        navNext: '← اگلا',
+        navPrev: '→ پچھلا',
+        navNext: 'اگلا ←',
         navJump: 'جائیں:',
         navQuestions: 'سوالات',
         navStates: 'ریاستیں',
@@ -341,8 +341,8 @@ const UI = {
         siteTitle: 'اختبار الجنسية الألمانية',
         home: 'الرئيسية',
         switchTo: 'English',
-        back: 'العودة إلى الرئيسية ←',
-        changeLang: 'تغيير اللغة ←',
+        back: '→ العودة إلى الرئيسية',
+        changeLang: '→ تغيير اللغة',
         backToTop: 'العودة إلى الأعلى',
         pickerHint: 'تغيير اللغة',
         questionsHeading: 'الأسئلة',
@@ -488,8 +488,8 @@ const UI = {
         wfBannerText: 'Готовитесь к получению гражданства? Изучайте немецкую лексику с wordFeather.',
         wfBannerCta: 'Попробовать бесплатно ↗',
         lastUpdated: 'Обновлено',
-        navPrev: '← Предыдущие',
-        navNext: 'Следующие →',
+        navPrev: '← Назад',
+        navNext: 'Далее →',
         navJump: 'Перейти:',
         navQuestions: 'Вопросы',
         navStates: 'Земли',
@@ -666,7 +666,8 @@ function fontFaceCss(c) {
     src: url('../fonts/${f.file}') format('woff2');
     font-weight: ${f.weight || 'normal'};
     font-style: normal;
-    font-display: swap;
+    font-display: swap;${f.unicodeRange ? `
+    unicode-range: ${f.unicodeRange};` : ''}
 }`;
 }
 // Language names in a dropdown menu are shown in their own font (`unit`: px on content pages,
@@ -1116,9 +1117,9 @@ function buildFaqSchema(bodyHtml, lang) {
 // Chrome on Windows deliberately omits country flag emojis (🇩🇪 🇬🇧 🇵🇰).
 // We replace them with spans from the flag-icons library which works in all browsers.
 const A11Y = {
-    en: { theme: 'Toggle theme', jump: 'Quick jump', pager: 'Page navigation', de: 'Germany', gb: 'United Kingdom', pk: 'Pakistan', quiz: 'Practice Quiz', question: 'Question' },
+    en: { theme: 'Toggle theme', jump: 'Quick jump', pager: 'Page navigation', de: 'Germany', gb: 'United Kingdom', pk: 'Pakistan', sa: 'Saudi Arabia', quiz: 'Practice Quiz', question: 'Question' },
     ur: { theme: 'تھیم تبدیل کریں', jump: 'فوری رسائی', pager: 'صفحہ نیویگیشن', de: 'جرمنی', gb: 'برطانیہ', pk: 'پاکستان', quiz: 'مشق کوئز', question: 'سوال' },
-    ar: { theme: 'تبديل المظهر', jump: 'انتقال سريع', pager: 'التنقل بين الصفحات', de: 'ألمانيا', gb: 'المملكة المتحدة', pk: 'باكستان', quiz: 'اختبار التدريب', question: 'السؤال' },
+    ar: { theme: 'تبديل المظهر', jump: 'انتقال سريع', pager: 'التنقل بين الصفحات', de: 'ألمانيا', gb: 'المملكة المتحدة', pk: 'باكستان', sa: 'السعودية', quiz: 'اختبار التدريب', question: 'السؤال' },
     de: { theme: 'Design wechseln', jump: 'Schnellsprung', pager: 'Seitennavigation', de: 'Deutschland', gb: 'Vereinigtes Königreich', pk: 'Pakistan', quiz: 'Übungsquiz', question: 'Frage' },
     tr: { theme: 'Temayı değiştir', jump: 'Hızlı geçiş', pager: 'Sayfa gezinmesi', de: 'Almanya', gb: 'Birleşik Krallık', pk: 'Pakistan', quiz: 'Pratik Sınavı', question: 'Soru' },
     ru: { theme: 'Сменить тему', jump: 'Быстрый переход', pager: 'Навигация по страницам', de: 'Германия', gb: 'Великобритания', pk: 'Пакистан', quiz: 'Тренировочный тест', question: 'Вопрос' },
@@ -1135,7 +1136,17 @@ function applyFlagIcons(html, lang) {
         .replace(/🇩🇪/g, FLAG_SPANS['🇩🇪'].replace(/"Germany"/g, `"${a.de}"`))
         .replace(/🇬🇧/g, FLAG_SPANS['🇬🇧'].replace(/"United Kingdom"/, `"${a.gb}"`).replace(/"UK"/, `"${a.gb}"`))
         .replace(/🇵🇰/g, FLAG_SPANS['🇵🇰'].replace(/"Pakistan"/g, `"${a.pk}"`))
-        .replace(/alt="Question (\d+)(?: —[^"]*)?"/g, `alt="${a.question} $1"`);
+        .replace(/🇸🇦/g, FLAG_SPANS['🇸🇦'].replace(/"Arabic"/g, `"${a.sa || A11Y.en.sa}"`))
+        .replace(/alt="Question (\d+)(?: —[^"]*)?"/g, `alt="${a.question} $1"`)
+        // Markdown sources put the German question and its translation on consecutive lines of one
+        // paragraph, which rendered as one run-on line: start the translation on its own line.
+        .replace(/(<p><strong><span class="fi fi-de"[^>]*><\/span>[^<]*<\/strong> [^\n<]*)\n(<strong>)/g, '$1<br>\n$2')
+        // ...and keep a trailing "…" on the line of the word before it (a lone "…" wrapped to the next line).
+        .replace(/(<p><strong><span class="fi fi-de"[^>]*><\/span>[^<]*<\/strong> [^\n<]*?) …(?=<br>|<\/p>)/g, '$1 …')
+        // On right-to-left pages the German sentence is isolated as left-to-right, otherwise its
+        // trailing "…" (and other punctuation) jumped to the far end of the line.
+        .replace(/(<p><strong><span class="fi fi-de"[^>]*><\/span>[^<]*<\/strong> )([^\n<]+?)(?=<br>|<\/p>)/g,
+            (m, head, text) => LANGS[lang] && LANGS[lang].dir === 'rtl' ? `${head}<span dir="ltr" lang="de">${text}</span>` : m);
 }
 
 // ---------- Bilingual table injection (TR / RU) ----------
@@ -1752,6 +1763,8 @@ function buildLang(lang) {
         {
             const BACK_HOME = { en: 'Back to home', ur: 'ہوم پیج پر واپس', ar: 'العودة إلى الصفحة الرئيسية' };
             if (BACK_HOME[lang]) bodyHtml = bodyHtml.replace(/Back to Main README/g, BACK_HOME[lang]);
+            // The sources say '⬅ Back': in right-to-left pages 'back' points right, like the Farsi links and the pager.
+            if (BACK_HOME[lang] && LANGS[lang].dir === 'rtl') bodyHtml = bodyHtml.split('⬅ ' + BACK_HOME[lang]).join('➡ ' + BACK_HOME[lang]);
 
             const Q_WORD = { ur: 'سوال', ar: 'السؤال' };
             if (Q_WORD[lang]) {

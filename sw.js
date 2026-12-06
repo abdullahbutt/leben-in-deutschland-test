@@ -13,7 +13,7 @@
 
 // Cache key includes a build timestamp so every deploy invalidates the cache.
 // The build timestamp is replaced at build time by build.js.
-const CACHE_VERSION = '2026-12-05T22-10-05-525Z';
+const CACHE_VERSION = '2026-12-06T09-07-38-480Z';
 const CACHE_NAME = `gct-cache-${CACHE_VERSION}`;
 
 // All same-origin pages to pre-cache on install
@@ -32,7 +32,7 @@ const PRECACHE_URLS = [
   './assets/bootstrap.css?v=f1789c22c2',
   './assets/core.js?v=d7bdd37d45',
   './assets/page.js?v=6c7c412275',
-  './assets/site.css?v=b2713f252a',
+  './assets/site.css?v=0156118890',
   './assets/quiz.css?v=320acee4f7',
   './assets/quiz.js?v=3771c9799c',
   './assets/home.css?v=02d44a2f43',

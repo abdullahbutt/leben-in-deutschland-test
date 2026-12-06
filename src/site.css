@@ -632,7 +632,7 @@ button.report-btn { cursor: pointer; }
 
 /* ---------- Top banner: install as app (language home page only) ---------- */
 .install-banner-wrap { background: linear-gradient(135deg, #1d4ed8 0%, #7c3aed 100%); color: #fff; }
-.install-banner { position: relative; padding: .5rem 2.2rem .5rem .25rem; }
+.install-banner { position: relative; padding: .5rem .25rem; padding-inline-end: 2.2rem; } /* room for the close button on the same side as it (left in RTL) */
 .install-banner-bar { display: flex; align-items: center; gap: .5rem; width: 100%; padding: .2rem .25rem; font-size: .85rem; }
 .install-banner-icon { font-size: 1.1rem; line-height: 1; }
 .install-banner-text { font-weight: 600; flex: 1; }

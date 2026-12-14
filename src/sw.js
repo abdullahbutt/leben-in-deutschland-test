@@ -68,7 +68,8 @@ self.addEventListener('activate', (event) => {
     for (const k of oldKeys) {
       const old = await caches.open(k);
       for (const lang of Object.keys(LANG_URLS)) {
-        if (!keepLangs.includes(lang) && await old.match(LANG_URLS[lang][0])) keepLangs.push(lang);
+        // [0] is the language home (./en/); caches made before the clean links hold it as ./en/index.html
+        if (!keepLangs.includes(lang) && (await old.match(LANG_URLS[lang][0]) || await old.match(LANG_URLS[lang][0] + 'index.html'))) keepLangs.push(lang);
       }
     }
     await Promise.all(oldKeys.map((k) => caches.delete(k)));
@@ -137,7 +138,11 @@ self.addEventListener('fetch', (event) => {
           caches.open(CACHE_NAME).then((cache) => cache.put(req, respClone));
           return response;
         })
-        .catch(() => caches.match(req).then((cached) => cached || caches.match('./index.html')))
+        .catch(() => caches.match(req)
+          // /en/ and /en/index.html are the same page: offline, either cached copy will do
+          .then((cached) => cached || (url.pathname.endsWith('/') ? caches.match(url.pathname + 'index.html')
+            : url.pathname.endsWith('/index.html') ? caches.match(url.pathname.slice(0, -10)) : undefined))
+          .then((cached) => cached || caches.match('./index.html')))
     );
     return;
   }

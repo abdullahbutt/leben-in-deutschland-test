@@ -24,7 +24,7 @@
     document.getElementById('notFoundLede').textContent = s.lede;
     document.getElementById('homeBtnLabel').textContent = s.home;
     document.getElementById('langListLabel').textContent = s.langs;
-    document.getElementById('homeBtn').href = BASE + lang + '/index.html';
+    document.getElementById('homeBtn').href = BASE + lang + '/';
 
     if (lang === 'ur' || lang === 'ar' || lang === 'fa') {
         document.documentElement.setAttribute('dir', 'rtl');

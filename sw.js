@@ -13,7 +13,7 @@
 
 // Cache key includes a build timestamp so every deploy invalidates the cache.
 // The build timestamp is replaced at build time by build.js.
-const CACHE_VERSION = '2026-12-14T17-33-09-794Z';
+const CACHE_VERSION = '2026-12-14T18-10-39-190Z';
 const CACHE_NAME = `gct-cache-${CACHE_VERSION}`;
 
 // The shell, pre-cached on install (small: root pages, assets, icons)
@@ -27,13 +27,13 @@ const PRECACHE_URLS = [
   './assets/page.js?v=0b0976b52d',
   './assets/site.css?v=fc38859e3e',
   './assets/quiz.css?v=070af1df49',
-  './assets/quiz.js?v=8fb5ed1316',
+  './assets/quiz.js?v=3f6bd3bbc7',
   './assets/home.css?v=60dbd3c65b',
   './assets/home.js?v=725488ea1f',
   './assets/privacy.css?v=e24ff4103e',
   './assets/privacy.js?v=8e2ceadf89',
   './assets/404.css?v=fba244f19a',
-  './assets/404.js?v=4e7cd909f1',
+  './assets/404.js?v=72e45ec53a',
   './privacy.html',
   './sitemap.xml',
   './robots.txt',
@@ -48,7 +48,7 @@ const PRECACHE_URLS = [
 // uses that language (core.js sends CACHE_LANG), not all languages on install (that was ~1.7 MB).
 const LANG_URLS = {
   "en": [
-    "./en/index.html",
+    "./en/",
     "./en/questions-001-050.html",
     "./en/questions-051-100.html",
     "./en/questions-101-150.html",
@@ -75,7 +75,7 @@ const LANG_URLS = {
     "./quiz-data/en.json?v=533ca7c2af"
   ],
   "ur": [
-    "./ur/index.html",
+    "./ur/",
     "./ur/questions-001-050.html",
     "./ur/questions-051-100.html",
     "./ur/questions-101-150.html",
@@ -102,7 +102,7 @@ const LANG_URLS = {
     "./quiz-data/ur.json?v=1150e3fa93"
   ],
   "ar": [
-    "./ar/index.html",
+    "./ar/",
     "./ar/questions-001-050.html",
     "./ar/questions-051-100.html",
     "./ar/questions-101-150.html",
@@ -129,7 +129,7 @@ const LANG_URLS = {
     "./quiz-data/ar.json?v=65790c03b8"
   ],
   "de": [
-    "./de/index.html",
+    "./de/",
     "./de/questions-001-050.html",
     "./de/questions-051-100.html",
     "./de/questions-101-150.html",
@@ -156,7 +156,7 @@ const LANG_URLS = {
     "./quiz-data/de.json?v=7a0780524c"
   ],
   "tr": [
-    "./tr/index.html",
+    "./tr/",
     "./tr/questions-001-050.html",
     "./tr/questions-051-100.html",
     "./tr/questions-101-150.html",
@@ -183,7 +183,7 @@ const LANG_URLS = {
     "./quiz-data/tr.json?v=224a950018"
   ],
   "ru": [
-    "./ru/index.html",
+    "./ru/",
     "./ru/questions-001-050.html",
     "./ru/questions-051-100.html",
     "./ru/questions-101-150.html",
@@ -210,7 +210,7 @@ const LANG_URLS = {
     "./quiz-data/ru.json?v=b654201f3d"
   ],
   "uk": [
-    "./uk/index.html",
+    "./uk/",
     "./uk/questions-001-050.html",
     "./uk/questions-051-100.html",
     "./uk/questions-101-150.html",
@@ -237,7 +237,7 @@ const LANG_URLS = {
     "./quiz-data/uk.json?v=b7b56bc32d"
   ],
   "fa": [
-    "./fa/index.html",
+    "./fa/",
     "./fa/questions-001-050.html",
     "./fa/questions-051-100.html",
     "./fa/questions-101-150.html",
@@ -297,7 +297,8 @@ self.addEventListener('activate', (event) => {
     for (const k of oldKeys) {
       const old = await caches.open(k);
       for (const lang of Object.keys(LANG_URLS)) {
-        if (!keepLangs.includes(lang) && await old.match(LANG_URLS[lang][0])) keepLangs.push(lang);
+        // [0] is the language home (./en/); caches made before the clean links hold it as ./en/index.html
+        if (!keepLangs.includes(lang) && (await old.match(LANG_URLS[lang][0]) || await old.match(LANG_URLS[lang][0] + 'index.html'))) keepLangs.push(lang);
       }
     }
     await Promise.all(oldKeys.map((k) => caches.delete(k)));
@@ -366,7 +367,11 @@ self.addEventListener('fetch', (event) => {
           caches.open(CACHE_NAME).then((cache) => cache.put(req, respClone));
           return response;
         })
-        .catch(() => caches.match(req).then((cached) => cached || caches.match('./index.html')))
+        .catch(() => caches.match(req)
+          // /en/ and /en/index.html are the same page: offline, either cached copy will do
+          .then((cached) => cached || (url.pathname.endsWith('/') ? caches.match(url.pathname + 'index.html')
+            : url.pathname.endsWith('/index.html') ? caches.match(url.pathname.slice(0, -10)) : undefined))
+          .then((cached) => cached || caches.match('./index.html')))
     );
     return;
   }

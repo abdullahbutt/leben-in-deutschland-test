@@ -66,7 +66,17 @@ const PAGE_LASTMOD = new Map(); // key: "lang/slug.html" -> date string
 // leave the file untouched (no new date, no git diff noise). Only when
 // content genuinely differs do we re-render with today's date and write.
 // sitemapKey, if given, records this page's resulting date for buildSitemap().
+// Clean links: a language home is /en/ (not /en/index.html) and the site home is / (not /index.html).
+// GitHub Pages serves index.html for a folder, so both open the same page; this keeps the address short.
+function cleanIndexLinks(html) {
+    return html
+        .replace(/(https:\/\/leben\.wordfeather\.com\/(?:[a-z]{2}\/)?)index\.html/g, '$1')
+        .replace(/href="(\.\.\/[a-z]{2}\/|\.\.\/|\/[a-z]{2}\/|\/|[a-z]{2}\/)index\.html/g, 'href="$1')
+        .replace(/href="(?:\.\/)?index\.html/g, 'href="./');
+}
+
 function writeIfChanged(filePath, renderFn, sitemapKey) {
+    if (filePath.endsWith('.html')) { const raw = renderFn; renderFn = () => cleanIndexLinks(raw()); }
     const existing = fs.existsSync(filePath) ? fs.readFileSync(filePath, 'utf8') : null;
     const dateMatch = existing && existing.match(/class="foot-meta">[^<]*(\d{4}-\d{2}-\d{2})/);
     const existingDate = dateMatch ? dateMatch[1] : null;
@@ -214,8 +224,9 @@ function stampStaticPages() {
                 if (!ASSET_HASH[name]) throw new Error(`${file} references assets/${name}, which src/ does not build`);
                 return `assets/${name}?v=${ASSET_HASH[name]}`;
             });
-        if (after !== before) fs.writeFileSync(full, after);
-        console.log(`  ${after !== before ? '✓' : '·'} ${file}${after !== before ? ' (assets/head script stamped)' : ' (unchanged)'}`);
+        const cleaned = cleanIndexLinks(after);
+        if (cleaned !== before) fs.writeFileSync(full, cleaned);
+        console.log(`  ${cleaned !== before ? '✓' : '·'} ${file}${cleaned !== before ? ' (assets/head script stamped)' : ' (unchanged)'}`);
     }
 }
 
@@ -770,7 +781,7 @@ function stampServiceWorker() {
     const source = readSrc('sw.js');
     // Per language: its pages (index first: the SW checks it to see which languages a visitor has) + quiz data.
     const langUrls = Object.fromEntries(buildLangs().map(l => [l, [
-        `./${l}/index.html`, ...ORDERED_ALL.map(slug => `./${l}/${slug}.html`), `./${l}/LICENSE-CONTENT.html`,
+        `./${l}/`, ...ORDERED_ALL.map(slug => `./${l}/${slug}.html`), `./${l}/LICENSE-CONTENT.html`,
         ...(QUIZ_DATA_URL[l] ? [`./${QUIZ_DATA_URL[l]}`] : []),
     ]]));
     const stamped = source
@@ -829,8 +840,8 @@ function buildSitemap() {
     urls += `
   <url>
     <loc>${SITE_BASE_URL}/</loc>
-    ${enabledLangs().map(l => `<xhtml:link rel="alternate" hreflang="${l}" href="${SITE_BASE_URL}/${l}/index.html"/>`).join('\n    ')}
-    <xhtml:link rel="alternate" hreflang="x-default" href="${SITE_BASE_URL}/en/index.html"/>
+    ${enabledLangs().map(l => `<xhtml:link rel="alternate" hreflang="${l}" href="${SITE_BASE_URL}/${l}/"/>`).join('\n    ')}
+    <xhtml:link rel="alternate" hreflang="x-default" href="${SITE_BASE_URL}/en/"/>
     <lastmod>${rootIndexDate}</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
@@ -859,9 +870,9 @@ function buildSitemap() {
         const indexDate = PAGE_LASTMOD.get(`${lang}/index.html`) || today;
         urls += `
   <url>
-    <loc>${SITE_BASE_URL}/${lang}/index.html</loc>
-    ${buildLangs().map(l => `<xhtml:link rel="alternate" hreflang="${l}" href="${SITE_BASE_URL}/${l}/index.html"/>`).join('\n    ')}
-    <xhtml:link rel="alternate" hreflang="x-default" href="${SITE_BASE_URL}/en/index.html"/>
+    <loc>${SITE_BASE_URL}/${lang}/</loc>
+    ${buildLangs().map(l => `<xhtml:link rel="alternate" hreflang="${l}" href="${SITE_BASE_URL}/${l}/"/>`).join('\n    ')}
+    <xhtml:link rel="alternate" hreflang="x-default" href="${SITE_BASE_URL}/en/"/>
     <lastmod>${indexDate}</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.95</priority>

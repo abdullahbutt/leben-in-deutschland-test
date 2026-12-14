@@ -4,15 +4,15 @@
 
   <url>
     <loc>https://leben.wordfeather.com/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://leben.wordfeather.com/en/index.html"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://leben.wordfeather.com/de/index.html"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://leben.wordfeather.com/tr/index.html"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://leben.wordfeather.com/ru/index.html"/>
-    <xhtml:link rel="alternate" hreflang="uk" href="https://leben.wordfeather.com/uk/index.html"/>
-    <xhtml:link rel="alternate" hreflang="ur" href="https://leben.wordfeather.com/ur/index.html"/>
-    <xhtml:link rel="alternate" hreflang="fa" href="https://leben.wordfeather.com/fa/index.html"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://leben.wordfeather.com/ar/index.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://leben.wordfeather.com/en/index.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leben.wordfeather.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://leben.wordfeather.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://leben.wordfeather.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://leben.wordfeather.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://leben.wordfeather.com/uk/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://leben.wordfeather.com/ur/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://leben.wordfeather.com/fa/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://leben.wordfeather.com/ar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leben.wordfeather.com/en/"/>
     <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
@@ -30,121 +30,121 @@
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://leben.wordfeather.com/en/index.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://leben.wordfeather.com/en/index.html"/>
-    <xhtml:link rel="alternate" hreflang="ur" href="https://leben.wordfeather.com/ur/index.html"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://leben.wordfeather.com/ar/index.html"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://leben.wordfeather.com/de/index.html"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://leben.wordfeather.com/tr/index.html"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://leben.wordfeather.com/ru/index.html"/>
-    <xhtml:link rel="alternate" hreflang="uk" href="https://leben.wordfeather.com/uk/index.html"/>
-    <xhtml:link rel="alternate" hreflang="fa" href="https://leben.wordfeather.com/fa/index.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://leben.wordfeather.com/en/index.html"/>
+    <loc>https://leben.wordfeather.com/en/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leben.wordfeather.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://leben.wordfeather.com/ur/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://leben.wordfeather.com/ar/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://leben.wordfeather.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://leben.wordfeather.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://leben.wordfeather.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://leben.wordfeather.com/uk/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://leben.wordfeather.com/fa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leben.wordfeather.com/en/"/>
     <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.95</priority>
   </url>
   <url>
-    <loc>https://leben.wordfeather.com/ur/index.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://leben.wordfeather.com/en/index.html"/>
-    <xhtml:link rel="alternate" hreflang="ur" href="https://leben.wordfeather.com/ur/index.html"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://leben.wordfeather.com/ar/index.html"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://leben.wordfeather.com/de/index.html"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://leben.wordfeather.com/tr/index.html"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://leben.wordfeather.com/ru/index.html"/>
-    <xhtml:link rel="alternate" hreflang="uk" href="https://leben.wordfeather.com/uk/index.html"/>
-    <xhtml:link rel="alternate" hreflang="fa" href="https://leben.wordfeather.com/fa/index.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://leben.wordfeather.com/en/index.html"/>
+    <loc>https://leben.wordfeather.com/ur/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leben.wordfeather.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://leben.wordfeather.com/ur/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://leben.wordfeather.com/ar/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://leben.wordfeather.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://leben.wordfeather.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://leben.wordfeather.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://leben.wordfeather.com/uk/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://leben.wordfeather.com/fa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leben.wordfeather.com/en/"/>
     <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.95</priority>
   </url>
   <url>
-    <loc>https://leben.wordfeather.com/ar/index.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://leben.wordfeather.com/en/index.html"/>
-    <xhtml:link rel="alternate" hreflang="ur" href="https://leben.wordfeather.com/ur/index.html"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://leben.wordfeather.com/ar/index.html"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://leben.wordfeather.com/de/index.html"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://leben.wordfeather.com/tr/index.html"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://leben.wordfeather.com/ru/index.html"/>
-    <xhtml:link rel="alternate" hreflang="uk" href="https://leben.wordfeather.com/uk/index.html"/>
-    <xhtml:link rel="alternate" hreflang="fa" href="https://leben.wordfeather.com/fa/index.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://leben.wordfeather.com/en/index.html"/>
+    <loc>https://leben.wordfeather.com/ar/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leben.wordfeather.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://leben.wordfeather.com/ur/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://leben.wordfeather.com/ar/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://leben.wordfeather.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://leben.wordfeather.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://leben.wordfeather.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://leben.wordfeather.com/uk/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://leben.wordfeather.com/fa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leben.wordfeather.com/en/"/>
     <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.95</priority>
   </url>
   <url>
-    <loc>https://leben.wordfeather.com/de/index.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://leben.wordfeather.com/en/index.html"/>
-    <xhtml:link rel="alternate" hreflang="ur" href="https://leben.wordfeather.com/ur/index.html"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://leben.wordfeather.com/ar/index.html"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://leben.wordfeather.com/de/index.html"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://leben.wordfeather.com/tr/index.html"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://leben.wordfeather.com/ru/index.html"/>
-    <xhtml:link rel="alternate" hreflang="uk" href="https://leben.wordfeather.com/uk/index.html"/>
-    <xhtml:link rel="alternate" hreflang="fa" href="https://leben.wordfeather.com/fa/index.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://leben.wordfeather.com/en/index.html"/>
+    <loc>https://leben.wordfeather.com/de/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leben.wordfeather.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://leben.wordfeather.com/ur/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://leben.wordfeather.com/ar/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://leben.wordfeather.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://leben.wordfeather.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://leben.wordfeather.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://leben.wordfeather.com/uk/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://leben.wordfeather.com/fa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leben.wordfeather.com/en/"/>
     <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.95</priority>
   </url>
   <url>
-    <loc>https://leben.wordfeather.com/tr/index.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://leben.wordfeather.com/en/index.html"/>
-    <xhtml:link rel="alternate" hreflang="ur" href="https://leben.wordfeather.com/ur/index.html"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://leben.wordfeather.com/ar/index.html"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://leben.wordfeather.com/de/index.html"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://leben.wordfeather.com/tr/index.html"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://leben.wordfeather.com/ru/index.html"/>
-    <xhtml:link rel="alternate" hreflang="uk" href="https://leben.wordfeather.com/uk/index.html"/>
-    <xhtml:link rel="alternate" hreflang="fa" href="https://leben.wordfeather.com/fa/index.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://leben.wordfeather.com/en/index.html"/>
+    <loc>https://leben.wordfeather.com/tr/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leben.wordfeather.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://leben.wordfeather.com/ur/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://leben.wordfeather.com/ar/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://leben.wordfeather.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://leben.wordfeather.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://leben.wordfeather.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://leben.wordfeather.com/uk/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://leben.wordfeather.com/fa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leben.wordfeather.com/en/"/>
     <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.95</priority>
   </url>
   <url>
-    <loc>https://leben.wordfeather.com/ru/index.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://leben.wordfeather.com/en/index.html"/>
-    <xhtml:link rel="alternate" hreflang="ur" href="https://leben.wordfeather.com/ur/index.html"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://leben.wordfeather.com/ar/index.html"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://leben.wordfeather.com/de/index.html"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://leben.wordfeather.com/tr/index.html"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://leben.wordfeather.com/ru/index.html"/>
-    <xhtml:link rel="alternate" hreflang="uk" href="https://leben.wordfeather.com/uk/index.html"/>
-    <xhtml:link rel="alternate" hreflang="fa" href="https://leben.wordfeather.com/fa/index.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://leben.wordfeather.com/en/index.html"/>
+    <loc>https://leben.wordfeather.com/ru/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leben.wordfeather.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://leben.wordfeather.com/ur/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://leben.wordfeather.com/ar/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://leben.wordfeather.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://leben.wordfeather.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://leben.wordfeather.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://leben.wordfeather.com/uk/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://leben.wordfeather.com/fa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leben.wordfeather.com/en/"/>
     <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.95</priority>
   </url>
   <url>
-    <loc>https://leben.wordfeather.com/uk/index.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://leben.wordfeather.com/en/index.html"/>
-    <xhtml:link rel="alternate" hreflang="ur" href="https://leben.wordfeather.com/ur/index.html"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://leben.wordfeather.com/ar/index.html"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://leben.wordfeather.com/de/index.html"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://leben.wordfeather.com/tr/index.html"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://leben.wordfeather.com/ru/index.html"/>
-    <xhtml:link rel="alternate" hreflang="uk" href="https://leben.wordfeather.com/uk/index.html"/>
-    <xhtml:link rel="alternate" hreflang="fa" href="https://leben.wordfeather.com/fa/index.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://leben.wordfeather.com/en/index.html"/>
+    <loc>https://leben.wordfeather.com/uk/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leben.wordfeather.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://leben.wordfeather.com/ur/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://leben.wordfeather.com/ar/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://leben.wordfeather.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://leben.wordfeather.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://leben.wordfeather.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://leben.wordfeather.com/uk/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://leben.wordfeather.com/fa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leben.wordfeather.com/en/"/>
     <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.95</priority>
   </url>
   <url>
-    <loc>https://leben.wordfeather.com/fa/index.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://leben.wordfeather.com/en/index.html"/>
-    <xhtml:link rel="alternate" hreflang="ur" href="https://leben.wordfeather.com/ur/index.html"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://leben.wordfeather.com/ar/index.html"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://leben.wordfeather.com/de/index.html"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://leben.wordfeather.com/tr/index.html"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://leben.wordfeather.com/ru/index.html"/>
-    <xhtml:link rel="alternate" hreflang="uk" href="https://leben.wordfeather.com/uk/index.html"/>
-    <xhtml:link rel="alternate" hreflang="fa" href="https://leben.wordfeather.com/fa/index.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://leben.wordfeather.com/en/index.html"/>
+    <loc>https://leben.wordfeather.com/fa/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leben.wordfeather.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://leben.wordfeather.com/ur/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://leben.wordfeather.com/ar/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://leben.wordfeather.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://leben.wordfeather.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://leben.wordfeather.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://leben.wordfeather.com/uk/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://leben.wordfeather.com/fa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leben.wordfeather.com/en/"/>
     <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.95</priority>

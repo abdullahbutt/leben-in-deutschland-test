@@ -258,7 +258,7 @@ function renderPage({ lang, title, bodyHtml, slug }) {
     <meta name="twitter:description" content="${escapeHtml(ui.tagline)}">
     <meta name="twitter:image" content="${OG_IMAGE_URL}">
 
-    <!-- Feature 13: dark-mode OG image variant removed — only a single og-image.png exists in icons/ -->
+    <!-- Feature 13: dark-mode OG image variant removed — only a single og-image.jpg (1200x630) exists in icons/ -->
 
     <!-- PWA -->
     <link rel="manifest" href="../manifest.webmanifest">

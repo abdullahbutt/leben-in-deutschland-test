@@ -451,14 +451,45 @@ footer a { text-decoration: none; }
     color: var(--primary);
 }
 .mark-learned-btn.learned {
-    background: #059669;
-    border-color: #059669;
+    background: #047857;
+    border-color: #047857;
     color: #fff;
 }
 .mark-learned-btn.learned:hover {
-    background: #047857;
-    border-color: #047857;
+    background: #065f46;
+    border-color: #065f46;
 }
+/* ── Study tools (built by src/page.js) ──────────── */
+.study-bar { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; margin: 1rem 0 1.5rem; }
+.study-toggle, .q-reveal {
+    padding: .4rem .9rem; min-height: 34px; font: inherit; font-size: .85rem; font-weight: 600; cursor: pointer;
+    border: 1.5px solid var(--border); border-radius: 999px; background: transparent; color: var(--page-text);
+}
+.study-toggle:hover, .q-reveal:hover { border-color: var(--primary); }
+.study-toggle[aria-pressed="true"] { background: var(--primary-solid); border-color: var(--primary-solid); color: #fff; }
+.study-count { margin-inline-start: auto; font-size: .85rem; font-weight: 600; color: var(--muted-text); white-space: nowrap; }
+.study-done { font-weight: 600; }
+.q-tools { display: flex; align-items: center; gap: .6rem; margin: .5rem 0 1.25rem; }
+.q-tools .mark-learned-btn { margin: 0; flex-shrink: 0; }
+.q-fold {
+    display: flex; align-items: center; gap: .5rem; min-width: 0; min-height: 30px; padding: 0 .25rem;
+    border: 0; background: none; color: var(--muted-text); font: inherit; font-size: .9rem; cursor: pointer;
+}
+.q-fold::before { content: '▾'; flex-shrink: 0; }
+.q-fold[aria-expanded="true"]::before { content: '▴'; }
+.q-fold-text { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-family: 'Inter', system-ui, sans-serif; font-size: 14px; }
+.q-fold[hidden], .q-reveal[hidden] { display: none; }
+.q-fold:hover { color: var(--primary); }
+.q h3 { scroll-margin-top: 8rem; } /* clear of the sticky header */
+.q.folded h3 { font-size: 1.1rem; margin-bottom: .25rem; }
+.q.folded .q-tools { margin-bottom: .5rem; }
+.q.folded hr { margin: .75rem 0; }
+.answer-hidden tbody strong { font-weight: inherit; }
+.answer-hidden tbody tr { cursor: pointer; }
+.answer-hidden blockquote { display: none; }
+.q-reveal { margin-bottom: 1.25rem; }
+.q-body th:first-child, .q-body td:first-child { width: 3rem; } /* only the mark: was a quarter of the table on German pages */
+.picked-wrong td, table tr.picked-wrong:nth-child(even) td { background: color-mix(in srgb, #dc2626 12%, var(--card-bg)); }
 /* Progress bar on index page */
 .progress-tracker {
     background: var(--card-bg);
@@ -579,7 +610,7 @@ button.report-btn { cursor: pointer; }
         --primary-solid: #1d4ed8; --primary-solid-hover: #1e40af;
     }
     .site-nav, .nav-pager, .back-to-top, footer,
-    .report-btn, .mark-learned-btn, .progress-tracker,
+    .report-btn, .q-tools, .q-reveal, .study-bar, .progress-tracker,
     .wf-banner, #installBanner, .install-banner-wrap,
     #updateBanner, #installHint, #pwaBar { display: none !important; }
     body { background: #fff; color: #000; font-size: 11pt; }
@@ -593,6 +624,7 @@ button.report-btn { cursor: pointer; }
     table tr:nth-child(even) td { background: #f8fafc !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     a { color: #000; text-decoration: none; }
     a[href]::after { content: ''; } /* suppress URL printing */
+    .q-body[hidden] { display: block !important; } /* folded questions print in full; hidden answers stay hidden (practice sheet) */
     h1, h2, h3 { page-break-after: avoid; }
     table { page-break-inside: avoid; }
     .table-wrap { overflow: visible; }

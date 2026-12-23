@@ -171,11 +171,13 @@ function buildAssets() {
     HEAD_SCRIPT = readSrc('head.js').trim().split('\n').filter(l => !/^\s*\/\//.test(l)).map(l => '    ' + l).join('\n');
 
     emit('core.js', core);
-    emit('page.js', core + '\n' + readSrc('page.js')
+    const progress = readSrc('progress.js');             // shared by the study pages and the quiz
+    emit('page.js', core + '\n' + progress + '\n' + readSrc('page.js')
         .replace('/*__ORDERED_ALL__*/[]', JSON.stringify(ORDERED_ALL))
         .replace('/*__I18N__*/{}', () => JSON.stringify({
             learned: Object.fromEntries(buildLangs().map(c => [c, t('learnedLabel', c)])),
             mark: Object.fromEntries(buildLangs().map(c => [c, t('markLabel', c)])),
+            ...Object.fromEntries(['hideAnswers', 'onlyOpen', 'showAnswer', 'allLearned'].map(k => [k, Object.fromEntries(buildLangs().map(c => [c, t(k, c)]))])),
             // question heading word of every language ("Question 5", "Frage 5", ...)
             questionWords: ['Question', ...buildLangs().map(c => t('questionWord', c).trim())].filter((w, i, a) => a.indexOf(w) === i),
             // home-page search
@@ -201,7 +203,7 @@ function buildAssets() {
     // Quiz UI text of the enabled languages (locales/quiz.json; check-languages verifies every key is present)
     const quizUiAll = JSON.parse(fs.readFileSync(path.join(ROOT, 'locales', 'quiz.json'), 'utf8'));
     const quizUi = Object.fromEntries(enabledLangs().filter(c => quizUiAll[c]).map(c => [c, quizUiAll[c]]));
-    emit('quiz.js', readSrc('quiz.js')
+    emit('quiz.js', progress + '\n' + readSrc('quiz.js')
         .replace('/*__LANGUAGES__*/{}', () => JSON.stringify(quizLanguages, null, 4))
         .replace('/*__QUIZ_UI__*/{}', () => JSON.stringify(quizUi))
         .replace('/*__QUIZ_DATA__*/{}', () => JSON.stringify(QUIZ_DATA_URL)));

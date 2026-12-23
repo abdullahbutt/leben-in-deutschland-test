@@ -1,6 +1,7 @@
-// Client script for the generated content pages (every enabled language): learned tracker,
+// Client script for the generated content pages (every enabled language): study tools (learned questions,
+// hidden answers, filter),
 // home-page search and progress, random/print/reset buttons, back-to-top.
-// Build: src/core.js is prepended, the placeholders are filled, output is assets/page.js.
+// Build: src/core.js and src/progress.js are prepended, the placeholders are filled, output is assets/page.js.
 // Edit THIS file (not assets/page.js), then run `npm run build`.
 (function () {
     'use strict';
@@ -26,7 +27,7 @@
     document.querySelectorAll('[data-print]').forEach(b => b.addEventListener('click', () => window.print()));
     document.querySelectorAll('[data-reset-progress]').forEach(b => b.addEventListener('click', () => {
         if (confirm(b.getAttribute('data-reset-progress'))) {
-            try { localStorage.removeItem('gct_learned'); } catch (e) {}
+            Progress.reset();
             location.reload();
         }
     }));
@@ -77,57 +78,139 @@
         });
     })();
 
-    // Progress tracker — mark questions as learned
+    // Study tools on the question pages: mark as learned (folds the question to one line), hide the
+    // answers until asked, show only what is not learned yet. The HTML itself always holds everything
+    // in full, so search engines and visitors without JavaScript see all answers.
     (function () {
-        const KEY = 'gct_learned';
-        const lang = document.documentElement.lang;
+        const card = document.querySelector('.content-card');
+        const VIEW_KEY = 'studyView';                 // { hide: answers hidden, open: only not learned }
+        const view = Object.assign({ hide: false, open: false }, Progress.read(VIEW_KEY, {}));
+        const make = (tag, className, text) => {
+            const el = document.createElement(tag);
+            el.className = className;
+            if (tag === 'button') el.type = 'button';
+            if (text) el.textContent = text;
+            return el;
+        };
 
-        // State questions reuse numbers 301-310 in every Bundesland, so they are
-        // stored as "<state-slug>-<n>"; general questions stay plain numbers.
-        // Legacy plain numbers > 300 were ambiguous across states and are dropped.
-        function getSet() {
-            try {
-                const raw = JSON.parse(localStorage.getItem(KEY) || '[]');
-                return new Set(Array.isArray(raw) ? raw.filter(v => typeof v === 'string' || (v >= 1 && v <= 300)) : []);
-            }
-            catch (e) { return new Set(); }
-        }
-        function saveSet(s) {
-            try { localStorage.setItem(KEY, JSON.stringify([...s])); } catch (e) {}
-        }
-
-        function label(learned) {
-            const table = learned ? I18N.learned : I18N.mark;
-            return table[lang] || table.en;
-        }
-
-        // Inject a mark button after every question <h3>
-        document.querySelectorAll('.content-card h3').forEach(h3 => {
+        // Wrap every question: <section class="q"> heading, tools, <div class="q-body"> the rest </div></section>
+        const questions = [];
+        (card ? card.querySelectorAll('h3') : []).forEach(h3 => {
             const m = h3.textContent.match(QUESTION_WORD_RE);
             if (!m) return;
-            const qNum = parseInt(m[1], 10);
-            if (isNaN(qNum)) return;
-            const qId = qNum > 300 ? PAGE_SLUG + '-' + qNum : qNum;
+            const n = parseInt(m[1], 10);
+            const section = make('section', 'q'), body = make('div', 'q-body'), tools = make('div', 'q-tools');
+            body.id = 'q-body-' + n;
+            h3.before(section);
+            section.append(h3);
+            while (section.nextSibling && !/^(H[1-3]|HR)$/.test(section.nextSibling.nodeName)) body.append(section.nextSibling);
+            section.append(tools, body);
+            if (section.nextSibling && section.nextSibling.nodeName === 'HR') section.append(section.nextSibling);
 
-            const learned = getSet().has(qId);
-            const btn = document.createElement('button');
-            btn.className = 'mark-learned-btn' + (learned ? ' learned' : '');
-            btn.dataset.qid = qId;
-            btn.textContent = label(learned);
-            btn.setAttribute('aria-pressed', String(learned));
+            const german = body.querySelector('p');
+            const q = {
+                id: n > 300 ? PAGE_SLUG + '-' + n : n, h3, section, body,
+                unfolded: false, revealed: false, picked: null,
+                rows: [...body.querySelectorAll('tbody tr')],
+                mark: make('button', 'mark-learned-btn'),
+                fold: make('button', 'q-fold'),
+                reveal: make('button', 'q-reveal', tr(I18N.showAnswer)),
+            };
+            q.correct = q.rows.findIndex(r => r.cells[0].textContent.includes('✅'));
+            // One-line version of a learned question: its German text (first line, without the language label)
+            const label = make('span', 'q-fold-text', german
+                ? (german.querySelector('span[lang="de"]') || { textContent: german.textContent.split('\n')[0].replace(/^[^:]*:\s*/, '') }).textContent.trim() : '');
+            label.lang = 'de';
+            label.dir = 'ltr';
+            q.fold.append(label);
+            q.fold.setAttribute('aria-controls', body.id);
+            tools.append(q.mark, q.fold);
+            const table = body.querySelector('.table-wrap');
+            if (table) table.after(q.reveal);
 
-            btn.addEventListener('click', () => {
-                const s = getSet();
-                const nowLearned = !s.has(qId);
-                nowLearned ? s.add(qId) : s.delete(qId);
-                saveSet(s);
-                btn.classList.toggle('learned', nowLearned);
-                btn.setAttribute('aria-pressed', String(nowLearned));
-                btn.textContent = label(nowLearned);
+            q.mark.addEventListener('click', () => {
+                const on = !Progress.learned().has(q.id);
+                Progress.mark(q.id, on);
+                q.unfolded = false;
+                render();
+                if (q.section.hidden) {               // filtered out: go on with the next open question
+                    const next = questions.slice(questions.indexOf(q)).find(x => !x.section.hidden);
+                    (next ? next.mark : openBtn).focus({ preventScroll: true });
+                }
             });
-
-            h3.insertAdjacentElement('afterend', btn);
+            q.fold.addEventListener('click', () => { q.unfolded = !q.unfolded; render(); });
+            q.reveal.addEventListener('click', () => { q.revealed = true; render(); });
+            // With hidden answers the options can be tapped, like in the quiz
+            q.rows.forEach((row, i) => row.addEventListener('click', () => {
+                if (view.hide && !q.revealed) { q.revealed = true; q.picked = i; render(); }
+            }));
+            questions.push(q);
         });
+        if (!questions.length) return;
+
+        const bar = make('div', 'study-bar');
+        const hideBtn = make('button', 'study-toggle', tr(I18N.hideAnswers));
+        const openBtn = make('button', 'study-toggle', tr(I18N.onlyOpen));
+        const count = make('span', 'study-count');
+        count.dir = 'ltr';
+        const allDone = make('p', 'study-done', tr(I18N.allLearned));
+        bar.append(hideBtn, openBtn, count);
+        questions[0].section.before(bar, allDone);
+        hideBtn.addEventListener('click', () => {
+            view.hide = !view.hide;
+            questions.forEach(q => { q.revealed = false; q.picked = null; });
+            Progress.write(VIEW_KEY, view);
+            render();
+        });
+        openBtn.addEventListener('click', () => {
+            view.open = !view.open;
+            questions.forEach(q => { q.unfolded = false; });
+            Progress.write(VIEW_KEY, view);
+            render();
+        });
+
+        function render() {
+            const learned = Progress.learned();
+            let done = 0;
+            questions.forEach(q => {
+                const isLearned = learned.has(q.id), hidden = view.hide && !q.revealed;
+                if (isLearned) done++;
+                q.section.hidden = view.open && isLearned && !q.unfolded;
+                q.section.classList.toggle('folded', isLearned && !q.unfolded);
+                q.section.classList.toggle('answer-hidden', hidden);
+                q.body.hidden = isLearned && !q.unfolded;
+                q.fold.hidden = !isLearned;
+                q.fold.setAttribute('aria-expanded', String(!q.body.hidden));
+                q.reveal.hidden = !hidden;
+                q.mark.classList.toggle('learned', isLearned);
+                q.mark.setAttribute('aria-pressed', String(isLearned));
+                q.mark.textContent = tr(isLearned ? I18N.learned : I18N.mark);
+                q.rows.forEach((row, i) => {
+                    const wrong = !hidden && q.picked === i && i !== q.correct;
+                    row.cells[0].textContent = !hidden && i === q.correct ? '✅' : wrong ? '❌' : '○';
+                    row.classList.toggle('picked-wrong', wrong);
+                });
+            });
+            hideBtn.setAttribute('aria-pressed', String(view.hide));
+            openBtn.setAttribute('aria-pressed', String(view.open));
+            count.textContent = '✓ ' + done + ' / ' + questions.length;
+            allDone.hidden = !(view.open && done === questions.length);
+        }
+
+        // A link to one question (search result) opens it even if it is learned
+        function openTarget() {
+            const q = questions.find(x => '#' + x.h3.id === location.hash);
+            if (!q) return;
+            q.unfolded = true;
+            render();
+            q.h3.scrollIntoView();
+        }
+        render();
+        openTarget();
+        window.addEventListener('hashchange', openTarget);
+        // Back from the quiz (page kept in memory) or changed in another tab
+        window.addEventListener('pageshow', e => { if (e.persisted) render(); });
+        window.addEventListener('storage', render);
     })();
 
     // Index page: general (1-300) and state-question progress, plus per-state "n/10" badges
@@ -135,17 +218,15 @@
     (function () {
         const fill = document.getElementById('ptStateFill');
         if (!fill) return;
-        let learned = [];
-        try { learned = JSON.parse(localStorage.getItem('gct_learned') || '[]'); } catch (e) {}
-        if (!Array.isArray(learned)) learned = [];
+        const learned = [...Progress.learned()];
         const setBar = (prefix, n, max) => {
             const pct = Math.min(100, Math.round(n / max * 100));
             document.getElementById(prefix + 'Count').textContent = n;
             document.getElementById(prefix + 'Pct').textContent = pct + '%';
             document.getElementById(prefix + 'Fill').style.width = pct + '%';
         };
-        setBar('pt', learned.filter(v => typeof v === 'number' && v >= 1 && v <= 300).length, 300);
-        const ids = new Set(Array.isArray(learned) ? learned.filter(v => typeof v === 'string') : []);
+        setBar('pt', learned.filter(v => typeof v === 'number').length, 300);
+        const ids = new Set(learned);
         let total = 0;
         document.querySelectorAll('[data-count-for]').forEach(el => {
             const slug = el.getAttribute('data-count-for');

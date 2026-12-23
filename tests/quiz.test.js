@@ -219,3 +219,14 @@ test('every language: no untranslated or undefined text, and a switch keeps the 
         assert.doesNotMatch(a.w.document.body.textContent.replace(/<script[\s\S]*?<\/script>/g, ''), /undefined|\{[nct]\}/, lang);
     }
 });
+
+test('shared progress: two correct answers mark a question as learned, a wrong one removes it', async () => {
+    const quizStats = {};
+    for (let i = 301; i <= 310; i++) quizStats['baden-wuerttemberg-' + i] = [1, 1];
+    const a = await openQuiz({ storage: { quizStats, gct_learned: [7, 'baden-wuerttemberg-302'], quizState: 'baden-wuerttemberg' } });
+    assert.match(a.$('progressKnown').textContent, /^2 of 310/);
+    a.mode('state');
+    a.click('#stateGrid .state-btn');
+    a.choose(true); a.next(); a.choose(false);
+    assert.deepEqual(a.store('gct_learned'), [7, 'baden-wuerttemberg-301']);
+});

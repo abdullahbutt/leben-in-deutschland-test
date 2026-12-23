@@ -64,19 +64,13 @@ const langAttrs = () => ` lang="${LANG}"${isRtl() ? ' dir="rtl"' : ''}`;
 
 // ── Browser storage ───────────────────────────────────────────────────────────
 // Everything stays in this browser. A new key must also be listed in privacy.html.
+// Learned questions and answer statistics: src/progress.js (shared with the study pages).
 const HISTORY_KEY = 'quizHistory';   // last scores
-const STATS_KEY   = 'quizStats';     // { questionId: [correct answers in a row, time of the last answer] }
 const STATE_KEY   = 'quizState';     // slug of the chosen federal state
 const SESSION_KEY = 'quizSession';   // unfinished exam (survives a reload)
 const MAX_HISTORY = 5;
 
-function load(key, fallback) {
-    try {
-        const v = JSON.parse(localStorage.getItem(key));
-        return v && typeof v === 'object' ? v : fallback;
-    } catch (e) { return fallback; }
-}
-function save(key, value) { try { localStorage.setItem(key, JSON.stringify(value)); } catch (e) {} }
+const load = Progress.read, save = Progress.write;
 function drop(key) { try { localStorage.removeItem(key); } catch (e) {} }
 
 function getState() {
@@ -92,26 +86,13 @@ function setState(slug) {
 // A wrong answer is due again at once; every correct answer in a row moves the next review further away.
 const DAY = 24 * 60 * 60 * 1000;
 const REVIEW_AFTER_DAYS = [0, 1, 3, 7, 21, 60];
-const KNOWN_STREAK = 2;
 const SMART_COUNT = 20;
 const SMART_MAX_REVIEW = 14;         // leave room for new questions while any are left
 
-function getStats() {
-    const s = load(STATS_KEY, {});
-    return Array.isArray(s) ? {} : s;
-}
-const statOf = (stats, id) => (Array.isArray(stats[id]) ? stats[id] : null);
-const isKnown = (stats, id) => { const s = statOf(stats, id); return !!s && s[0] >= KNOWN_STREAK; };
 const dueAt = s => s[1] + REVIEW_AFTER_DAYS[Math.min(s[0], REVIEW_AFTER_DAYS.length - 1)] * DAY;
 
 function recordAnswers(items) {
-    const stats = getStats();
-    items.forEach(item => {
-        if (item.yourAnswer < 0) return;
-        const old = statOf(stats, item.q.id);
-        stats[item.q.id] = [isCorrect(item) ? (old ? old[0] : 0) + 1 : 0, Date.now()];
-    });
-    save(STATS_KEY, stats);
+    Progress.record(items.filter(i => i.yourAnswer >= 0).map(i => ({ id: i.q.id, correct: isCorrect(i) })));
 }
 
 // The questions the user can meet in the test: 300 general + the 10 of the chosen state
@@ -121,15 +102,14 @@ function relevantQuestions() {
 }
 
 function pickSmartQuestions() {
-    const stats = getStats(), now = Date.now();
-    const marked = new Set(load('gct_learned', []));      // "Mark as learned" on the study pages
+    const stats = Progress.stats(), learned = Progress.learned(), now = Date.now();
     const due = [], fresh = [], later = [];
     shuffle(relevantQuestions()).forEach(q => {
-        const s = statOf(stats, q.id);
+        const s = stats[q.id];
         if (!s) fresh.push(q); else if (dueAt(s) <= now) due.push(q); else later.push(q);
     });
     due.sort((a, b) => (stats[a.id][0] - stats[b.id][0]) || (dueAt(stats[a.id]) - dueAt(stats[b.id])));
-    fresh.sort((a, b) => marked.has(a.id) - marked.has(b.id));
+    fresh.sort((a, b) => learned.has(a.id) - learned.has(b.id));   // marked by hand: last
     later.sort((a, b) => dueAt(stats[a.id]) - dueAt(stats[b.id]));
     const picked = due.splice(0, SMART_MAX_REVIEW);
     picked.push(...fresh.splice(0, SMART_COUNT - picked.length));
@@ -259,13 +239,13 @@ function renderHome() {
 }
 
 function renderProgress() {
-    const u = ui(), stats = getStats(), qs = relevantQuestions(), now = Date.now();
-    const known = qs.filter(q => isKnown(stats, q.id)).length;
-    const due = qs.filter(q => { const s = statOf(stats, q.id); return s && dueAt(s) <= now; }).length;
+    const u = ui(), stats = Progress.stats(), learned = Progress.learned(), qs = relevantQuestions(), now = Date.now();
+    const known = qs.filter(q => learned.has(q.id)).length;
+    const due = qs.filter(q => stats[q.id] && dueAt(stats[q.id]) <= now).length;
     $('progressKnown').textContent = fill(u.known, { n: known, t: qs.length });
     $('progressDue').textContent = due ? fill(u.due, { n: due }) : '';
     $('knownFill').style.width = `${(known / qs.length) * 100}%`;
-    $('btnResetStats').hidden = !Object.keys(stats).length;
+    $('btnResetStats').hidden = !learned.size && !Object.keys(stats).length;
     $('progressPanel').hidden = false;
 }
 
@@ -310,8 +290,8 @@ function gridButton(label, questions, onClick) {
     btn.className = 'state-btn';
     applyLangFont(btn);
     btn.textContent = label;
-    const stats = getStats();
-    const known = questions.filter(q => isKnown(stats, q.id)).length;
+    const learned = Progress.learned();
+    const known = questions.filter(q => learned.has(q.id)).length;
     if (known) {
         const count = document.createElement('span');
         count.className = 'btn-count';
@@ -651,7 +631,7 @@ onClick('btnPracticeWeak', () => startWeak(quiz.questions.filter(i => !isCorrect
 onClick('btnRestart', () => quiz.again());
 onClick('btnResume', resumeExam);
 onClick('btnDiscard', () => { drop(SESSION_KEY); renderHome(); });
-onClick('btnResetStats', () => { if (confirm(ui().resetStatsConfirm)) { drop(STATS_KEY); renderHome(); } });
+onClick('btnResetStats', () => { if (confirm(ui().resetStatsConfirm)) { Progress.reset(); renderHome(); } });
 $('stateSelect').addEventListener('change', e => { setState(e.target.value); renderProgress(); });
 
 // Keyboard: 1-4 or A-D answer; in the exam the arrow keys move between questions; Enter = next

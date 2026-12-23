@@ -59,6 +59,20 @@ const STR = {
         en: '＋ Mark as learned', ur: '＋ سیکھیں', ar: '＋ علّمه', de: '＋ Als gelernt markieren', tr: '＋ Öğrenildi olarak işaretle', ru: '＋ Отметить как изученное',
     },
 
+    // Study tools on the question pages (src/page.js).
+    hideAnswers: {
+        en: 'Hide answers', ur: 'جوابات چھپائیں', ar: 'إخفاء الإجابات', de: 'Antworten verbergen', tr: 'Cevapları gizle', ru: 'Скрыть ответы',
+    },
+    onlyOpen: {
+        en: 'Only not learned', ur: 'صرف باقی سوالات', ar: 'غير المتعلَّمة فقط', de: 'Nur nicht gelernte', tr: 'Yalnızca öğrenilmeyenler', ru: 'Только неизученные',
+    },
+    showAnswer: {
+        en: 'Show answer', ur: 'جواب دکھائیں', ar: 'إظهار الإجابة', de: 'Antwort zeigen', tr: 'Cevabı göster', ru: 'Показать ответ',
+    },
+    allLearned: {
+        en: '🎉 You have learned every question on this page.', ur: '🎉 آپ نے اس صفحے کے تمام سوالات سیکھ لیے ہیں۔', ar: '🎉 لقد تعلّمت جميع أسئلة هذه الصفحة.', de: '🎉 Sie haben alle Fragen dieser Seite gelernt.', tr: '🎉 Bu sayfadaki tüm soruları öğrendiniz.', ru: '🎉 Вы изучили все вопросы на этой странице.',
+    },
+
     // Progress tracker on the index page.
     progressLabel: {
         en: '📚 Progress:', ur: '📚 پیش رفت:', ar: '📚 التقدم:', de: '📚 Fortschritt:', tr: '📚 İlerleme:', ru: '📚 Прогресс:',

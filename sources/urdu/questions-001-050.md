@@ -193,13 +193,13 @@
 | ✅ | **Nein, denn die Pressefreiheit ist ein Grundrecht. Sie kann nicht abgeschafft werden.** | **نہیں، کیونکہ صحافتی آزادی بنیادی حق ہے۔ اسے ختم نہیں کیا جا سکتا۔** |
 | ○ | Nein, denn nur der Bundesrat kann die Pressefreiheit abschaffen. | نہیں، کیونکہ صرف بنڈسرات صحافتی آزادی ختم کر سکتا ہے۔ |
 
-> **📝 وضاحت:** صحافتی آزادی بنیادی قانون کے آرٹیکل 5 سے محفوظ ہے اور "ابدیت کی شق" (Ewigkeitsklausel، آرٹیکل 79 پیراگراف 3) سے محفوظ ہے۔ اس شق کا مطلب ہے کہ بنیادی قانون کے بعض بنیادی اصولوں — بشمول صحافتی آزادی جیسے بنیادی حقوق — کو کبھی ختم یا تبدیل نہیں کیا جا سکتا، یہاں تک کہ پارلیمنٹ میں متفقہ ووٹ سے بھی نہیں۔
+> **📝 وضاحت:** صحافتی آزادی بنیادی قانون کے آرٹیکل 5 کے تحت بنیادی حق ہے۔ کسی بنیادی حق کے جوہر کو کبھی نہیں چھیڑا جا سکتا (آرٹیکل 19 پیراگراف 2)، اور جمہوریت اور انسانی وقار کے اصول "ابدیت کی شق" (Ewigkeitsklausel، آرٹیکل 79 پیراگراف 3) سے محفوظ ہیں۔ اس لیے کوئی پارٹی صحافتی آزادی ختم نہیں کر سکتی۔
 
 ---
 
 ### Question 13
 
-**🇩🇪** Im Parlament steht der Begriff "Opposition" für …
+**🇩🇪** Im Parlament steht der Begriff „Opposition“ für …
 **🇵🇰** پارلیمنٹ میں "اپوزیشن" کی اصطلاح کا مطلب ہے …
 
 | | Deutsch | اردو |
@@ -295,7 +295,7 @@
 
 ### Question 19
 
-**🇩🇪** Was versteht man unter dem Recht der "Freizügigkeit" in Deutschland?
+**🇩🇪** Was versteht man unter dem Recht der „Freizügigkeit“ in Deutschland?
 **🇵🇰** جرمنی میں "نقل مکانی کی آزادی" (Freizügigkeit) کا حق کیا ہے؟
 
 | | Deutsch | اردو |
@@ -494,8 +494,8 @@
 
 | | Deutsch | اردو |
 |---|---|---|
-| ○ | Einheit. | اتحاد (Koalition)۔ |
-| ✅ | **Koalition.** | **اتحاد (وحدت)۔** |
+| ○ | Einheit. | وحدت (Einheit)۔ |
+| ✅ | **Koalition.** | **مخلوط حکومت (Koalition)۔** |
 | ○ | Ministerium. | وزارت۔ |
 | ○ | Fraktion. | پارلیمانی گروپ۔ |
 

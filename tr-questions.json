@@ -508,8 +508,8 @@
     "opts": [
       "parlamentodaki en yaşlı milletvekili",
       "en büyük eyaletin başbakanı",
-      "en güçlü grubun bir milletvekili",
-      "eski bir şansölye"
+      "eski bir şansölye",
+      "en güçlü grubun bir milletvekili"
     ]
   },
   "58": {
@@ -633,9 +633,9 @@
     "q": "Alman Federal Şansölyesi en sık nerede bulunur?",
     "opts": [
       "Bonn'da, çünkü orada Federal Şansölyelik ve Federal Meclis bulunur.",
-      "Berlin'de, çünkü orada Federal Şansölyelik ve Federal Meclis bulunur.",
       "Devlet konuklarını ağırlamak için hükümetin misafirhanesi olan Meseberg Şatosu'nda.",
-      "Devlet konuklarını ağırlamak için cumhurbaşkanının resmi ikametgahı olan Bellevue Şatosu'nda."
+      "Devlet konuklarını ağırlamak için cumhurbaşkanının resmi ikametgahı olan Bellevue Şatosu'nda.",
+      "Berlin'de, çünkü orada Federal Şansölyelik ve Federal Meclis bulunur."
     ]
   },
   "72": {
@@ -672,6 +672,15 @@
       "Bärbel Bas",
       "Bodo Ramelow",
       "Joachim Gauck"
+    ]
+  },
+  "76": {
+    "q": "Almanya'da CDU kısaltması ne anlama gelir?",
+    "opts": [
+      "Hristiyan Alman Birliği",
+      "Alman Girişimciler Kulübü",
+      "Hristiyan Alman Çevre Koruma",
+      "Hristiyan Demokrat Birlik"
     ]
   },
   "77": {
@@ -724,8 +733,8 @@
     "opts": [
       "Federal Meclis Başkanı",
       "Federal Cumhurbaşkanı",
-      "Federal Şansölye",
-      "Federal Konsey Başkanı"
+      "Federal Konsey Başkanı",
+      "Federal Şansölye"
     ]
   },
   "83": {
@@ -821,10 +830,10 @@
   "93": {
     "q": "Bir parti Federal Meclis seçiminde ne kadar çok 'ikinci oy' alırsa …",
     "opts": [
-      "parti parlamentoda o kadar çok sandalye kazanır.",
       "o kadar az birinci oy alabilir.",
       "partinin o kadar çok doğrudan adayı parlamentoya girer.",
-      "koalisyon kurma riski o kadar artar."
+      "koalisyon kurma riski o kadar artar.",
+      "parti parlamentoda o kadar çok sandalye kazanır."
     ]
   },
   "94": {
@@ -866,8 +875,8 @@
   "98": {
     "q": "Alman Federal Meclisi'ndeki milletvekilleri grup değiştirdiğinde …",
     "opts": [
-      "hükümet çoğunluğunu kaybedebilir.",
       "artık parlamento oturumlarına katılamazlar.",
+      "hükümet çoğunluğunu kaybedebilir.",
       "önce Federal Cumhurbaşkanı'nın onayı gerekir.",
       "bu milletvekillerinin seçmenleri yeniden oy kullanabilir."
     ]
@@ -884,8 +893,8 @@
   "100": {
     "q": "Yasal sosyal sigortaya ait olmayan nedir?",
     "opts": [
-      "Yasal emeklilik sigortası",
       "Hayat sigortası",
+      "Yasal emeklilik sigortası",
       "İşsizlik sigortası",
       "Bakım sigortası"
     ]
@@ -902,8 +911,8 @@
   "102": {
     "q": "Siyasi, ekonomik, kültürel, entelektüel veya sosyal alanda özel bir başarı gösteren biri Almanya Federal Cumhuriyeti'nde neyle onurlandırılabilir?",
     "opts": [
-      "Federal Kartal nişanı",
       "Federal Liyakat Nişanı",
+      "Federal Kartal nişanı",
       "Vatan Liyakat Nişanı",
       "'Alman Demokratik Cumhuriyeti Kahramanı' onur unvanı"
     ]
@@ -1160,6 +1169,24 @@
       "4"
     ]
   },
+  "131": {
+    "q": "Almanya'da bir belediye başkanı …",
+    "opts": [
+      "bir okulun müdürüdür.",
+      "bir bankanın müdürüdür.",
+      "bir belediyenin başıdır.",
+      "bir partinin başkanıdır."
+    ]
+  },
+  "132": {
+    "q": "Almanya'da birçok insan boş zamanlarında gönüllü olarak çalışır. Bu ne anlama gelir?",
+    "opts": [
+      "Asker olarak çalışırlar.",
+      "Derneklerde ve kulüplerde gönüllü ve ücretsiz çalışırlar.",
+      "Federal hükümette çalışırlar.",
+      "Bir hastanede çalışırlar ve para kazanırlar."
+    ]
+  },
   "133": {
     "q": "Almanya'da Federal Meclis ve eyalet meclisi seçimlerinde ne caizdir?",
     "opts": [
@@ -1326,8 +1353,8 @@
     "q": "Berlin'deki duvarı kim inşa etti?",
     "opts": [
       "Büyük Britanya",
-      "Almanya Federal Cumhuriyeti",
       "DDR (Doğu Almanya)",
+      "Almanya Federal Cumhuriyeti",
       "ABD"
     ]
   },
@@ -1460,10 +1487,10 @@
   "166": {
     "q": "Almanya'da hangi gösterilerde insanlar 'Biz halkız' diye bağırdı?",
     "opts": [
-      "1989'da DDR'deki Pazartesi Gösterileri'nde",
       "1953'te DDR'deki İşçi Ayaklanması'nda",
       "1968'de Almanya Federal Cumhuriyeti'ndeki gösterilerde",
-      "1985'te Almanya Federal Cumhuriyeti'ndeki nükleer karşıtı gösterilerde"
+      "1985'te Almanya Federal Cumhuriyeti'ndeki nükleer karşıtı gösterilerde",
+      "1989'da DDR'deki Pazartesi Gösterileri'nde"
     ]
   },
   "167": {
@@ -1496,9 +1523,9 @@
   "170": {
     "q": "Nasyonal Sosyalizm döneminde Almanya'da ne vardı?",
     "opts": [
+      "partilerin yasaklanması",
       "kişiliğin serbest gelişim hakkı",
       "basın özgürlüğü",
-      "partilerin yasaklanması",
       "insan onurunun korunması"
     ]
   },
@@ -1651,8 +1678,8 @@
     "opts": [
       "Prusya",
       "Almanya Federal Cumhuriyeti",
-      "DDR",
-      "'Üçüncü Reich'"
+      "'Üçüncü Reich'",
+      "DDR"
     ]
   },
   "188": {
@@ -1908,7 +1935,7 @@
     ]
   },
   "216": {
-    "q": "Alman Federal Meclisi'nde hangi sembol görülür?",
+    "q": "Alman Federal Meclisi'nin genel kurul salonunda hangi sembol görülür?",
     "opts": [
       "Federal kartal.",
       "Berlin şehrinin bayrağı.",
@@ -1921,8 +1948,8 @@
     "opts": [
       "1919'dan 1927'ye",
       "1933'ten 1945'e",
-      "1949'dan 1990'a",
-      "1945'ten 1961'e"
+      "1945'ten 1961'e",
+      "1949'dan 1990'a"
     ]
   },
   "218": {
@@ -2000,10 +2027,10 @@
   "226": {
     "q": "Avrupa Birliği'nin bayrağı hangisidir?",
     "opts": [
-      "2",
-      "1",
-      "4",
-      "3"
+      "Resim 1",
+      "Resim 2",
+      "Resim 3",
+      "Resim 4"
     ]
   },
   "227": {
@@ -2020,8 +2047,8 @@
     "opts": [
       "NATO'nun doğuya genişlemesi",
       "AB'nin doğuya genişlemesi",
-      "Avrupa Topluluğu",
-      "Alman Yeniden Birleşmesi"
+      "Alman Yeniden Birleşmesi",
+      "Avrupa Topluluğu"
     ]
   },
   "229": {
@@ -2034,7 +2061,7 @@
     ]
   },
   "230": {
-    "q": "Avrupa Parlamentosu üyeleri kaç yıllığına seçilir?",
+    "q": "Avrupa Parlamentosu düzenli olarak seçilir; seçim aralığı:",
     "opts": [
       "5 yıl.",
       "6 yıl.",
@@ -2052,12 +2079,12 @@
     ]
   },
   "232": {
-    "q": "Maastricht Antlaşması neyi belirler?",
+    "q": "Avrupa seçimlerinde kimler seçilir?",
     "opts": [
-      "Avrupa Komisyonu'nu",
-      "AB'ye girebilecek ülkeleri",
-      "Avrupa anayasasını",
-      "Avrupa Parlamentosu milletvekillerini"
+      "Avrupa Komisyonu",
+      "AB'ye girebilecek ülkeler",
+      "Avrupa Parlamentosu milletvekilleri",
+      "Avrupa anayasası"
     ]
   },
   "233": {
@@ -2070,7 +2097,7 @@
     ]
   },
   "234": {
-    "q": "Avrupa Parlamentosu esas olarak nerede bulunur?",
+    "q": "Avrupa Parlamentosu'nun bir merkezi nerededir?",
     "opts": [
       "Londra",
       "Paris",
@@ -2079,7 +2106,7 @@
     ]
   },
   "235": {
-    "q": "Fransa Cumhurbaşkanı François Mitterrand ve Alman Federal Şansölyesi Helmut Kohl, Verdun'da her iki dünya savaşının ölülerini birlikte anıyor. Bu buluşmada Avrupa Birliği'nin hangi hedefi belirgin hale geliyor?",
+    "q": "Dönemin Fransa Cumhurbaşkanı François Mitterrand ve dönemin Almanya Federal Şansölyesi Helmut Kohl, Verdun'da her iki dünya savaşının ölülerini birlikte anıyor. Bu buluşmada Avrupa Birliği'nin hangi hedefi belirgin hale geliyor?",
     "opts": [
       "İngiltere ve Almanya arasında dostluk",
       "AB'nin tüm ülkelerinde seyahat özgürlüğü",
@@ -2097,7 +2124,7 @@
     ]
   },
   "237": {
-    "q": "1957'deki Roma Antlaşmaları ile ne kuruldu?",
+    "q": "2007'de 'Roma Antlaşmaları'nın 50. yıl dönümü kutlandı. Bu antlaşmaların içeriği neydi?",
     "opts": [
       "Almanya'nın NATO'ya katılımı",
       "Avrupa Ekonomik Topluluğu'nun (AET) kuruluşu",
@@ -2106,7 +2133,7 @@
     ]
   },
   "238": {
-    "q": "Avrupa Birliği organları nerede bulunur?",
+    "q": "Avrupa Parlamentosu hangi şehirlerde çalışır?",
     "opts": [
       "Paris, Londra ve Lahey",
       "Strasbourg, Lüksemburg ve Brüksel",
@@ -2115,7 +2142,7 @@
     ]
   },
   "239": {
-    "q": "Avrupa Ekonomik Topluluğu (AET) nasıl oluştu?",
+    "q": "Almanya Federal Cumhuriyeti hangi antlaşmalarla diğer devletlerle birleşerek Avrupa Ekonomik Topluluğunu oluşturdu?",
     "opts": [
       "'Hamburg Antlaşmaları' ile",
       "'Roma Antlaşmaları' ile",
@@ -2124,7 +2151,7 @@
     ]
   },
   "240": {
-    "q": "Euro nakit para olarak ne zaman kullanıma girdi?",
+    "q": "Almanya'da ne zamandan beri nakit ödemeler euro ile yapılıyor?",
     "opts": [
       "1995",
       "1998",
@@ -2136,8 +2163,8 @@
     "q": "Bayan Seger bir çocuk sahibi oluyor. Ebeveyn parası almak için ne yapmalıdır?",
     "opts": [
       "Sağlık sigortasına yazmalıdır.",
-      "Hiçbir şey yapmasına gerek yok, otomatik olarak alır.",
       "Ebeveyn parası dairesine başvuru yapmalıdır.",
+      "Hiçbir şey yapmasına gerek yok, otomatik olarak alır.",
       "İş kurumundan izin istemelidir."
     ]
   },
@@ -2153,14 +2180,14 @@
   "243": {
     "q": "Maik ve Sybille, Almanya'daki ikamet yerlerinde arkadaşlarıyla sokakta bir gösteri düzenlemek istiyor. Önceden ne yapmaları gerekir?",
     "opts": [
-      "Hiçbir şey yapmalarına gerek yok. Almanya'da her zaman her yerde gösteri yapılabilir.",
       "Gösteriyi bildirmeleri gerekir.",
+      "Hiçbir şey yapmalarına gerek yok. Almanya'da her zaman her yerde gösteri yapılabilir.",
       "Hiçbir şey yapamazlar, çünkü Almanya'da gösteriler prensip olarak yasaktır.",
       "Maik ve Sybille yeni bir dernek kurmalıdır, çünkü sadece dernekler gösteri yapabilir."
     ]
   },
   "244": {
-    "q": "Almanya'da üniversitede okumak için gerekli tanınmış bir okul diploması nedir?",
+    "q": "Almanya'da bir üniversitede öğrenime başlamak için normalde hangi okul diploması gerekir?",
     "opts": [
       "Abitur (lise bitirme sınavı)",
       "bir diploma",
@@ -2187,16 +2214,16 @@
     ]
   },
   "247": {
-    "q": "Almanya'da doğumdan sonra yasal doğum izni süresi normalde ne kadar sürer?",
+    "q": "Bir kadın hamile. Doğumdan kısa bir süre önce ve sonra yasa tarafından özel olarak korunuyor. Bu korumaya ne denir?",
     "opts": [
       "Ebeveyn izni",
+      "Annelik koruması (Mutterschutz)",
       "Doğuma hazırlık",
-      "Doğum koruması (doğumdan sonra 8 hafta)",
       "Lohusalık dönemi"
     ]
   },
   "248": {
-    "q": "Almanya'da çocukların eğitimi … sorumluluğundadır.",
+    "q": "Almanya'da çocukların yetiştirilmesi öncelikle … görevidir.",
     "opts": [
       "devletin.",
       "ebeveynlerin.",
@@ -2223,7 +2250,7 @@
     ]
   },
   "251": {
-    "q": "Almanya'da bir erkek çocuğunu döverse, …",
+    "q": "Almanya'da biri bir çocuğu döverse, …",
     "opts": [
       "bu kimseyi ilgilendirmez.",
       "bu sadece aileyi ilgilendirir.",
@@ -2232,9 +2259,9 @@
     ]
   },
   "252": {
-    "q": "Almanya'da geçerli olan: Bir evlilikte …",
+    "q": "Almanya'da …",
     "opts": [
-      "aynı anda sadece bir partnerle evli olunabilir.",
+      "aynı anda sadece bir eşle evli olunabilir.",
       "aynı anda birden fazla eşe sahip olunabilir.",
       "bir kez evlenmişse tekrar evlenilemez.",
       "kocası ölen bir kadın tekrar evlenemez."
@@ -2250,7 +2277,7 @@
     ]
   },
   "254": {
-    "q": "Almanya'da bir yıllık ayrılıktan sonra boşanılabilmesi ne anlama gelir?",
+    "q": "Almanya'da evli çiftler boşanabilir. Bunun için çoğunlukla 'ayrılık yılına' (Trennungsjahr) uymaları gerekir. Bu ne anlama gelir?",
     "opts": [
       "Boşanma süreci bir yıl sürer.",
       "Eşler bir yıl evli kalır, sonra boşanma mümkündür.",
@@ -2259,16 +2286,16 @@
     ]
   },
   "255": {
-    "q": "Almanya'da çocuklara kötü muamele edildiğinde hangi kurum yetkilidir?",
+    "q": "Almanya'da çocuk yetiştirmede sorun yaşayan ebeveynler nereden yardım alabilir?",
     "opts": [
-      "Düzen dairesi.",
-      "Okul dairesi.",
-      "Gençlik dairesi.",
-      "Sağlık dairesi."
+      "Düzen dairesinden (Ordnungsamt).",
+      "Okul dairesinden (Schulamt).",
+      "Gençlik dairesinden (Jugendamt).",
+      "Sağlık dairesinden (Gesundheitsamt)."
     ]
   },
   "256": {
-    "q": "Almanya'da bir restoran açmak için ne gereklidir?",
+    "q": "Evli bir çift Almanya'da bir restoran açmak istiyor. Bunun için mutlaka neye ihtiyaçları var?",
     "opts": [
       "Polis izni",
       "Bir partinin onayı",
@@ -2277,7 +2304,7 @@
     ]
   },
   "257": {
-    "q": "Almanya'da Abitur'u sonradan nerede tamamlayabilirsiniz?",
+    "q": "Yetişkin bir kadın Almanya'da Abitur'u sonradan tamamlamak istiyor. Bunu nerede yapabilir?",
     "opts": [
       "bir yüksekokulda.",
       "bir akşam lisesinde.",
@@ -2286,7 +2313,7 @@
     ]
   },
   "258": {
-    "q": "Almanya'da ebeveynler çocuklarını ihmal ederse gençlik dairesi ne yapabilir?",
+    "q": "Almanya'da gençlik dairesi (Jugendamt) ne yapabilir?",
     "opts": [
       "Çocuğun hangi okula gideceğine karar verir.",
       "Dövülen veya aç bırakılan bir çocuğu aileden alabilir.",
@@ -2304,16 +2331,16 @@
     ]
   },
   "260": {
-    "q": "Almanya'da okula gitme zorunluluğu nedir?",
+    "q": "Almanya'da okuldaki bir çocuk için ne geçerlidir?",
     "opts": [
       "Sınırsız boş zaman hakkı.",
       "Tüm dersler için seçim özgürlüğü.",
-      "Okul ücreti hakkı.",
-      "Devam zorunluluğu."
+      "Okul parası alma hakkı.",
+      "Derse devam zorunluluğu."
     ]
   },
   "261": {
-    "q": "Bir mesleki eğitim yaptıysanız, Almanya'da Abitur'u nerede tamamlayabilirsiniz?",
+    "q": "Bir adam 30 yaşında Almanya'da Abitur'u sonradan tamamlamak istiyor. Bunu nerede yapabilir?",
     "opts": [
       "bir yüksekokulda",
       "bir akşam lisesinde",
@@ -2322,7 +2349,7 @@
     ]
   },
   "262": {
-    "q": "Almanya'da ayrımcılık yasağı ne anlama gelir?",
+    "q": "Almanya'da eşit muamele ilkesi ne anlama gelir?",
     "opts": [
       "Kimse örneğin bir engel nedeniyle dezavantajlı duruma düşürülemez.",
       "Yeterli kişisel nedenler varsa başkalarını dezavantajlı duruma düşürebilirsiniz.",
@@ -2340,7 +2367,7 @@
     ]
   },
   "264": {
-    "q": "Almanya'da birçok insan hangi günde kostümlerle karnaval kutlar?",
+    "q": "Almanya'da insanlar hangi bayramda renkli kostümler ve maskeler giyer?",
     "opts": [
       "Gül Pazartesi'nde",
       "1 Mayıs'ta",
@@ -2349,7 +2376,7 @@
     ]
   },
   "265": {
-    "q": "Almanya'da yeni doğan bir çocuk nereye kayıt ettirilir?",
+    "q": "Almanya'da evlenmek isteyen biri önce nereye gitmelidir?",
     "opts": [
       "nüfus kayıt dairesine",
       "düzen dairesine",
@@ -2358,16 +2385,16 @@
     ]
   },
   "266": {
-    "q": "Almanya'da normalde gece sessizliği ne zamandan itibaren başlar?",
+    "q": "Almanya'da yasal gece sessizliği ne zaman başlar?",
     "opts": [
       "güneş battığında",
-      "saat 22:00'de",
       "komşular uyumaya gittiğinde",
-      "gece yarısı saat 0:00'da"
+      "gece yarısı saat 0:00'da",
+      "saat 22:00'de"
     ]
   },
   "267": {
-    "q": "19 yaşındaki kız evden taşınmak istiyor, ebeveynleri buna karşı. Ne geçerlidir?",
+    "q": "Almanya'da 22 yaşında genç bir kadın erkek arkadaşıyla birlikte yaşıyor. Kadının ebeveynleri erkek arkadaşını beğenmedikleri için bunu doğru bulmuyor. Ebeveynler ne yapabilir?",
     "opts": [
       "Reşit olan kızın kararına saygı göstermeleri gerekir.",
       "Kızı ebeveyn evine geri getirme hakları vardır.",
@@ -2376,30 +2403,30 @@
     ]
   },
   "268": {
-    "q": "Bir kadın Almanya'da ehliyet almak istiyor ama Almanca bilmiyor. Ne geçerlidir?",
+    "q": "Genç bir kadın ehliyet almak istiyor. Ana dili Almanca olmadığı için sınavdan korkuyor. Doğru olan nedir?",
     "opts": [
       "Ehliyet alabilmesi için en az on yıl Almanya'da yaşamış olması gerekir.",
-      "Teori sınavını belki kendi ana dilinde yapabilir. Seçebileceği ondan fazla dil vardır.",
       "Almanca bilmiyorsa ehliyet alamaz.",
-      "Ehliyeti kendi dilinin konuşulduğu ülkede almalıdır."
+      "Ehliyeti kendi dilinin konuşulduğu ülkede almalıdır.",
+      "Teori sınavını belki kendi ana dilinde yapabilir. Seçebileceği ondan fazla dil vardır."
     ]
   },
   "269": {
     "q": "Almanya'da çocuklar üç yaşından okula başlayana kadar … hakkına sahiptir.",
     "opts": [
       "aylık harçlık.",
-      "bir kreş yeri.",
       "bir spor kulübünde yer.",
+      "bir kreş yeri.",
       "tatil pasosu."
     ]
   },
   "270": {
-    "q": "Almanya'da Halk Yüksek Okulu (VHS) ne içindir?",
+    "q": "Almanya'da Volkshochschule (halk eğitim merkezi) şunun için bir kurumdur:",
     "opts": [
-      "din dersi için.",
-      "sadece gençler için.",
-      "ileri eğitim için.",
-      "sadece emekliler için."
+      "din dersi.",
+      "sadece gençler.",
+      "ileri eğitim.",
+      "sadece emekliler."
     ]
   },
   "271": {
@@ -2430,7 +2457,7 @@
     ]
   },
   "274": {
-    "q": "Almanya'da 'mektup gizliliği' neyi korur?",
+    "q": "Almanya'da başka birine gönderilmiş bir mektubu bilerek açtınız. Neyi ihlal ettiniz?",
     "opts": [
       "susma hakkını",
       "mektup gizliliğini",
@@ -2448,7 +2475,7 @@
     ]
   },
   "276": {
-    "q": "Almanya'da bir kurum tarafından haksız muamele görürseniz ne yapabilirsiniz?",
+    "q": "Bir Alman dairesinde sizinle ilgilenen görevli size kötü davranırsa ne yapmalısınız?",
     "opts": [
       "Hiçbir şey yapamam.",
       "Bu muameleye katlanmak zorundayım.",
@@ -2505,8 +2532,8 @@
     "q": "Alman vatandaşları çağrıldıklarında hangi gönüllü görevi üstlenmek zorundadır?",
     "opts": [
       "Kulüp antrenörlüğü",
-      "Kütüphane nöbeti",
       "Seçim görevliliği",
+      "Kütüphane nöbeti",
       "Öğretmenlik"
     ]
   },
@@ -2523,18 +2550,18 @@
     "q": "İş için gerekli beceriler gelecekte çok hızlı değişiyor. Ne yapılabilir?",
     "opts": [
       "Ne öğrendiğiniz önemli değildir.",
-      "Çocuklar okulda meslek için önemli olan her şeyi öğrenir. Okuldan sonra daha fazla öğrenmeye gerek yoktur.",
       "Yetişkinler eğitimden sonra da sürekli öğrenmeye devam etmelidir.",
+      "Çocuklar okulda meslek için önemli olan her şeyi öğrenir. Okuldan sonra daha fazla öğrenmeye gerek yoktur.",
       "Her şey değiştiği için herkes daha erken çalışmayı bırakmalıdır."
     ]
   },
   "285": {
     "q": "Bayan Frost bir ofiste tam zamanlı çalışan olarak çalışıyor. Maaşından neyi ödemek zorunda değildir?",
     "opts": [
-      "Katma değer vergisi",
       "Gelir vergisi",
       "İşsizlik sigortası katkı payları",
-      "Emeklilik ve sağlık sigortası katkı payları"
+      "Emeklilik ve sağlık sigortası katkı payları",
+      "Katma değer vergisi"
     ]
   },
   "286": {
@@ -2583,16 +2610,16 @@
     ]
   },
   "291": {
-    "q": "Almanya'da vergi beyannamesinde bir kiliseye üye olup olmadığınızı neden yazmanız gerekir?",
+    "q": "Almanya'da vergi beyannamesinde bir kiliseye üye olup olmadığınızı neden yazmanız gerekir? Çünkü …",
     "opts": [
-      "bu Almanya'daki istatistikler için önemlidir.",
       "gelir ve ücret vergisine bağlı bir kilise vergisi vardır.",
+      "bu Almanya'daki istatistikler için önemlidir.",
       "bir kiliseye üye değilseniz daha fazla vergi ödemeniz gerekir.",
       "vergi beyannamesinden kilise sorumludur."
     ]
   },
   "292": {
-    "q": "Almanya'da din özgürlüğü için ne geçerlidir?",
+    "q": "Almanya'da insanlar dinî hoşgörü ilkesine göre yaşar. Bu ne anlama gelir?",
     "opts": [
       "Cami inşa edilemez.",
       "Herkes Tanrı'ya inanır.",
@@ -2601,12 +2628,12 @@
     ]
   },
   "293": {
-    "q": "Almanya'da birçok insan Paskalya'da ne yapar?",
+    "q": "Almanya'da bir Paskalya geleneği nedir?",
     "opts": [
       "kapının önüne balkabağı koymak",
       "bir Noel ağacı süslemek",
       "yumurta boyamak",
-      "havaya roket ateşlemek"
+      "havaya havai fişek atmak"
     ]
   },
   "294": {
@@ -2655,7 +2682,7 @@
     ]
   },
   "299": {
-    "q": "1950'li/1960'lı yıllardan itibaren Almanya'ya geçici olarak çalışmaya gelen yabancı işçilere ne denirdi?",
+    "q": "1950'li ve 1960'lı yıllarda Almanya Federal Cumhuriyeti'nin işe aldığı yabancı işçilere ne denirdi?",
     "opts": [
       "Kayıt dışı işçiler.",
       "Misafir işçiler.",
@@ -2664,39 +2691,12 @@
     ]
   },
   "300": {
-    "q": "Almanya'ya ilk misafir işçiler hangi ülkeden geldi?",
+    "q": "Almanya Federal Cumhuriyeti'ne ilk misafir işçiler hangi ülkeden geldi?",
     "opts": [
       "İtalya",
       "İspanya",
       "Portekiz",
       "Türkiye"
-    ]
-  },
-  "76": {
-    "q": "Almanya'da CDU kısaltması ne anlama gelir?",
-    "opts": [
-      "Hristiyan Alman Birliği",
-      "Alman Girişimciler Kulübü",
-      "Hristiyan Alman Çevre Koruma",
-      "Hristiyan Demokrat Birlik"
-    ]
-  },
-  "131": {
-    "q": "Almanya'da bir belediye başkanı …",
-    "opts": [
-      "bir okulun müdürüdür.",
-      "bir bankanın müdürüdür.",
-      "bir belediyenin başıdır.",
-      "bir partinin başkanıdır."
-    ]
-  },
-  "132": {
-    "q": "Almanya'da birçok insan boş zamanlarında gönüllü olarak çalışır. Bu ne anlama gelir?",
-    "opts": [
-      "Asker olarak çalışırlar.",
-      "Derneklerde ve kulüplerde gönüllü ve ücretsiz çalışırlar.",
-      "Federal hükümette çalışırlar.",
-      "Bir hastanede çalışırlar ve para kazanırlar."
     ]
   }
 }

@@ -4,8 +4,8 @@
 ---
 
 ### Question 301 — Coat of Arms
-**🇩🇪** Welches Wappen gehört zum Bundesland Bremen?
-**🇸🇦** أي شعار ينتمي إلى ولاية بريمن؟
+**🇩🇪** Welches Wappen gehört zur Freien Hansestadt Bremen?
+**🇸🇦** أي شعار ينتمي إلى مدينة بريمن الهانزية الحرة؟
 
 ![Question 301](../images/301-bremen.png)
 
@@ -16,20 +16,20 @@
 | ✅ | **Bild 3** | **الصورة 3** |
 | ○ | Bild 4 | الصورة 4 |
 
-> **📝 الشرح:** تُظهر الصورة الصحيحة الشعار الرسمي لولاية بريمن.
+> **📝 الشرح:** يُظهر الشعار مفتاحًا فضيًا على خلفية حمراء، وهو "مفتاح بريمن"، رمز القديس بطرس شفيع كاتدرائية بريمن.
 
 ### Question 302 — District
-**🇩🇪** Welches ist ein Bezirk von Bremen?
-**🇸🇦** أي من هذه هي حي (Bezirk) في بريمن؟
+**🇩🇪** Welches ist ein Stadtteil von Bremen?
+**🇸🇦** أي من هذه هو حي (Stadtteil) من أحياء بريمن؟
 
 | | Deutsch | العربية |
 |---|---|---|
 | ○ | Altona | ألتونا |
 | ✅ | **Hemelingen** | **هيميلينغن** |
 | ○ | Pankow | بانكوف |
-| ○ | Mecklenburgische Seenplatte | مقاطعة بحيرات مكلنبورغ |
+| ○ | Babelsberg | بابلسبرغ |
 
-> **📝 الشرح:** تقع هيميلينغن في بريمن؛ أما الخيارات الأخرى فهي مقاطعات في ولايات ألمانية أخرى.
+> **📝 الشرح:** هيميلينغن – بريمن. أما الخيارات الأخرى فتقع في ولايات أخرى: ألتونا – هامبورغ، بانكوف – برلين، بابلسبرغ – براندنبورغ.
 
 ### Question 303 — Landtag Term
 **🇩🇪** Für wie viele Jahre wird das Landesparlament in Bremen gewählt?
@@ -42,11 +42,11 @@
 | ○ | 5 | 5 |
 | ○ | 6 | 6 |
 
-> **📝 الشرح:** يُنتخب برلمان بريمن الولائي لمدة 4 سنوات.
+> **📝 الشرح:** يُنتخب برلمان بريمن (Bürgerschaft) لمدة 4 سنوات. وبريمن هي الاستثناء: ففي جميع الولايات الأخرى تبلغ المدة 5 سنوات.
 
 ### Question 304 — Voting Age
-**🇩🇪** Ab welchem Alter darf man in Bremen bei Kommunalwahlen (Wahl der Bezirksversammlungen) wählen?
-**🇸🇦** من أي عمر يمكن التصويت في الانتخابات المحلية في بريمن؟
+**🇩🇪** Ab welchem Alter darf man in Bremen bei den Wahlen zur Bürgerschaft (Landtag) wählen?
+**🇸🇦** من أي عمر يجوز التصويت في بريمن في انتخابات البرلمان الولائي (Bürgerschaft)؟
 
 | | Deutsch | العربية |
 |---|---|---|
@@ -55,7 +55,7 @@
 | ○ | 18 | 18 |
 | ○ | 20 | 20 |
 
-> **📝 الشرح:** في بريمن، الحد الأدنى لسن التصويت في الانتخابات المحلية هو 16 عامًا.
+> **📝 الشرح:** يجوز التصويت في انتخابات برلمان بريمن (Bürgerschaft) من سن 16 عامًا. أما في انتخابات البوندستاغ فالسن 18 عامًا في كل مكان.
 
 ### Question 305 — State Flag
 **🇩🇪** Welche Farben hat die Landesflagge von Bremen?
@@ -91,10 +91,10 @@
 |---|---|---|
 | ✅ | **Bremen** | **بريمن** |
 | ○ | München | ميونخ |
-| ○ | Bayern | بافاريا |
 | ○ | Frankfurt | فرانكفورت |
+| ○ | Erfurt | إرفورت |
 
-> **📝 الشرح:** بريمن هي إحدى مدن-الدول الثلاث في ألمانيا.
+> **📝 الشرح:** بريمن مدينة وولاية في آن واحد. توجد في ألمانيا ثلاث ولايات-مدن (Stadtstaaten): برلين وهامبورغ وبريمن.
 
 ### Question 308 — Map Location
 **🇩🇪** Welches Bundesland ist Bremen?
@@ -104,12 +104,12 @@
 
 | | Deutsch | العربية |
 |---|---|---|
-| ✅ | **Bild 1** | **الصورة 1** |
-| ○ | Bild 2 | الصورة 2 |
-| ○ | Bild 3 | الصورة 3 |
-| ○ | Bild 4 | الصورة 4 |
+| ✅ | **1** | **1** |
+| ○ | 2 | 2 |
+| ○ | 3 | 3 |
+| ○ | 4 | 4 |
 
-> **📝 الشرح:** توضح الخريطة موقع ولاية بريمن داخل ألمانيا.
+> **📝 الشرح:** تقع بريمن في شمال غرب ألمانيا. تتكون أصغر ولاية من مدينتين هما بريمن وبريمرهافن، وتحيط بها ساكسونيا السفلى.
 
 ### Question 309 — Head of Government
 **🇩🇪** Wie nennt man die Regierungschefin/den Regierungschef des Stadtstaates Bremen?

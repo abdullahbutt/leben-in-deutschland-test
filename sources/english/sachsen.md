@@ -4,8 +4,8 @@
 ---
 
 ### Question 301 — Coat of Arms
-**🇩🇪** Welches Wappen gehört zum Bundesland Sachsen?
-**🇬🇧** Which coat of arms belongs to Saxony (Sachsen)?
+**🇩🇪** Welches Wappen gehört zum Freistaat Sachsen?
+**🇬🇧** Which coat of arms belongs to the Free State of Saxony (Sachsen)?
 
 ![Question 301](../images/301-sachsen.png)
 
@@ -16,7 +16,7 @@
 | ○ | Bild 3 | Image 3 |
 | ✅ | **Bild 4** | **Image 4** |
 
-> **📝 Explanation:** Saxony's coat of arms features a black-and-gold striped shield (the Rautenkranz), a symbol tracing back to the historic Wettin dynasty.
+> **📝 Explanation:** Saxony's coat of arms shows black-and-gold stripes with a diagonal green wreath (Rautenkranz), a symbol of the historic Wettin dynasty.
 
 ### Question 302 — District
 **🇩🇪** Welches ist ein Landkreis in Sachsen?
@@ -29,7 +29,7 @@
 | ○ | Uckermark | Uckermark |
 | ○ | Nordfriesland | North Frisia |
 
-> **📝 Explanation:** Vogtlandkreis is located in Saxony (Sachsen); the other options are districts in different German states.
+> **📝 Explanation:** Vogtlandkreis – Saxony. The others are in different states: Altötting – Bavaria, Uckermark – Brandenburg, North Frisia – Schleswig-Holstein.
 
 ### Question 303 — Landtag Term
 **🇩🇪** Für wie viele Jahre wird der Landtag in Sachsen gewählt?
@@ -90,11 +90,11 @@
 | | Deutsch | English |
 |---|---|---|
 | ○ | Leipzig. | Leipzig. |
-| ○ | Chemnitz. | Chemnitz. |
 | ✅ | **Dresden.** | **Dresden.** |
-| ○ | Görlitz. | Görlitz. |
+| ○ | Chemnitz. | Chemnitz. |
+| ○ | Zwickau. | Zwickau. |
 
-> **📝 Explanation:** Dresden. is the state capital of Saxony (Sachsen).
+> **📝 Explanation:** Dresden is the state capital of Saxony (Sachsen).
 
 ### Question 308 — Map Location
 **🇩🇪** Welches Bundesland ist Sachsen?
@@ -104,12 +104,12 @@
 
 | | Deutsch | English |
 |---|---|---|
-| ○ | Bild 1 | Image 1 |
-| ○ | Bild 2 | Image 2 |
-| ○ | Bild 3 | Image 3 |
-| ✅ | **Bild 4** | **Image 4** |
+| ○ | 1 | 1 |
+| ○ | 2 | 2 |
+| ○ | 3 | 3 |
+| ✅ | **4** | **4** |
 
-> **📝 Explanation:** Saxony lies in eastern Germany, bordering Poland and the Czech Republic.
+> **📝 Explanation:** Saxony lies in the east of Germany and borders Poland and the Czech Republic.
 
 ### Question 309 — Head of Government
 **🇩🇪** Wie nennt man die Regierungschefin/den Regierungschef in Sachsen?

@@ -4,8 +4,8 @@
 ---
 
 ### Question 301 — Coat of Arms
-**🇩🇪** Welches Wappen gehört zum Bundesland Sachsen?
-**🇵🇰** سیکسنی کا نشان کون سا ہے؟
+**🇩🇪** Welches Wappen gehört zum Freistaat Sachsen?
+**🇵🇰** آزاد ریاست سیکسنی کا نشان کون سا ہے؟
 
 ![Question 301](../images/301-sachsen.png)
 
@@ -16,7 +16,7 @@
 | ○ | Bild 3 | تصویر 3 |
 | ✅ | **Bild 4** | **تصویر 4** |
 
-> **📝 وضاحت:** درست تصویر سیکسنی کا سرکاری نشان دکھاتی ہے۔
+> **📝 وضاحت:** نشان میں سیاہ اور سنہری دھاریاں ہیں جن پر ترچھا سبز ہار (Rautenkranz) بنا ہے۔
 
 ### Question 302 — District
 **🇩🇪** Welches ist ein Landkreis in Sachsen?
@@ -29,7 +29,7 @@
 | ○ | Uckermark | اُکرمارک |
 | ○ | Nordfriesland | نارتھ فریزلینڈ |
 
-> **📝 وضاحت:** فوگٹ لینڈ کرائیز سیکسنی میں واقع ہے؛ باقی آپشنز دیگر جرمن ریاستوں کے اضلاع ہیں۔
+> **📝 وضاحت:** فوگٹ لینڈ کرائیز – زاخسن۔ باقی دوسری ریاستوں میں ہیں: الٹویٹنگ – باویریا، اُکرمارک – برانڈنبرگ، نارتھ فریزلینڈ – شلیسوگ-ہولسٹائن۔
 
 ### Question 303 — Landtag Term
 **🇩🇪** Für wie viele Jahre wird der Landtag in Sachsen gewählt?
@@ -90,11 +90,11 @@
 | | Deutsch | اردو |
 |---|---|---|
 | ○ | Leipzig. | لائپزگ۔ |
-| ○ | Chemnitz. | کیمنِٹز۔ |
 | ✅ | **Dresden.** | **ڈریزڈن۔** |
-| ○ | Görlitz. | گورلِٹز۔ |
+| ○ | Chemnitz. | کیمنِٹز۔ |
+| ○ | Zwickau. | زویکاؤ۔ |
 
-> **📝 وضاحت:** ڈریزڈن۔ سیکسنی کا دارالحکومت ہے۔
+> **📝 وضاحت:** ڈریزڈن سیکسنی کا دارالحکومت ہے۔
 
 ### Question 308 — Map Location
 **🇩🇪** Welches Bundesland ist Sachsen?
@@ -104,12 +104,12 @@
 
 | | Deutsch | اردو |
 |---|---|---|
-| ○ | Bild 1 | تصویر 1 |
-| ○ | Bild 2 | تصویر 2 |
-| ○ | Bild 3 | تصویر 3 |
-| ✅ | **Bild 4** | **تصویر 4** |
+| ○ | 1 | 1 |
+| ○ | 2 | 2 |
+| ○ | 3 | 3 |
+| ✅ | **4** | **4** |
 
-> **📝 وضاحت:** نقشہ جرمنی میں سیکسنی کے محلِ وقوع کو دکھاتا ہے۔
+> **📝 وضاحت:** زاخسن جرمنی کے مشرق میں واقع ہے۔ اس کی سرحد پولینڈ اور چیک ریپبلک سے ملتی ہے۔
 
 ### Question 309 — Head of Government
 **🇩🇪** Wie nennt man die Regierungschefin/den Regierungschef in Sachsen?

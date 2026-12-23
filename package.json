@@ -1,10 +1,12 @@
 {
   "name": "german-citizenship-test-site-builder",
   "version": "1.0.0",
-  "description": "Builds the bilingual static site from English and Urdu markdown branches.",
+  "description": "Builds the static site: study pages and quiz in 8 languages from markdown sources and JSON dictionaries.",
   "private": true,
   "scripts": {
     "build": "node build.js",
+    "check": "node check-quiz-data.js",
+    "test": "npm run check && node --test tests/*.test.js",
     "bump-sw": "node bump-sw.js"
   },
   "dependencies": {
@@ -14,6 +16,7 @@
     "bootstrap": "^5.3.3",
     "esbuild": "^0.24.2",
     "flag-icons": "7.2.3",
+    "jsdom": "^25.0.1",
     "purgecss": "^6.0.0"
   }
 }

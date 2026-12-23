@@ -23,7 +23,7 @@
 
 ### Question 202
 
-**🇩🇪** Zu wem gehörte die DDR im „Kalten Krieg"?
+**🇩🇪** Zu wem gehörte die DDR im „Kalten Krieg“?
 **🇵🇰** "سرد جنگ" کے دوران GDR کس کے ساتھ تھا؟
 
 | | Deutsch | اردو |
@@ -60,7 +60,7 @@
 
 | | Deutsch | اردو |
 |---|---|---|
-| ○ | Die Bundesrepublik Deutschland hat die DDR besetzt. | مغربی جرمنی نے GDR پر قبضہ کیا۔ |
+| ○ | Die Bundesrepublik hat die DDR besetzt. | مغربی جرمنی نے GDR پر قبضہ کیا۔ |
 | ✅ | **Die heutigen fünf östlichen Bundesländer sind der Bundesrepublik Deutschland beigetreten.** | **موجودہ پانچ مشرقی ریاستیں مغربی جرمنی میں شامل ہو گئیں۔** |
 | ○ | Die westlichen Bundesländer sind der DDR beigetreten. | مغربی ریاستیں GDR میں شامل ہو گئیں۔ |
 | ○ | Die DDR hat die Bundesrepublik Deutschland besetzt. | GDR نے مغربی جرمنی پر قبضہ کیا۔ |
@@ -87,7 +87,7 @@
 
 ### Question 206
 
-**🇩🇪** Woran erinnern die sogenannten "Stolpersteine" in Deutschland?
+**🇩🇪** Woran erinnern die sogenannten „Stolpersteine“ in Deutschland?
 **🇵🇰** جرمنی میں نام نہاد "Stolpersteine" (ٹھوکر کے پتھر) کس کی یاد میں ہیں؟
 
 | | Deutsch | اردو |
@@ -119,12 +119,12 @@
 
 ### Question 208
 
-**🇩🇪** Was war die „Stasi"?
+**🇩🇪** Was war die „Stasi“?
 **🇵🇰** "سٹازی" کیا تھی؟
 
 | | Deutsch | اردو |
 |---|---|---|
-| ○ | der Geheimdienst im „Dritten Reich" | "تیسری رائیخ" کی خفیہ ایجنسی |
+| ○ | der Geheimdienst im „Dritten Reich“ | "تیسری رائیخ" کی خفیہ ایجنسی |
 | ○ | eine berühmte deutsche Gedenkstätte | ایک مشہور جرمن یادگاری مقام |
 | ✅ | **der Geheimdienst der DDR** | **GDR کی خفیہ ایجنسی** |
 | ○ | ein deutscher Sportverein während des Zweiten Weltkrieges | دوسری عالمی جنگ کے دوران ایک جرمن کھیلوں کا کلب |
@@ -169,7 +169,7 @@
 
 ### Question 211
 
-**🇩🇪** Welcher Politiker steht für die „Ostverträge"?
+**🇩🇪** Welcher Politiker steht für die „Ostverträge“?
 **🇵🇰** کون سا سیاستدان "مشرقی معاہدوں" سے وابستہ ہے؟
 
 | | Deutsch | اردو |
@@ -233,7 +233,7 @@
 
 ### Question 215
 
-**🇩🇪** Wer wird als „Kanzler der Deutschen Einheit" bezeichnet?
+**🇩🇪** Wer wird als „Kanzler der Deutschen Einheit“ bezeichnet?
 **🇵🇰** "جرمن اتحاد کا چانسلر" کسے کہا جاتا ہے؟
 
 | | Deutsch | اردو |
@@ -249,17 +249,17 @@
 
 ### Question 216
 
-**🇩🇪** Welches Symbol ist im Deutschen Bundestag zu sehen?
-**🇵🇰** جرمن بنڈس ٹاگ میں کون سی علامت دیکھی جا سکتی ہے؟
+**🇩🇪** Welches Symbol ist im Plenarsaal des Deutschen Bundestages zu sehen?
+**🇵🇰** جرمن بنڈس ٹاگ کے اجلاس ہال (Plenarsaal) میں کون سی علامت دیکھی جا سکتی ہے؟
 
 ![Question 216](../images/216.png)
 
 | | Deutsch | اردو |
 |---|---|---|
-| ✅ | **der Bundesadler.** | **وفاقی عقاب۔** |
-| ○ | die Fahne der Stadt Berlin. | برلن شہر کا پرچم۔ |
-| ○ | der Reichsadler. | شاہی عقاب (رائیخس ایڈلر)۔ |
-| ○ | die Reichskrone. | شاہی تاج (رائیخس کرون)۔ |
+| ✅ | **der Bundesadler** | **وفاقی عقاب۔** |
+| ○ | die Fahne der Stadt Berlin | برلن شہر کا پرچم۔ |
+| ○ | der Reichsadler | شاہی عقاب (رائیخس ایڈلر)۔ |
+| ○ | die Reichskrone | شاہی تاج (رائیخس کرون)۔ |
 
 > **📝 وضاحت:** بنڈس ایڈلر (وفاقی عقاب) جرمنی کی سرکاری علامت ہے اور بنڈس ٹاگ کے اجلاس ہال میں نمایاں طور پر دکھایا جاتا ہے، جو 1945 سے پہلے استعمال ہونے والے تاریخی رائیخس ایڈلر سے مختلف ہے۔
 
@@ -274,8 +274,8 @@
 |---|---|---|
 | ○ | 1919 bis 1927 | 1919 سے 1927 |
 | ○ | 1933 bis 1945 | 1933 سے 1945 |
-| ✅ | **1949 bis 1990** | **1949 سے 1990** |
 | ○ | 1945 bis 1961 | 1945 سے 1961 |
+| ✅ | **1949 bis 1990** | **1949 سے 1990** |
 
 > **📝 وضاحت:** GDR 1949 (قیام) سے 1990 (دوبارہ اتحاد) تک موجود رہی۔
 
@@ -304,10 +304,10 @@
 
 | | Deutsch | اردو |
 |---|---|---|
-| ○ | 1933. | 1933۔ |
-| ○ | 1949. | 1949۔ |
-| ○ | 1971. | 1971۔ |
-| ✅ | **1990.** | **1990۔** |
+| ○ | 1933 | 1933۔ |
+| ○ | 1949 | 1949۔ |
+| ○ | 1971 | 1971۔ |
+| ✅ | **1990** | **1990۔** |
 
 > **📝 وضاحت:** جرمنی کی موجودہ سرحدیں 1990 کے دوبارہ اتحاد سے طے شدہ ہیں۔
 
@@ -415,10 +415,10 @@
 
 | | Deutsch | اردو |
 |---|---|---|
-| ✅ | **2** | **تصویر 2** |
-| ○ | 1 | تصویر 1 |
-| ○ | 4 | تصویر 4 |
-| ○ | 3 | تصویر 3 |
+| ○ | Bild 1 | تصویر 1 |
+| ✅ | **Bild 2** | **تصویر 2** |
+| ○ | Bild 3 | تصویر 3 |
+| ○ | Bild 4 | تصویر 4 |
 
 > **📝 وضاحت:** یورپی یونین کا پرچم نیلا ہے جس پر سنہری ستاروں کا دائرہ ہے، جو آپشنز میں تصویر 2 کے طور پر دکھایا گیا ہے۔
 
@@ -447,8 +447,8 @@
 |---|---|---|
 | ○ | NATO-Osterweiterung | نیٹو کی مشرقی توسیع |
 | ○ | EU-Osterweiterung | EU کی مشرقی توسیع |
-| ○ | Europäische Gemeinschaft | یورپی کمیونٹی |
 | ✅ | **Deutsche Wiedervereinigung** | **جرمن دوبارہ اتحاد** |
+| ○ | Europäische Gemeinschaft | یورپی کمیونٹی |
 
 > **📝 وضاحت:** اس واقعے کو جرمن دوبارہ اتحاد (Deutsche Wiedervereinigung) کہا جاتا ہے — جو 2004 میں EU کی بعد کی مشرقی توسیع سے الگ ہے۔
 
@@ -470,8 +470,8 @@
 
 ### Question 230
 
-**🇩🇪** Für wie viele Jahre werden die Mitglieder des Europäischen Parlaments gewählt?
-**🇵🇰** یورپی پارلیمان کے اراکین کتنے سال کے لیے منتخب ہوتے ہیں؟
+**🇩🇪** Das Europäische Parlament wird regelmäßig gewählt, nämlich alle …
+**🇵🇰** یورپی پارلیمان کا انتخاب باقاعدگی سے ہوتا ہے، یعنی ہر …
 
 | | Deutsch | اردو |
 |---|---|---|
@@ -491,9 +491,9 @@
 
 | | Deutsch | اردو |
 |---|---|---|
-| ○ | Damit sind amerikanische Einwanderer in Europa gemeint. | اس سے مراد یورپ میں امریکی تارکینِ وطن ہیں۔ |
+| ○ | Damit sind amerikanische Einwanderinnen und Einwanderer in Europa gemeint. | اس سے مراد یورپ میں امریکی تارکینِ وطن ہیں۔ |
 | ○ | Der Begriff meint den Einwanderungsstopp nach Europa. | اصطلاح یورپ میں ہجرت کی روک تھام سے مراد ہے۔ |
-| ○ | Damit sind europäische Auswanderer in den USA gemeint. | اس سے مراد امریکہ میں یورپی ہجرت کرنے والے ہیں۔ |
+| ○ | Damit sind europäische Auswanderinnen und Auswanderer in den USA gemeint. | اس سے مراد امریکہ میں یورپی ہجرت کرنے والے ہیں۔ |
 | ✅ | **Der Begriff meint den Zusammenschluss europäischer Staaten zur EU.** | **اصطلاح یورپی ریاستوں کے EU میں اتحاد سے مراد ہے۔** |
 
 > **📝 وضاحت:** یورپی انضمام سے مراد یورپی ریاستوں کا EU میں سیاسی اور معاشی اتحاد ہے۔
@@ -501,17 +501,17 @@
 
 ### Question 232
 
-**🇩🇪** Was bestimmt der Vertrag von Maastricht?
-**🇵🇰** ماسٹرخٹ معاہدہ کیا طے کرتا ہے؟
+**🇩🇪** Wer wird bei der Europawahl gewählt?
+**🇵🇰** یورپی انتخابات میں کس کا انتخاب کیا جاتا ہے؟
 
 | | Deutsch | اردو |
 |---|---|---|
 | ○ | die Europäische Kommission | یورپی کمیشن |
 | ○ | die Länder, die in die EU eintreten dürfen | وہ ممالک جو EU میں شامل ہو سکتے ہیں |
-| ○ | die europäische Verfassung | یورپی آئین |
 | ✅ | **die Abgeordneten des Europäischen Parlaments** | **یورپی پارلیمان کے اراکین** |
+| ○ | die europäische Verfassung | یورپی آئین |
 
-> **📝 وضاحت:** ماسٹرخٹ معاہدہ (1992) نے یورپی یونین خود قائم کیا، جس میں یورپی پارلیمان کے اراکین اور ڈھانچے کی شقیں شامل تھیں۔
+> **📝 وضاحت:** یورپی انتخابات میں یورپی یونین کے شہری یورپی پارلیمان کے اراکین کا انتخاب کرتے ہیں۔ یورپی کمیشن کو رکن ممالک تجویز کرتے ہیں اور پارلیمان اس کی منظوری دیتی ہے۔ نئے ممالک کی شمولیت کا فیصلہ رکن ممالک کرتے ہیں۔
 
 ---
 
@@ -532,8 +532,8 @@
 
 ### Question 234
 
-**🇩🇪** Wo befindet sich das Europäische Parlament hauptsächlich?
-**🇵🇰** یورپی پارلیمان کا صدر مقام بنیادی طور پر کہاں ہے؟
+**🇩🇪** Wo ist ein Sitz des Europäischen Parlaments?
+**🇵🇰** یورپی پارلیمان کی ایک نشست (صدر مقام) کہاں ہے؟
 
 | | Deutsch | اردو |
 |---|---|---|
@@ -548,8 +548,8 @@
 
 ### Question 235
 
-**🇩🇪** Der französische Staatspräsident François Mitterrand und der deutsche Bundeskanzler Helmut Kohl gedenken in Verdun gemeinsam der Toten beider Weltkriege. Welches Ziel der Europäischen Union wird bei diesem Treffen deutlich?
-**🇵🇰** فرانسیسی صدر فرانسوا میتراں اور جرمن چانسلر ہیلمُٹ کوہل ورڈن میں مل کر دونوں عالمی جنگوں کے مرنے والوں کی یاد مناتے ہیں۔ اس ملاقات میں یورپی یونین کا کون سا مقصد واضح ہوتا ہے؟
+**🇩🇪** Der damalige französische Staatspräsident François Mitterrand und der damalige deutsche Bundeskanzler Helmut Kohl gedenken in Verdun gemeinsam der Toten beider Weltkriege. Welches Ziel der Europäischen Union wird bei diesem Treffen deutlich?
+**🇵🇰** اُس وقت کے فرانسیسی صدر فرانسوا میتراں اور اُس وقت کے جرمن چانسلر ہیلمُٹ کوہل ورڈن میں مل کر دونوں عالمی جنگوں کے مرنے والوں کی یاد مناتے ہیں۔ اس ملاقات میں یورپی یونین کا کون سا مقصد واضح ہوتا ہے؟
 
 ![Question 235](../images/235.png)
 
@@ -581,8 +581,8 @@
 
 ### Question 237
 
-**🇩🇪** Was wurde durch die Römischen Verträge 1957 gegründet?
-**🇵🇰** 1957 کے رومی معاہدوں کے ذریعے کیا قائم ہوا؟
+**🇩🇪** 2007 wurde das 50-jährige Jubiläum der „Römischen Verträge“ gefeiert. Was war der Inhalt der Verträge?
+**🇵🇰** 2007 میں "رومی معاہدوں" کی 50ویں سالگرہ منائی گئی۔ ان معاہدوں کا موضوع کیا تھا؟
 
 | | Deutsch | اردو |
 |---|---|---|
@@ -597,8 +597,8 @@
 
 ### Question 238
 
-**🇩🇪** Wo haben die Organe der Europäischen Union ihren Sitz?
-**🇵🇰** یورپی یونین کے ادارے کہاں واقع ہیں؟
+**🇩🇪** An welchen Orten arbeitet das Europäische Parlament?
+**🇵🇰** یورپی پارلیمان کن مقامات پر کام کرتی ہے؟
 
 | | Deutsch | اردو |
 |---|---|---|
@@ -607,30 +607,30 @@
 | ○ | Rom, Bern und Wien | روم، برن اور ویانا |
 | ○ | Bonn, Zürich und Mailand | بون، زیورخ اور میلان |
 
-> **📝 وضاحت:** EU کے ادارے اسٹراس برگ (پارلیمان)، لکسمبرگ (عدالتِ انصاف)، اور برسلز (کمیشن، کونسل) میں پھیلے ہوئے ہیں۔
+> **📝 وضاحت:** یورپی پارلیمان تین جگہوں پر کام کرتی ہے: بڑے مکمل اجلاس اسٹراس برگ میں ہوتے ہیں، کمیٹیاں اور پارلیمانی گروپ برسلز میں ملتے ہیں، اور انتظامیہ کا ایک حصہ لکسمبرگ میں ہے۔
 
 ---
 
 ### Question 239
 
-**🇩🇪** Wie kam die Europäische Wirtschaftsgemeinschaft (EWG) zustande?
-**🇵🇰** یورپی اقتصادی کمیونٹی (EEC) کیسے قائم ہوئی؟
+**🇩🇪** Durch welche Verträge schloss sich die Bundesrepublik Deutschland mit anderen Staaten zur Europäischen Wirtschaftsgemeinschaft zusammen?
+**🇵🇰** کن معاہدوں کے ذریعے وفاقی جمہوریہ جرمنی نے دوسری ریاستوں کے ساتھ مل کر یورپی اقتصادی کمیونٹی بنائی؟
 
 | | Deutsch | اردو |
 |---|---|---|
-| ○ | durch die „Hamburger Verträge" | "ہیمبرگ معاہدوں" کے ذریعے |
-| ✅ | **durch die „Römischen Verträge"** | **"رومی معاہدوں" کے ذریعے** |
-| ○ | durch die „Pariser Verträge" | "پیرس معاہدوں" کے ذریعے |
-| ○ | durch die „Londoner Verträge" | "لندن معاہدوں" کے ذریعے |
+| ○ | durch die „Hamburger Verträge“ | "ہیمبرگ معاہدوں" کے ذریعے |
+| ✅ | **durch die „Römischen Verträge“** | **"رومی معاہدوں" کے ذریعے** |
+| ○ | durch die „Pariser Verträge“ | "پیرس معاہدوں" کے ذریعے |
+| ○ | durch die „Londoner Verträge“ | "لندن معاہدوں" کے ذریعے |
 
-> **📝 وضاحت:** EEC "رومی معاہدوں" کے ذریعے 1957 میں قائم ہوئی۔
+> **📝 وضاحت:** "رومی معاہدے" 1957 میں روم میں دستخط ہوئے، اسی لیے ان کا یہ نام ہے۔ ان کے ذریعے چھ ممالک نے یورپی اقتصادی برادری (EEC) قائم کی، جو بعد میں یورپی یونین بنی۔
 
 ---
 
 ### Question 240
 
-**🇩🇪** Wann wurde der Euro als Bargeld eingeführt?
-**🇵🇰** یورو نقدی کرنسی کے طور پر کب متعارف کرایا گیا؟
+**🇩🇪** Seit wann bezahlt man in Deutschland mit dem Euro in bar?
+**🇵🇰** جرمنی میں لوگ کب سے یورو میں نقد ادائیگی کرتے ہیں؟
 
 | | Deutsch | اردو |
 |---|---|---|
@@ -651,8 +651,8 @@
 | | Deutsch | اردو |
 |---|---|---|
 | ○ | Sie muss an ihre Krankenkasse schreiben. | اسے اپنی ہیلتھ انشورنس کو خط لکھنا ہوگا۔ |
-| ○ | Sie muss nichts tun, denn sie bekommt automatisch Elterngeld. | اسے کچھ کرنے کی ضرورت نہیں، کیونکہ یہ خودکار طور پر مل جاتا ہے۔ |
 | ✅ | **Sie muss einen Antrag bei der Elterngeldstelle stellen.** | **اسے والدینی الاؤنس کے دفتر میں درخواست دینی ہوگی۔** |
+| ○ | Sie muss nichts tun, denn sie bekommt automatisch Elterngeld. | اسے کچھ کرنے کی ضرورت نہیں، کیونکہ یہ خودکار طور پر مل جاتا ہے۔ |
 | ○ | Sie muss das Arbeitsamt um Erlaubnis bitten. | اسے روزگار کے دفتر سے اجازت لینی ہوگی۔ |
 
 > **📝 وضاحت:** والدینی الاؤنس (Elterngeld) خودکار نہیں ہے — والدینی الاؤنس کے دفتر میں باضابطہ درخواست دینی ضروری ہے۔
@@ -668,7 +668,7 @@
 |---|---|---|
 | ○ | der Staat | ریاست |
 | ○ | die Bundesländer | وفاقی ریاستیں |
-| ✅ | **die Eltern / die Erziehungsberechtigten** | **والدین / سرپرست** |
+| ✅ | **die Eltern/die Erziehungsberechtigten** | **والدین / سرپرست** |
 | ○ | die Schulen | اسکول |
 
 > **📝 وضاحت:** یہ والدین (یا سرپرست) ہیں جو فیصلہ کرتے ہیں کہ بچہ کنڈرگارٹن جائے گا یا نہیں — نہ کہ ریاست، وفاقی ریاستیں، یا اسکول۔
@@ -681,8 +681,8 @@
 
 | | Deutsch | اردو |
 |---|---|---|
-| ○ | Sie müssen nichts tun. Man darf in Deutschland jederzeit überall demonstrieren. | انہیں کچھ کرنے کی ضرورت نہیں۔ جرمنی میں کسی بھی وقت، کہیں بھی مظاہرہ کیا جا سکتا ہے۔ |
 | ✅ | **Sie müssen die Demonstration anmelden.** | **انہیں مظاہرے کی رجسٹریشن کرانی ہوگی۔** |
+| ○ | Sie müssen nichts tun. Man darf in Deutschland jederzeit überall demonstrieren. | انہیں کچھ کرنے کی ضرورت نہیں۔ جرمنی میں کسی بھی وقت، کہیں بھی مظاہرہ کیا جا سکتا ہے۔ |
 | ○ | Sie können gar nichts tun, denn Demonstrationen sind in Deutschland grundsätzlich verboten. | وہ کچھ نہیں کر سکتے، کیونکہ جرمنی میں مظاہرے بنیادی طور پر ممنوع ہیں۔ |
 | ○ | Maik und Sybille müssen einen neuen Verein gründen, weil nur Vereine demonstrieren dürfen. | مائیک اور سیبیلے کو نیا کلب قائم کرنا ہوگا، کیونکہ صرف کلب ہی مظاہرہ کر سکتے ہیں۔ |
 
@@ -691,8 +691,8 @@
 
 ### Question 244
 
-**🇩🇪** Was ist ein anerkannter Schulabschluss in Deutschland, mit dem man studieren kann?
-**🇵🇰** جرمنی میں کون سی تسلیم شدہ تعلیمی سند ہے جس سے یونیورسٹی میں تعلیم حاصل کی جا سکتی ہے؟
+**🇩🇪** Welchen Schulabschluss braucht man normalerweise, um an einer Universität in Deutschland ein Studium zu beginnen?
+**🇵🇰** جرمنی کی کسی یونیورسٹی میں تعلیم شروع کرنے کے لیے عام طور پر کون سی تعلیمی سند درکار ہوتی ہے؟
 
 | | Deutsch | اردو |
 |---|---|---|
@@ -712,10 +712,10 @@
 
 | | Deutsch | اردو |
 |---|---|---|
-| ○ | Hans (20) und Marie (19) | ہانس (20) اور ماری (19) |
-| ○ | Tom (20) und Klaus (45) | ٹام (20) اور کلاؤس (45) |
-| ○ | Sofie (35) und Lisa (40) | سوفی (35) اور لیزا (40) |
-| ✅ | **Anne (13) und Tim (25)** | **این (13) اور ٹِم (25)** |
+| ○ | Hans (20 Jahre) und Marie (19 Jahre) | ہانس (20) اور ماری (19) |
+| ○ | Tom (20 Jahre) und Klaus (45 Jahre) | ٹام (20) اور کلاؤس (45) |
+| ○ | Sofie (35 Jahre) und Lisa (40 Jahre) | سوفی (35) اور لیزا (40) |
+| ✅ | **Anne (13 Jahre) und Tim (25 Jahre)** | **این (13) اور ٹِم (25)** |
 
 > **📝 وضاحت:** این کی عمر صرف 13 سال ہے، جو جرمنی میں قانونی رضامندی اور شادی کی عمر سے کم ہے، اس لیے وہ ٹِم کے ساتھ بطور جوڑا نہیں رہ سکتی — دیگر جوڑوں کے برعکس، جو سب بالغ ہیں۔
 
@@ -737,24 +737,24 @@
 
 ### Question 247
 
-**🇩🇪** Wie lange dauert die gesetzliche Mutterschutzfrist nach der Geburt eines Kindes in Deutschland normalerweise?
-**🇵🇰** جرمنی میں بچے کی پیدائش کے بعد قانونی زچگی تحفظ کی مدت عام طور پر کتنی ہوتی ہے؟
+**🇩🇪** Eine Frau ist schwanger. Sie ist kurz vor und nach der Geburt ihres Kindes vom Gesetz besonders beschützt. Wie heißt dieser Schutz?
+**🇵🇰** ایک عورت حاملہ ہے۔ بچے کی پیدائش سے کچھ پہلے اور بعد میں اسے قانون کی طرف سے خصوصی تحفظ حاصل ہوتا ہے۔ اس تحفظ کو کیا کہتے ہیں؟
 
 | | Deutsch | اردو |
 |---|---|---|
 | ○ | Elternzeit | والدینی چھٹی (Elternzeit) |
+| ✅ | **Mutterschutz** | **زچگی کا تحفظ (Mutterschutz)** |
 | ○ | Geburtsvorbereitung | پیدائش کی تیاری |
-| ✅ | **Mutterschutz (8 Wochen nach der Geburt)** | **زچگی تحفظ (پیدائش کے 8 ہفتے بعد)** |
 | ○ | Wochenbett | نفاس کا دورانیہ |
 
-> **📝 وضاحت:** زچگی تحفظ (Mutterschutz) پیدائش کے بعد کم از کم 8 ہفتوں کی چھٹی فراہم کرتا ہے (متعدد/قبل از وقت پیدائش کے لیے 12 ہفتے) — والدینی چھٹی (Elternzeit) سے مختلف، جو کہیں زیادہ طویل ہو سکتی ہے۔
+> **📝 وضاحت:** زچگی کا تحفظ (Mutterschutz) عام طور پر پیدائش سے چھ ہفتے پہلے سے آٹھ ہفتے بعد تک رہتا ہے۔ اس دوران عورت کو کام نہیں کرنا پڑتا اور اسے رقم ملتی رہتی ہے۔ والدین کی چھٹی (Elternzeit) الگ چیز ہے: کام سے ایک طویل، اختیاری وقفہ۔
 
 ---
 
 ### Question 248
 
-**🇩🇪** In Deutschland liegt die Erziehung der Kinder in der Verantwortung …
-**🇵🇰** جرمنی میں بچوں کی پرورش کس کی ذمہ داری ہے؟
+**🇩🇪** Die Erziehung der Kinder ist in Deutschland vor allem Aufgabe …
+**🇵🇰** جرمنی میں بچوں کی پرورش سب سے بڑھ کر کس کی ذمہ داری ہے؟
 
 | | Deutsch | اردو |
 |---|---|---|
@@ -763,7 +763,7 @@
 | ○ | der Großeltern. | دادا/نانا کی۔ |
 | ○ | der Schulen. | اسکولوں کی۔ |
 
-> **📝 وضاحت:** جیسا کہ سوال 242 میں بتایا گیا، بچوں کی پرورش بنیادی طور پر جرمن قانون کے تحت والدین کی ذمہ داری ہے۔
+> **📝 وضاحت:** بچوں کی پرورش بنیادی طور پر جرمن قانون کے تحت والدین کی ذمہ داری ہے۔
 
 ---
 

@@ -4,8 +4,8 @@
 ---
 
 ### Question 301 — Coat of Arms
-**🇩🇪** Welches Wappen gehört zum Bundesland Bremen?
-**🇬🇧** Which coat of arms belongs to Bremen?
+**🇩🇪** Welches Wappen gehört zur Freien Hansestadt Bremen?
+**🇬🇧** Which coat of arms belongs to the Free Hanseatic City of Bremen?
 
 ![Question 301](../images/301-bremen.png)
 
@@ -19,17 +19,17 @@
 > **📝 Explanation:** Bremen's coat of arms features the "Bremen Key" — a silver key on a red shield — symbolizing the city's historic role as a free Hanseatic trading port.
 
 ### Question 302 — District
-**🇩🇪** Welches ist ein Bezirk von Bremen?
-**🇬🇧** Which of these is a district (Bezirk) in Bremen?
+**🇩🇪** Welches ist ein Stadtteil von Bremen?
+**🇬🇧** Which of these is a district (Stadtteil) of Bremen?
 
 | | Deutsch | English |
 |---|---|---|
 | ○ | Altona | Altona |
 | ✅ | **Hemelingen** | **Hemelingen** |
 | ○ | Pankow | Pankow |
-| ○ | Mecklenburgische Seenplatte | Mecklenburg Lake District |
+| ○ | Babelsberg | Babelsberg |
 
-> **📝 Explanation:** Hemelingen is located in Bremen; the other options are districts in different German states.
+> **📝 Explanation:** Hemelingen – Bremen. The others are in different states: Altona – Hamburg, Pankow – Berlin, Babelsberg – Brandenburg.
 
 ### Question 303 — Landtag Term
 **🇩🇪** Für wie viele Jahre wird das Landesparlament in Bremen gewählt?
@@ -42,11 +42,11 @@
 | ○ | 5 | 5 |
 | ○ | 6 | 6 |
 
-> **📝 Explanation:** The state parliament of Bremen is elected for a term of 4 years.
+> **📝 Explanation:** The state parliament of Bremen (Bürgerschaft) is elected for 4 years. Bremen is the exception: in all other states the term is 5 years.
 
 ### Question 304 — Voting Age
-**🇩🇪** Ab welchem Alter darf man in Bremen bei Kommunalwahlen (Wahl der Bezirksversammlungen) wählen?
-**🇬🇧** From what age can people vote in local elections in Bremen?
+**🇩🇪** Ab welchem Alter darf man in Bremen bei den Wahlen zur Bürgerschaft (Landtag) wählen?
+**🇬🇧** From what age may you vote in Bremen in the elections to the Bürgerschaft (state parliament)?
 
 | | Deutsch | English |
 |---|---|---|
@@ -55,7 +55,7 @@
 | ○ | 18 | 18 |
 | ○ | 20 | 20 |
 
-> **📝 Explanation:** In Bremen, the minimum voting age for local elections is 16.
+> **📝 Explanation:** You can vote in elections to the Bremen Bürgerschaft (state parliament) from the age of 16. For the Bundestag, the age is 18 everywhere.
 
 ### Question 305 — State Flag
 **🇩🇪** Welche Farben hat die Landesflagge von Bremen?
@@ -91,10 +91,10 @@
 |---|---|---|
 | ✅ | **Bremen** | **Bremen** |
 | ○ | München | Munich |
-| ○ | Bayern | Bavaria |
 | ○ | Frankfurt | Frankfurt |
+| ○ | Erfurt | Erfurt |
 
-> **📝 Explanation:** Bremen is one of Germany's three city-states (Stadtstaaten), along with Berlin and Bremen/Hamburg.
+> **📝 Explanation:** Bremen is both a city and a state. Germany has three city-states (Stadtstaaten): Berlin, Hamburg and Bremen.
 
 ### Question 308 — Map Location
 **🇩🇪** Welches Bundesland ist Bremen?
@@ -104,12 +104,12 @@
 
 | | Deutsch | English |
 |---|---|---|
-| ✅ | **Bild 1** | **Image 1** |
-| ○ | Bild 2 | Image 2 |
-| ○ | Bild 3 | Image 3 |
-| ○ | Bild 4 | Image 4 |
+| ✅ | **1** | **1** |
+| ○ | 2 | 2 |
+| ○ | 3 | 3 |
+| ○ | 4 | 4 |
 
-> **📝 Explanation:** Bremen is a small city-state made up of two enclaves entirely surrounded by Lower Saxony in northwestern Germany.
+> **📝 Explanation:** Bremen lies in the northwest of Germany. The smallest state consists of two cities, Bremen and Bremerhaven, and is surrounded by Lower Saxony.
 
 ### Question 309 — Head of Government
 **🇩🇪** Wie nennt man die Regierungschefin/den Regierungschef des Stadtstaates Bremen?

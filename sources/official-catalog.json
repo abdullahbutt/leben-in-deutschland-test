@@ -1,0 +1,4182 @@
+{
+ "source": "BAMF, Gesamtfragenkatalog zum Test „Leben in Deutschland“ und zum „Einbürgerungstest“",
+ "stand": "07.05.2025",
+ "url": "https://www.bamf.de/SharedDocs/Anlagen/DE/Integration/Einbuergerung/gesamtfragenkatalog-lebenindeutschland.pdf?__blob=publicationFile",
+ "note": "Typographic quotes and ellipses; the misspelling \"Niedersachen\" in question 201 is corrected.",
+ "general": {
+  "1": {
+   "de": "In Deutschland dürfen Menschen offen etwas gegen die Regierung sagen, weil …",
+   "options": [
+    "hier Religionsfreiheit gilt.",
+    "die Menschen Steuern zahlen.",
+    "die Menschen das Wahlrecht haben.",
+    "hier Meinungsfreiheit gilt."
+   ]
+  },
+  "2": {
+   "de": "In Deutschland können Eltern bis zum 14. Lebensjahr ihres Kindes entscheiden, ob es in der Schule am …",
+   "options": [
+    "Geschichtsunterricht teilnimmt.",
+    "Religionsunterricht teilnimmt.",
+    "Politikunterricht teilnimmt.",
+    "Sprachunterricht teilnimmt."
+   ]
+  },
+  "3": {
+   "de": "Deutschland ist ein Rechtsstaat. Was ist damit gemeint?",
+   "options": [
+    "Alle Einwohnerinnen/Einwohner und der Staat müssen sich an die Gesetze halten.",
+    "Der Staat muss sich nicht an die Gesetze halten.",
+    "Nur Deutsche müssen die Gesetze befolgen.",
+    "Die Gerichte machen die Gesetze."
+   ]
+  },
+  "4": {
+   "de": "Welches Recht gehört zu den Grundrechten in Deutschland?",
+   "options": [
+    "Waffenbesitz",
+    "Faustrecht",
+    "Meinungsfreiheit",
+    "Selbstjustiz"
+   ]
+  },
+  "5": {
+   "de": "Wahlen in Deutschland sind frei. Was bedeutet das?",
+   "options": [
+    "Man darf Geld annehmen, wenn man dafür eine bestimmte Kandidatin/einen bestimmten Kandidaten wählt.",
+    "Nur Personen, die noch nie im Gefängnis waren, dürfen wählen.",
+    "Die Wählerin/der Wähler darf bei der Wahl weder beeinflusst noch zu einer bestimmten Stimmabgabe gezwungen werden und keine Nachteile durch die Wahl haben.",
+    "Alle wahlberechtigten Personen müssen wählen."
+   ]
+  },
+  "6": {
+   "de": "Wie heißt die deutsche Verfassung?",
+   "options": [
+    "Volksgesetz",
+    "Bundesgesetz",
+    "Deutsches Gesetz",
+    "Grundgesetz"
+   ]
+  },
+  "7": {
+   "de": "Welches Recht gehört zu den Grundrechten, die nach der deutschen Verfassung garantiert werden? Das Recht auf …",
+   "options": [
+    "Glaubens- und Gewissensfreiheit",
+    "Unterhaltung",
+    "Arbeit",
+    "Wohnung"
+   ]
+  },
+  "8": {
+   "de": "Was steht nicht im Grundgesetz von Deutschland?",
+   "options": [
+    "Die Würde des Menschen ist unantastbar.",
+    "Alle sollen gleich viel Geld haben.",
+    "Jeder Mensch darf seine Meinung sagen.",
+    "Alle sind vor dem Gesetz gleich."
+   ]
+  },
+  "9": {
+   "de": "Welches Grundrecht gilt in Deutschland nur für Ausländerinnen/Ausländer? Das Grundrecht auf …",
+   "options": [
+    "Schutz der Familie",
+    "Menschenwürde",
+    "Asyl",
+    "Meinungsfreiheit"
+   ]
+  },
+  "10": {
+   "de": "Was ist mit dem deutschen Grundgesetz vereinbar?",
+   "options": [
+    "die Prügelstrafe",
+    "die Folter",
+    "die Todesstrafe",
+    "die Geldstrafe"
+   ]
+  },
+  "11": {
+   "de": "Wie wird die Verfassung der Bundesrepublik Deutschland genannt?",
+   "options": [
+    "Grundgesetz",
+    "Bundesverfassung",
+    "Gesetzbuch",
+    "Verfassungsvertrag"
+   ]
+  },
+  "12": {
+   "de": "Eine Partei im Deutschen Bundestag will die Pressefreiheit abschaffen. Ist das möglich?",
+   "options": [
+    "Ja, wenn mehr als die Hälfte der Abgeordneten im Bundestag dafür sind.",
+    "Ja, aber dazu müssen zwei Drittel der Abgeordneten im Bundestag dafür sein.",
+    "Nein, denn die Pressefreiheit ist ein Grundrecht. Sie kann nicht abgeschafft werden.",
+    "Nein, denn nur der Bundesrat kann die Pressefreiheit abschaffen."
+   ]
+  },
+  "13": {
+   "de": "Im Parlament steht der Begriff „Opposition“ für …",
+   "options": [
+    "die regierenden Parteien.",
+    "die Fraktion mit den meisten Abgeordneten.",
+    "alle Parteien, die bei der letzten Wahl die 5%-Hürde erreichen konnten.",
+    "alle Abgeordneten, die nicht zu der Regierungspartei/den Regierungsparteien gehören."
+   ]
+  },
+  "14": {
+   "de": "Meinungsfreiheit in Deutschland heißt, dass ich …",
+   "options": [
+    "Passanten auf der Straße beschimpfen darf.",
+    "meine Meinung im Internet äußern kann.",
+    "Nazi-, Hamas- oder Islamischer Staat-Symbole öffentlich tragen darf.",
+    "meine Meinung nur dann äußern darf, solange ich der Regierung nicht widerspreche."
+   ]
+  },
+  "15": {
+   "de": "Was verbietet das deutsche Grundgesetz?",
+   "options": [
+    "Militärdienst",
+    "Zwangsarbeit",
+    "freie Berufswahl",
+    "Arbeit im Ausland"
+   ]
+  },
+  "16": {
+   "de": "Wann ist die Meinungsfreiheit in Deutschland eingeschränkt?",
+   "options": [
+    "bei der öffentlichen Verbreitung falscher Behauptungen über einzelne Personen",
+    "bei Meinungsäußerungen über die Bundesregierung",
+    "bei Diskussionen über Religionen",
+    "bei Kritik am Staat"
+   ]
+  },
+  "17": {
+   "de": "Die deutschen Gesetze verbieten …",
+   "options": [
+    "Meinungsfreiheit der Einwohnerinnen und Einwohner.",
+    "Petitionen der Bürgerinnen und Bürger.",
+    "Versammlungsfreiheit der Einwohnerinnen und Einwohner.",
+    "Ungleichbehandlung der Bürgerinnen und Bürger durch den Staat."
+   ]
+  },
+  "18": {
+   "de": "Welches Grundrecht ist in Artikel 1 des Grundgesetzes der Bundesrepublik Deutschland garantiert?",
+   "options": [
+    "die Unantastbarkeit der Menschenwürde",
+    "das Recht auf Leben",
+    "Religionsfreiheit",
+    "Meinungsfreiheit"
+   ]
+  },
+  "19": {
+   "de": "Was versteht man unter dem Recht der „Freizügigkeit“ in Deutschland?",
+   "options": [
+    "Man darf sich seinen Wohnort selbst aussuchen.",
+    "Man kann seinen Beruf wechseln.",
+    "Man darf sich für eine andere Religion entscheiden.",
+    "Man darf sich in der Öffentlichkeit nur leicht bekleidet bewegen."
+   ]
+  },
+  "20": {
+   "de": "Eine Partei in Deutschland verfolgt das Ziel, eine Diktatur zu errichten. Sie ist dann …",
+   "options": [
+    "tolerant.",
+    "rechtsstaatlich orientiert.",
+    "gesetzestreu.",
+    "verfassungswidrig."
+   ]
+  },
+  "21": {
+   "de": "Welches ist das Wappen der Bundesrepublik Deutschland?",
+   "options": [
+    "Bild 1",
+    "Bild 2",
+    "Bild 3",
+    "Bild 4"
+   ]
+  },
+  "22": {
+   "de": "Was für eine Staatsform hat Deutschland?",
+   "options": [
+    "Monarchie",
+    "Diktatur",
+    "Republik",
+    "Fürstentum"
+   ]
+  },
+  "23": {
+   "de": "In Deutschland sind die meisten Erwerbstätigen …",
+   "options": [
+    "in kleinen Familienunternehmen beschäftigt.",
+    "ehrenamtlich für ein Bundesland tätig.",
+    "selbstständig mit einer eigenen Firma tätig.",
+    "bei einer Firma oder Behörde beschäftigt."
+   ]
+  },
+  "24": {
+   "de": "Wie viele Bundesländer hat die Bundesrepublik Deutschland?",
+   "options": [
+    "14",
+    "15",
+    "16",
+    "17"
+   ]
+  },
+  "25": {
+   "de": "Was ist kein Bundesland der Bundesrepublik Deutschland?",
+   "options": [
+    "Elsass-Lothringen",
+    "Nordrhein-Westfalen",
+    "Mecklenburg-Vorpommern",
+    "Sachsen-Anhalt"
+   ]
+  },
+  "26": {
+   "de": "Deutschland ist …",
+   "options": [
+    "eine kommunistische Republik.",
+    "ein demokratischer und sozialer Bundesstaat.",
+    "eine kapitalistische und soziale Monarchie.",
+    "ein sozialer und sozialistischer Bundesstaat."
+   ]
+  },
+  "27": {
+   "de": "Deutschland ist …",
+   "options": [
+    "ein sozialistischer Staat.",
+    "ein Bundesstaat.",
+    "eine Diktatur.",
+    "eine Monarchie."
+   ]
+  },
+  "28": {
+   "de": "Wer wählt in Deutschland die Abgeordneten zum Bundestag?",
+   "options": [
+    "das Militär",
+    "die Wirtschaft",
+    "das wahlberechtigte Volk",
+    "die Verwaltung"
+   ]
+  },
+  "29": {
+   "de": "Welches Tier ist das Wappentier der Bundesrepublik Deutschland?",
+   "options": [
+    "Löwe",
+    "Adler",
+    "Bär",
+    "Pferd"
+   ]
+  },
+  "30": {
+   "de": "Was ist kein Merkmal unserer Demokratie?",
+   "options": [
+    "regelmäßige Wahlen",
+    "Pressezensur",
+    "Meinungsfreiheit",
+    "verschiedene Parteien"
+   ]
+  },
+  "31": {
+   "de": "Die Zusammenarbeit von Parteien zur Bildung einer Regierung nennt man in Deutschland …",
+   "options": [
+    "Einheit.",
+    "Koalition.",
+    "Ministerium.",
+    "Fraktion."
+   ]
+  },
+  "32": {
+   "de": "Was ist keine staatliche Gewalt in Deutschland?",
+   "options": [
+    "Gesetzgebung",
+    "Regierung",
+    "Presse",
+    "Rechtsprechung"
+   ]
+  },
+  "33": {
+   "de": "Welche Aussage ist richtig? In Deutschland …",
+   "options": [
+    "sind Staat und Religionsgemeinschaften voneinander getrennt.",
+    "bilden die Religionsgemeinschaften den Staat.",
+    "ist der Staat abhängig von den Religionsgemeinschaften.",
+    "bilden Staat und Religionsgemeinschaften eine Einheit."
+   ]
+  },
+  "34": {
+   "de": "Was ist Deutschland nicht?",
+   "options": [
+    "eine Demokratie",
+    "ein Rechtsstaat",
+    "eine Monarchie",
+    "ein Sozialstaat"
+   ]
+  },
+  "35": {
+   "de": "Womit finanziert der deutsche Staat die Sozialversicherung?",
+   "options": [
+    "Kirchensteuer",
+    "Sozialabgaben",
+    "Spendengeldern",
+    "Vereinsbeiträgen"
+   ]
+  },
+  "36": {
+   "de": "Welche Maßnahme schafft in Deutschland soziale Sicherheit?",
+   "options": [
+    "die Krankenversicherung",
+    "die Autoversicherung",
+    "die Gebäudeversicherung",
+    "die Haftpflichtversicherung"
+   ]
+  },
+  "37": {
+   "de": "Wie werden die Regierungschefinnen/Regierungschefs der meisten Bundesländer in Deutschland genannt?",
+   "options": [
+    "Erste Ministerin/Erster Minister",
+    "Premierministerin/Premierminister",
+    "Senatorin/Senator",
+    "Ministerpräsidentin/Ministerpräsident"
+   ]
+  },
+  "38": {
+   "de": "Die Bundesrepublik Deutschland ist ein demokratischer und sozialer …",
+   "options": [
+    "Staatenverbund.",
+    "Bundesstaat.",
+    "Staatenbund.",
+    "Zentralstaat."
+   ]
+  },
+  "39": {
+   "de": "Was hat jedes deutsche Bundesland?",
+   "options": [
+    "eine eigene Außenministerin/einen eigenen Außenminister",
+    "eine eigene Währung",
+    "eine eigene Armee",
+    "eine eigene Regierung"
+   ]
+  },
+  "40": {
+   "de": "Mit welchen Worten beginnt die deutsche Nationalhymne?",
+   "options": [
+    "Völker, hört die Signale …",
+    "Einigkeit und Recht und Freiheit …",
+    "Freude schöner Götterfunken …",
+    "Deutschland einig Vaterland …"
+   ]
+  },
+  "41": {
+   "de": "Warum gibt es in einer Demokratie mehr als eine Partei?",
+   "options": [
+    "weil dadurch die unterschiedlichen Meinungen der Bürgerinnen und Bürger vertreten werden",
+    "damit Bestechung in der Politik begrenzt wird",
+    "um politische Demonstrationen zu verhindern",
+    "um wirtschaftlichen Wettbewerb anzuregen"
+   ]
+  },
+  "42": {
+   "de": "Wer beschließt in Deutschland ein neues Gesetz?",
+   "options": [
+    "die Regierung",
+    "das Parlament",
+    "die Gerichte",
+    "die Polizei"
+   ]
+  },
+  "43": {
+   "de": "Wann kann in Deutschland eine Partei verboten werden?",
+   "options": [
+    "wenn ihr Wahlkampf zu teuer ist",
+    "wenn sie gegen die Verfassung kämpft",
+    "wenn sie Kritik am Staatsoberhaupt äußert",
+    "wenn ihr Programm eine neue Richtung vorschlägt"
+   ]
+  },
+  "44": {
+   "de": "Wen kann man als Bürgerin/Bürger in Deutschland nicht direkt wählen?",
+   "options": [
+    "Abgeordnete des EU-Parlaments",
+    "Die Bundespräsidentin/den Bundespräsidenten",
+    "Landtagsabgeordnete",
+    "Bundestagsabgeordnete"
+   ]
+  },
+  "45": {
+   "de": "Zu welcher Versicherung gehört die Pflegeversicherung?",
+   "options": [
+    "Sozialversicherung",
+    "Unfallversicherung",
+    "Hausratsversicherung",
+    "Haftpflicht- und Feuerversicherung"
+   ]
+  },
+  "46": {
+   "de": "Der deutsche Staat hat viele Aufgaben. Welche Aufgabe gehört dazu?",
+   "options": [
+    "Er baut Straßen und Schulen.",
+    "Er verkauft Lebensmittel und Kleidung.",
+    "Er versorgt alle Einwohnerinnen und Einwohner kostenlos mit Zeitungen.",
+    "Er produziert Autos und Busse."
+   ]
+  },
+  "47": {
+   "de": "Der deutsche Staat hat viele Aufgaben. Welche Aufgabe gehört nicht dazu?",
+   "options": [
+    "Er bezahlt für alle Staatsangehörigen Urlaubsreisen.",
+    "Er zahlt Kindergeld.",
+    "Er unterstützt Museen.",
+    "Er fördert Sportlerinnen und Sportler."
+   ]
+  },
+  "48": {
+   "de": "Welches Organ gehört nicht zu den Verfassungsorganen Deutschlands?",
+   "options": [
+    "der Bundesrat",
+    "die Bundespräsidentin/der Bundespräsident",
+    "die Bürgerversammlung",
+    "die Regierung"
+   ]
+  },
+  "49": {
+   "de": "Wer bestimmt in Deutschland die Schulpolitik?",
+   "options": [
+    "die Lehrer und Lehrerinnen",
+    "die Bundesländer",
+    "das Familienministerium",
+    "die Universitäten"
+   ]
+  },
+  "50": {
+   "de": "Die Wirtschaftsform in Deutschland nennt man …",
+   "options": [
+    "freie Zentralwirtschaft.",
+    "soziale Marktwirtschaft.",
+    "gelenkte Zentralwirtschaft.",
+    "Planwirtschaft."
+   ]
+  },
+  "51": {
+   "de": "Zu einem demokratischen Rechtsstaat gehört es nicht, dass …",
+   "options": [
+    "Menschen sich kritisch über die Regierung äußern können.",
+    "Bürger friedlich demonstrieren gehen dürfen.",
+    "Menschen von einer Privatpolizei ohne Grund verhaftet werden.",
+    "jemand ein Verbrechen begeht und deshalb verhaftet wird."
+   ]
+  },
+  "52": {
+   "de": "Was bedeutet „Volkssouveränität“? Alle Staatsgewalt geht vom …",
+   "options": [
+    "Volke aus.",
+    "Bundestag aus.",
+    "preußischen König aus.",
+    "Bundesverfassungsgericht aus."
+   ]
+  },
+  "53": {
+   "de": "Was bedeutet „Rechtsstaat“ in Deutschland?",
+   "options": [
+    "Der Staat hat Recht.",
+    "Es gibt nur rechte Parteien.",
+    "Die Bürgerinnen und Bürger entscheiden über Gesetze.",
+    "Der Staat muss die Gesetze einhalten."
+   ]
+  },
+  "54": {
+   "de": "Was ist keine staatliche Gewalt in Deutschland?",
+   "options": [
+    "Legislative",
+    "Judikative",
+    "Exekutive",
+    "Direktive"
+   ]
+  },
+  "55": {
+   "de": "Was zeigt dieses Bild?",
+   "options": [
+    "den Bundestagssitz in Berlin",
+    "das Bundesverfassungsgericht in Karlsruhe",
+    "das Bundesratsgebäude in Berlin",
+    "das Bundeskanzleramt in Berlin"
+   ]
+  },
+  "56": {
+   "de": "Welches Amt gehört in Deutschland zur Gemeindeverwaltung?",
+   "options": [
+    "Pfarramt",
+    "Ordnungsamt",
+    "Finanzamt",
+    "Auswärtiges Amt"
+   ]
+  },
+  "57": {
+   "de": "Wer wird meistens zur Präsidentin/zum Präsidenten des Deutschen Bundestages gewählt?",
+   "options": [
+    "die/der älteste Abgeordnete im Parlament",
+    "die Ministerpräsidentin/der Ministerpräsident des größten Bundeslandes",
+    "eine ehemalige Bundeskanzlerin/ein ehemaliger Bundeskanzler",
+    "eine Abgeordnete/ein Abgeordneter der stärksten Fraktion"
+   ]
+  },
+  "58": {
+   "de": "Wer ernennt in Deutschland die Ministerinnen/die Minister der Bundesregierung?",
+   "options": [
+    "die Präsidentin/der Präsident des Bundesverfassungsgerichtes",
+    "die Bundespräsidentin/der Bundespräsident",
+    "die Bundesratspräsidentin/der Bundesratspräsident",
+    "die Bundestagspräsidentin/der Bundestagspräsident"
+   ]
+  },
+  "59": {
+   "de": "Vor wie vielen Jahren gab es erstmals eine jüdische Gemeinde auf dem Gebiet des heutigen Deutschlands?",
+   "options": [
+    "vor etwa 300 Jahren",
+    "vor etwa 700 Jahren",
+    "vor etwa 1150 Jahren",
+    "vor etwa 1700 Jahren"
+   ]
+  },
+  "60": {
+   "de": "In Deutschland gehören der Bundestag und der Bundesrat zur …",
+   "options": [
+    "Exekutive.",
+    "Legislative.",
+    "Direktive.",
+    "Judikative."
+   ]
+  },
+  "61": {
+   "de": "Was bedeutet „Volkssouveränität“?",
+   "options": [
+    "Die Königin/der König herrscht über das Volk.",
+    "Das Bundesverfassungsgericht steht über der Verfassung.",
+    "Die Interessenverbände üben die Souveränität zusammen mit der Regierung aus.",
+    "Die Staatsgewalt geht vom Volke aus."
+   ]
+  },
+  "62": {
+   "de": "Wenn das Parlament eines deutschen Bundeslandes gewählt wird, nennt man das …",
+   "options": [
+    "Kommunalwahl",
+    "Landtagswahl",
+    "Europawahl",
+    "Bundestagswahl"
+   ]
+  },
+  "63": {
+   "de": "Was gehört in Deutschland nicht zur Exekutive?",
+   "options": [
+    "die Polizei",
+    "die Gerichte",
+    "das Finanzamt",
+    "die Ministerien"
+   ]
+  },
+  "64": {
+   "de": "Die Bundesrepublik Deutschland ist heute gegliedert in …",
+   "options": [
+    "vier Besatzungszonen.",
+    "einen Oststaat und einen Weststaat.",
+    "16 Kantone.",
+    "Bund, Länder und Kommunen."
+   ]
+  },
+  "65": {
+   "de": "Es gehört nicht zu den Aufgaben des Deutschen Bundestages, …",
+   "options": [
+    "Gesetze zu entwerfen.",
+    "die Bundesregierung zu kontrollieren.",
+    "die Bundeskanzlerin/den Bundeskanzler zu wählen.",
+    "das Bundeskabinett zu bilden."
+   ]
+  },
+  "66": {
+   "de": "Welche Städte haben die größten jüdischen Gemeinden in Deutschland?",
+   "options": [
+    "Berlin und München",
+    "Hamburg und Essen",
+    "Nürnberg und Stuttgart",
+    "Worms und Speyer"
+   ]
+  },
+  "67": {
+   "de": "Was ist in Deutschland vor allem eine Aufgabe der Bundesländer?",
+   "options": [
+    "Verteidigungspolitik",
+    "Außenpolitik",
+    "Wirtschaftspolitik",
+    "Schulpolitik"
+   ]
+  },
+  "68": {
+   "de": "Warum kontrolliert der Staat in Deutschland das Schulwesen?",
+   "options": [
+    "weil es in Deutschland nur staatliche Schulen gibt",
+    "weil alle Schülerinnen und Schüler einen Schulabschluss haben müssen",
+    "weil es in den Bundesländern verschiedene Schulen gibt",
+    "weil es nach dem Grundgesetz seine Aufgabe ist"
+   ]
+  },
+  "69": {
+   "de": "Die Bundesrepublik Deutschland hat einen dreistufigen Verwaltungsaufbau. Wie heißt die unterste politische Stufe?",
+   "options": [
+    "Stadträte",
+    "Landräte",
+    "Gemeinden",
+    "Bezirksämter"
+   ]
+  },
+  "70": {
+   "de": "Der deutsche Bundespräsident Gustav Heinemann gibt Helmut Schmidt 1974 die Ernennungsurkunde zum deutschen Bundeskanzler. Was gehört zu den Aufgaben der deutschen Bundespräsidentin/des deutschen Bundespräsidenten?",
+   "options": [
+    "Sie/Er führt die Regierungsgeschäfte.",
+    "Sie/Er kontrolliert die Regierungspartei.",
+    "Sie/Er wählt die Ministerinnen/Minister aus.",
+    "Sie/Er schlägt die Kanzlerin/den Kanzler zur Wahl vor."
+   ]
+  },
+  "71": {
+   "de": "Wo hält sich die deutsche Bundeskanzlerin/der deutsche Bundeskanzler am häufigsten auf? Am häufigsten ist sie/er …",
+   "options": [
+    "in Bonn, weil sich dort das Bundeskanzleramt und der Bundestag befinden.",
+    "auf Schloss Meseberg, dem Gästehaus der Bundesregierung, um Staatsgäste zu empfangen.",
+    "auf Schloss Bellevue, dem Amtssitz der Bundespräsidentin/des Bundespräsidenten, um Staatsgäste zu empfangen.",
+    "in Berlin, weil sich dort das Bundeskanzleramt und der Bundestag befinden."
+   ]
+  },
+  "72": {
+   "de": "Wie heißt die jetzige Bundeskanzlerin/der jetzige Bundeskanzler von Deutschland?",
+   "options": [
+    "Gerhard Schröder",
+    "Angela Merkel",
+    "Ursula von der Leyen",
+    "Friedrich Merz"
+   ]
+  },
+  "73": {
+   "de": "Die beiden größten Fraktionen im Deutschen Bundestag heißen zurzeit …",
+   "options": [
+    "CDU/CSU und AfD.",
+    "Die Linke und Bündnis 90/Die Grünen.",
+    "Bündnis 90/Die Grünen und SPD.",
+    "Die Linke und CDU/CSU."
+   ]
+  },
+  "74": {
+   "de": "Wie heißt das Parlament für ganz Deutschland?",
+   "options": [
+    "Bundesversammlung",
+    "Volkskammer",
+    "Bundestag",
+    "Bundesgerichtshof"
+   ]
+  },
+  "75": {
+   "de": "Wie heißt Deutschlands heutiges Staatsoberhaupt?",
+   "options": [
+    "Frank-Walter Steinmeier",
+    "Bärbel Bas",
+    "Bodo Ramelow",
+    "Joachim Gauck"
+   ]
+  },
+  "76": {
+   "de": "Was bedeutet die Abkürzung CDU in Deutschland?",
+   "options": [
+    "Christliche Deutsche Union",
+    "Club Deutscher Unternehmer",
+    "Christlicher Deutscher Umweltschutz",
+    "Christlich Demokratische Union"
+   ]
+  },
+  "77": {
+   "de": "Was ist die Bundeswehr?",
+   "options": [
+    "die deutsche Polizei",
+    "ein deutscher Hafen",
+    "eine deutsche Bürgerinitiative",
+    "die deutsche Armee"
+   ]
+  },
+  "78": {
+   "de": "Was bedeutet die Abkürzung SPD?",
+   "options": [
+    "Sozialistische Partei Deutschlands",
+    "Sozialpolitische Partei Deutschlands",
+    "Sozialdemokratische Partei Deutschlands",
+    "Sozialgerechte Partei Deutschlands"
+   ]
+  },
+  "79": {
+   "de": "Was bedeutet die Abkürzung FDP in Deutschland?",
+   "options": [
+    "Friedliche Demonstrative Partei",
+    "Freie Deutschland Partei",
+    "Führende Demokratische Partei",
+    "Freie Demokratische Partei"
+   ]
+  },
+  "80": {
+   "de": "Welches Gericht in Deutschland ist zuständig für die Auslegung des Grundgesetzes?",
+   "options": [
+    "Oberlandesgericht",
+    "Amtsgericht",
+    "Bundesverfassungsgericht",
+    "Verwaltungsgericht"
+   ]
+  },
+  "81": {
+   "de": "Wer wählt die Bundeskanzlerin/den Bundeskanzler in Deutschland?",
+   "options": [
+    "der Bundesrat",
+    "die Bundesversammlung",
+    "das Volk",
+    "der Bundestag"
+   ]
+  },
+  "82": {
+   "de": "Wer leitet das deutsche Bundeskabinett?",
+   "options": [
+    "die Bundestagspräsidentin/der Bundestagspräsident",
+    "die Bundespräsidentin/der Bundespräsident",
+    "die Bundesratspräsidentin/der Bundesratspräsident",
+    "die Bundeskanzlerin/der Bundeskanzler"
+   ]
+  },
+  "83": {
+   "de": "Wer wählt die deutsche Bundeskanzlerin/den deutschen Bundeskanzler?",
+   "options": [
+    "das Volk",
+    "die Bundesversammlung",
+    "der Bundestag",
+    "die Bundesregierung"
+   ]
+  },
+  "84": {
+   "de": "Welche Hauptaufgabe hat die deutsche Bundespräsidentin/der deutsche Bundespräsident? Sie/Er …",
+   "options": [
+    "regiert das Land.",
+    "entwirft die Gesetze.",
+    "repräsentiert das Land.",
+    "überwacht die Einhaltung der Gesetze."
+   ]
+  },
+  "85": {
+   "de": "Wer bildet den deutschen Bundesrat?",
+   "options": [
+    "die Abgeordneten des Bundestages",
+    "die Ministerinnen und Minister der Bundesregierung",
+    "die Regierungsvertreter der Bundesländer",
+    "die Parteimitglieder"
+   ]
+  },
+  "86": {
+   "de": "Wer wählt in Deutschland die Bundespräsidentin/den Bundespräsidenten?",
+   "options": [
+    "die Bundesversammlung",
+    "der Bundesrat",
+    "das Bundesparlament",
+    "das Bundesverfassungsgericht"
+   ]
+  },
+  "87": {
+   "de": "Wer ist das Staatsoberhaupt der Bundesrepublik Deutschland?",
+   "options": [
+    "die Bundeskanzlerin/der Bundeskanzler",
+    "die Bundespräsidentin/der Bundespräsident",
+    "die Bundesratspräsidentin/der Bundesratspräsident",
+    "die Bundestagspräsidentin/der Bundestagspräsident"
+   ]
+  },
+  "88": {
+   "de": "Die parlamentarische Opposition im Deutschen Bundestag …",
+   "options": [
+    "kontrolliert die Regierung.",
+    "entscheidet, wer Bundesministerin/Bundesminister wird.",
+    "bestimmt, wer im Bundesrat sitzt.",
+    "schlägt die Regierungschefinnen/Regierungschefs der Länder vor."
+   ]
+  },
+  "89": {
+   "de": "Wie nennt man in Deutschland die Vereinigung von Abgeordneten einer Partei im Parlament?",
+   "options": [
+    "Verband",
+    "Ältestenrat",
+    "Fraktion",
+    "Opposition"
+   ]
+  },
+  "90": {
+   "de": "Die deutschen Bundesländer wirken an der Gesetzgebung des Bundes mit durch …",
+   "options": [
+    "den Bundesrat.",
+    "die Bundesversammlung.",
+    "den Bundestag.",
+    "die Bundesregierung."
+   ]
+  },
+  "91": {
+   "de": "In Deutschland kann ein Regierungswechsel in einem Bundesland Auswirkungen auf die Bundespolitik haben. Das Regieren wird …",
+   "options": [
+    "schwieriger, wenn sich dadurch die Mehrheit im Bundestag ändert.",
+    "leichter, wenn dadurch neue Parteien in den Bundesrat kommen.",
+    "schwieriger, wenn dadurch die Mehrheit im Bundesrat verändert wird.",
+    "leichter, wenn es sich um ein reiches Bundesland handelt."
+   ]
+  },
+  "92": {
+   "de": "Was bedeutet die Abkürzung CSU in Deutschland?",
+   "options": [
+    "Christlich Sichere Union",
+    "Christlich Süddeutsche Union",
+    "Christlich Sozialer Unternehmerverband",
+    "Christlich Soziale Union"
+   ]
+  },
+  "93": {
+   "de": "Je mehr „Zweitstimmen“ eine Partei bei einer Bundestagswahl bekommt, desto …",
+   "options": [
+    "weniger Erststimmen kann sie haben.",
+    "mehr Direktkandidaten der Partei ziehen ins Parlament ein.",
+    "größer ist das Risiko, eine Koalition bilden zu müssen.",
+    "mehr Sitze erhält die Partei im Parlament."
+   ]
+  },
+  "94": {
+   "de": "Ab welchem Alter darf man in Deutschland an der Wahl zum Deutschen Bundestag teilnehmen?",
+   "options": [
+    "16",
+    "18",
+    "21",
+    "23"
+   ]
+  },
+  "95": {
+   "de": "Was gilt für die meisten Kinder in Deutschland?",
+   "options": [
+    "Wahlpflicht",
+    "Schulpflicht",
+    "Schweigepflicht",
+    "Religionspflicht"
+   ]
+  },
+  "96": {
+   "de": "Wie kann jemand, der den Holocaust leugnet, bestraft werden?",
+   "options": [
+    "Kürzung sozialer Leistungen",
+    "bis zu 100 Sozialstunden",
+    "gar nicht, Holocaustleugnung ist erlaubt",
+    "mit Freiheitsstrafe bis zu fünf Jahren oder mit Geldstrafe"
+   ]
+  },
+  "97": {
+   "de": "Was bezahlt man in Deutschland automatisch, wenn man fest angestellt ist?",
+   "options": [
+    "Sozialversicherung",
+    "Sozialhilfe",
+    "Kindergeld",
+    "Wohngeld"
+   ]
+  },
+  "98": {
+   "de": "Wenn Abgeordnete im Deutschen Bundestag ihre Fraktion wechseln, …",
+   "options": [
+    "dürfen sie nicht mehr an den Sitzungen des Parlaments teilnehmen.",
+    "kann die Regierung ihre Mehrheit verlieren.",
+    "muss die Bundespräsidentin/der Bundespräsident zuvor ihr/sein Einverständnis geben.",
+    "dürfen die Wählerinnen/Wähler dieser Abgeordneten noch einmal wählen."
+   ]
+  },
+  "99": {
+   "de": "Wer bezahlt in Deutschland die Sozialversicherungen?",
+   "options": [
+    "Arbeitgeberinnen/Arbeitgeber und Arbeitnehmerinnen/Arbeitnehmer",
+    "nur Arbeitnehmerinnen/Arbeitnehmer",
+    "alle Staatsangehörigen",
+    "nur Arbeitgeberinnen/Arbeitgeber"
+   ]
+  },
+  "100": {
+   "de": "Was gehört nicht zur gesetzlichen Sozialversicherung?",
+   "options": [
+    "die Lebensversicherung",
+    "die gesetzliche Rentenversicherung",
+    "die Arbeitslosenversicherung",
+    "die Pflegeversicherung"
+   ]
+  },
+  "101": {
+   "de": "Gewerkschaften sind Interessenverbände der …",
+   "options": [
+    "Jugendlichen.",
+    "Arbeitnehmerinnen und Arbeitnehmer.",
+    "Rentnerinnen und Rentner.",
+    "Arbeitgeberinnen und Arbeitgeber."
+   ]
+  },
+  "102": {
+   "de": "Womit kann man in der Bundesrepublik Deutschland geehrt werden, wenn man auf politischem, wirtschaftlichem, kulturellem, geistigem oder sozialem Gebiet eine besondere Leistung erbracht hat? Mit dem …",
+   "options": [
+    "Bundesverdienstkreuz",
+    "Bundesadler",
+    "Vaterländischen Verdienstorden",
+    "Ehrentitel „Held der Deutschen Demokratischen Republik“"
+   ]
+  },
+  "103": {
+   "de": "Was wird in Deutschland als „Ampelkoalition“ bezeichnet? Die Zusammenarbeit …",
+   "options": [
+    "der Bundestagsfraktionen von CDU und CSU",
+    "von SPD, FDP und Bündnis 90/Die Grünen in einer Regierung",
+    "von CSU, Die LINKE und Bündnis 90/Die Grünen in einer Regierung",
+    "der Bundestagsfraktionen von CDU und SPD"
+   ]
+  },
+  "104": {
+   "de": "Eine Frau in Deutschland verliert ihre Arbeit. Was darf nicht der Grund für diese Entlassung sein?",
+   "options": [
+    "Die Frau ist lange krank und arbeitsunfähig.",
+    "Die Frau kam oft zu spät zur Arbeit.",
+    "Die Frau erledigt private Sachen während der Arbeitszeit.",
+    "Die Frau bekommt ein Kind und ihr Chef weiß das."
+   ]
+  },
+  "105": {
+   "de": "Was ist eine Aufgabe von Wahlhelferinnen/Wahlhelfern in Deutschland?",
+   "options": [
+    "Sie helfen alten Menschen bei der Stimmabgabe in der Wahlkabine.",
+    "Sie schreiben die Wahlbenachrichtigungen vor der Wahl.",
+    "Sie geben Zwischenergebnisse an die Medien weiter.",
+    "Sie zählen die Stimmen nach dem Ende der Wahl."
+   ]
+  },
+  "106": {
+   "de": "In Deutschland helfen ehrenamtliche Wahlhelferinnen und Wahlhelfer bei den Wahlen. Was ist eine Aufgabe von Wahlhelferinnen/Wahlhelfern?",
+   "options": [
+    "Sie helfen Kindern und alten Menschen beim Wählen.",
+    "Sie schreiben Karten und Briefe mit der Angabe des Wahllokals.",
+    "Sie geben Zwischenergebnisse an Journalisten weiter.",
+    "Sie zählen die Stimmen nach dem Ende der Wahl."
+   ]
+  },
+  "107": {
+   "de": "Für wie viele Jahre wird der Bundestag in Deutschland gewählt?",
+   "options": [
+    "2 Jahre",
+    "4 Jahre",
+    "6 Jahre",
+    "8 Jahre"
+   ]
+  },
+  "108": {
+   "de": "Bei einer Bundestagswahl in Deutschland darf jede/jeder wählen, die/der …",
+   "options": [
+    "in der Bundesrepublik Deutschland wohnt und wählen möchte.",
+    "Bürgerin/Bürger der Bundesrepublik Deutschland ist und mindestens 18 Jahre alt ist.",
+    "seit mindestens 3 Jahren in der Bundesrepublik Deutschland lebt.",
+    "Bürgerin/Bürger der Bundesrepublik Deutschland ist und mindestens 21 Jahre alt ist."
+   ]
+  },
+  "109": {
+   "de": "Wie oft gibt es normalerweise Bundestagswahlen in Deutschland?",
+   "options": [
+    "alle drei Jahre",
+    "alle vier Jahre",
+    "alle fünf Jahre",
+    "alle sechs Jahre"
+   ]
+  },
+  "110": {
+   "de": "Für wie viele Jahre wird der Bundestag in Deutschland gewählt?",
+   "options": [
+    "2 Jahre",
+    "3 Jahre",
+    "4 Jahre",
+    "5 Jahre"
+   ]
+  },
+  "111": {
+   "de": "Welche Handlungen mit Bezug auf den Staat Israel sind in Deutschland verboten?",
+   "options": [
+    "die Politik Israels öffentlich kritisieren",
+    "das Aufhängen einer israelischen Flagge auf dem Privatgrundstück",
+    "eine Diskussion über die Politik Israels",
+    "der öffentliche Aufruf zur Vernichtung Israels"
+   ]
+  },
+  "112": {
+   "de": "Die Wahlen in Deutschland sind …",
+   "options": [
+    "speziell.",
+    "geheim.",
+    "berufsbezogen.",
+    "geschlechtsabhängig."
+   ]
+  },
+  "113": {
+   "de": "Wahlen in Deutschland gewinnt die Partei, die …",
+   "options": [
+    "die meisten Stimmen bekommt.",
+    "die meisten Männer mehrheitlich gewählt haben.",
+    "die meisten Stimmen bei den Arbeiterinnen/Arbeitern bekommen hat.",
+    "die meisten Erststimmen für ihre Kanzlerkandidatin/ihren Kanzlerkandidaten erhalten hat."
+   ]
+  },
+  "114": {
+   "de": "An demokratischen Wahlen in Deutschland teilzunehmen ist …",
+   "options": [
+    "eine Pflicht.",
+    "ein Recht.",
+    "ein Zwang.",
+    "eine Last."
+   ]
+  },
+  "115": {
+   "de": "Was bedeutet „aktives Wahlrecht“ in Deutschland?",
+   "options": [
+    "Man kann gewählt werden.",
+    "Man muss wählen gehen.",
+    "Man kann wählen.",
+    "Man muss zur Auszählung der Stimmen gehen."
+   ]
+  },
+  "116": {
+   "de": "Wenn Sie bei einer Bundestagswahl in Deutschland wählen dürfen, heißt das …",
+   "options": [
+    "aktive Wahlkampagne.",
+    "aktives Wahlverfahren.",
+    "aktiver Wahlkampf.",
+    "aktives Wahlrecht."
+   ]
+  },
+  "117": {
+   "de": "Wie viel Prozent der Zweitstimmen müssen Parteien mindestens bekommen, um in den Deutschen Bundestag gewählt zu werden?",
+   "options": [
+    "3%",
+    "4%",
+    "5%",
+    "6%"
+   ]
+  },
+  "118": {
+   "de": "Wer darf bei den rund 40 jüdischen Makkabi-Sportvereinen Mitglied werden?",
+   "options": [
+    "nur Deutsche",
+    "nur Israelis",
+    "nur religiöse Menschen",
+    "alle Menschen"
+   ]
+  },
+  "119": {
+   "de": "Wahlen in Deutschland sind frei. Was bedeutet das?",
+   "options": [
+    "Alle verurteilten Straftäterinnen/Straftäter dürfen nicht wählen.",
+    "Wenn ich wählen gehen möchte, muss meine Arbeitgeberin/mein Arbeitgeber mir frei geben.",
+    "Jede Person kann ohne Zwang entscheiden, ob sie wählen möchte und wen sie wählen möchte.",
+    "Ich kann frei entscheiden, wo ich wählen gehen möchte."
+   ]
+  },
+  "120": {
+   "de": "Das Wahlsystem in Deutschland ist ein …",
+   "options": [
+    "Zensuswahlrecht.",
+    "Dreiklassenwahlrecht.",
+    "Mehrheits- und Verhältniswahlrecht.",
+    "allgemeines Männerwahlrecht."
+   ]
+  },
+  "121": {
+   "de": "Eine Partei möchte in den Deutschen Bundestag. Sie muss aber einen Mindestanteil an Wählerstimmen haben. Das heißt …",
+   "options": [
+    "5%-Hürde.",
+    "Zulassungsgrenze.",
+    "Basiswert.",
+    "Richtlinie."
+   ]
+  },
+  "122": {
+   "de": "Welchem Grundsatz unterliegen Wahlen in Deutschland? Wahlen in Deutschland sind …",
+   "options": [
+    "frei, gleich, geheim.",
+    "offen, sicher, frei.",
+    "geschlossen, gleich, sicher.",
+    "sicher, offen, freiwillig."
+   ]
+  },
+  "123": {
+   "de": "Was ist in Deutschland die „5%-Hürde“?",
+   "options": [
+    "Abstimmungsregelung im Bundestag für kleine Parteien",
+    "Anwesenheitskontrolle im Bundestag für Abstimmungen",
+    "Mindestanteil an Wählerstimmen, um ins Parlament zu kommen",
+    "Anwesenheitskontrolle im Bundesrat für Abstimmungen"
+   ]
+  },
+  "124": {
+   "de": "Die Bundestagswahl in Deutschland ist die Wahl …",
+   "options": [
+    "der Bundeskanzlerin/des Bundeskanzlers.",
+    "der Parlamente der Länder.",
+    "des Parlaments für Deutschland.",
+    "der Bundespräsidentin/des Bundespräsidenten."
+   ]
+  },
+  "125": {
+   "de": "In einer Demokratie ist eine Funktion von regelmäßigen Wahlen, …",
+   "options": [
+    "die Bürgerinnen und Bürger zu zwingen, ihre Stimme abzugeben.",
+    "nach dem Willen der Wählermehrheit den Wechsel der Regierung zu ermöglichen.",
+    "im Land bestehende Gesetze beizubehalten.",
+    "den Armen mehr Macht zu geben."
+   ]
+  },
+  "126": {
+   "de": "Was bekommen wahlberechtigte Bürgerinnen und Bürger in Deutschland vor einer Wahl?",
+   "options": [
+    "eine Wahlbenachrichtigung von der Gemeinde",
+    "eine Wahlerlaubnis von der Bundespräsidentin/von dem Bundespräsidenten",
+    "eine Benachrichtigung von der Bundesversammlung",
+    "eine Benachrichtigung vom Pfarramt"
+   ]
+  },
+  "127": {
+   "de": "Warum gibt es die 5%-Hürde im Wahlgesetz der Bundesrepublik Deutschland? Es gibt sie, weil …",
+   "options": [
+    "die Programme von vielen kleinen Parteien viele Gemeinsamkeiten haben.",
+    "die Bürgerinnen und Bürger bei vielen kleinen Parteien die Orientierung verlieren können.",
+    "viele kleine Parteien die Regierungsbildung erschweren.",
+    "die kleinen Parteien nicht so viel Geld haben, um die Politikerinnen und Politiker zu bezahlen."
+   ]
+  },
+  "128": {
+   "de": "Parlamentsmitglieder, die von den Bürgerinnen und Bürgern gewählt werden, nennt man …",
+   "options": [
+    "Abgeordnete.",
+    "Kanzlerinnen/Kanzler.",
+    "Botschafterinnen/Botschafter.",
+    "Ministerpräsidentinnen/Ministerpräsidenten."
+   ]
+  },
+  "129": {
+   "de": "Vom Volk gewählt wird in Deutschland …",
+   "options": [
+    "die Bundeskanzlerin/der Bundeskanzler.",
+    "die Ministerpräsidentin/der Ministerpräsident eines Bundeslandes.",
+    "der Bundestag.",
+    "die Bundespräsidentin/der Bundespräsident."
+   ]
+  },
+  "130": {
+   "de": "Welcher Stimmzettel wäre bei einer Bundestagswahl gültig?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  "131": {
+   "de": "In Deutschland ist eine Bürgermeisterin/ein Bürgermeister …",
+   "options": [
+    "die Leiterin/der Leiter einer Schule.",
+    "die Chefin/der Chef einer Bank.",
+    "das Oberhaupt einer Gemeinde.",
+    "die/der Vorsitzende einer Partei."
+   ]
+  },
+  "132": {
+   "de": "Viele Menschen in Deutschland arbeiten in ihrer Freizeit ehrenamtlich. Was bedeutet das?",
+   "options": [
+    "Sie arbeiten als Soldatinnen/Soldaten.",
+    "Sie arbeiten freiwillig und unbezahlt in Vereinen und Verbänden.",
+    "Sie arbeiten in der Bundesregierung.",
+    "Sie arbeiten in einem Krankenhaus und verdienen dabei Geld."
+   ]
+  },
+  "133": {
+   "de": "Was ist bei Bundestags- und Landtagswahlen in Deutschland erlaubt?",
+   "options": [
+    "Der Ehemann wählt für seine Frau mit.",
+    "Man kann durch Briefwahl seine Stimme abgeben.",
+    "Man kann am Wahltag telefonisch seine Stimme abgeben.",
+    "Kinder ab dem Alter von 14 Jahren dürfen wählen."
+   ]
+  },
+  "134": {
+   "de": "Man will die Buslinie abschaffen, mit der Sie immer zur Arbeit fahren. Was können Sie machen, um die Buslinie zu erhalten?",
+   "options": [
+    "Ich beteilige mich an einer Bürgerinitiative für die Erhaltung der Buslinie oder gründe selber eine Initiative.",
+    "Ich werde Mitglied in einem Sportverein und trainiere Radfahren.",
+    "Ich wende mich an das Finanzamt, weil ich als Steuerzahlerin/Steuerzahler ein Recht auf die Buslinie habe.",
+    "Ich schreibe einen Brief an das Forstamt der Gemeinde."
+   ]
+  },
+  "135": {
+   "de": "Wen vertreten die Gewerkschaften in Deutschland?",
+   "options": [
+    "große Unternehmen",
+    "kleine Unternehmen",
+    "Selbstständige",
+    "Arbeitnehmerinnen und Arbeitnehmer"
+   ]
+  },
+  "136": {
+   "de": "Sie gehen in Deutschland zum Arbeitsgericht bei …",
+   "options": [
+    "falscher Nebenkostenabrechnung.",
+    "ungerechtfertigter Kündigung durch Ihre Chefin/Ihren Chef.",
+    "Problemen mit den Nachbarinnen/Nachbarn.",
+    "Schwierigkeiten nach einem Verkehrsunfall."
+   ]
+  },
+  "137": {
+   "de": "Welches Gericht ist in Deutschland bei Konflikten in der Arbeitswelt zuständig?",
+   "options": [
+    "das Familiengericht",
+    "das Strafgericht",
+    "das Arbeitsgericht",
+    "das Amtsgericht"
+   ]
+  },
+  "138": {
+   "de": "Was kann ich in Deutschland machen, wenn mir meine Arbeitgeberin/mein Arbeitgeber zu Unrecht gekündigt hat?",
+   "options": [
+    "weiterarbeiten und freundlich zur Chefin/zum Chef sein",
+    "ein Mahnverfahren gegen die Arbeitgeberin/den Arbeitgeber führen",
+    "Kündigungsschutzklage erheben",
+    "die Arbeitgeberin/den Arbeitgeber bei der Polizei anzeigen"
+   ]
+  },
+  "139": {
+   "de": "Wann kommt es in Deutschland zu einem Prozess vor Gericht? Wenn jemand …",
+   "options": [
+    "zu einer anderen Religion übertritt.",
+    "eine Straftat begangen hat und angeklagt wird.",
+    "eine andere Meinung als die der Regierung vertritt.",
+    "sein Auto falsch geparkt hat und es abgeschleppt wird."
+   ]
+  },
+  "140": {
+   "de": "Was macht eine Schöffin/ein Schöffe in Deutschland? Sie/Er …",
+   "options": [
+    "entscheidet mit Richterinnen/Richtern über Schuld und Strafe.",
+    "gibt Bürgerinnen/Bürgern rechtlichen Rat.",
+    "stellt Urkunden aus.",
+    "verteidigt die Angeklagte/den Angeklagten."
+   ]
+  },
+  "141": {
+   "de": "Wer berät in Deutschland Personen bei Rechtsfragen und vertritt sie vor Gericht?",
+   "options": [
+    "eine Rechtsanwältin/ein Rechtsanwalt",
+    "eine Richterin/ein Richter",
+    "eine Schöffin/ein Schöffe",
+    "eine Staatsanwältin/ein Staatsanwalt"
+   ]
+  },
+  "142": {
+   "de": "Was ist die Hauptaufgabe einer Richterin/eines Richters in Deutschland? Eine Richterin/ein Richter …",
+   "options": [
+    "vertritt Bürgerinnen und Bürger vor einem Gericht.",
+    "arbeitet an einem Gericht und spricht Urteile.",
+    "ändert Gesetze.",
+    "betreut Jugendliche vor Gericht."
+   ]
+  },
+  "143": {
+   "de": "Eine Richterin/ein Richter in Deutschland gehört zur …",
+   "options": [
+    "Judikative.",
+    "Exekutive.",
+    "Operative.",
+    "Legislative."
+   ]
+  },
+  "144": {
+   "de": "Eine Richterin/ein Richter gehört in Deutschland zur …",
+   "options": [
+    "vollziehenden Gewalt.",
+    "rechtsprechenden Gewalt.",
+    "planenden Gewalt.",
+    "gesetzgebenden Gewalt."
+   ]
+  },
+  "145": {
+   "de": "In Deutschland wird die Staatsgewalt geteilt. Für welche Staatsgewalt arbeitet eine Richterin/ein Richter? Für die …",
+   "options": [
+    "Judikative",
+    "Exekutive",
+    "Presse",
+    "Legislative"
+   ]
+  },
+  "146": {
+   "de": "Wie nennt man in Deutschland ein Verfahren vor einem Gericht?",
+   "options": [
+    "Programm",
+    "Prozedur",
+    "Protokoll",
+    "Prozess"
+   ]
+  },
+  "147": {
+   "de": "Was ist die Arbeit einer Richterin/eines Richters in Deutschland?",
+   "options": [
+    "Deutschland regieren",
+    "Recht sprechen",
+    "Pläne erstellen",
+    "Gesetze erlassen"
+   ]
+  },
+  "148": {
+   "de": "Was ist eine Aufgabe der Polizei in Deutschland?",
+   "options": [
+    "das Land zu verteidigen",
+    "die Bürgerinnen und Bürger abzuhören",
+    "die Gesetze zu beschließen",
+    "die Einhaltung von Gesetzen zu überwachen"
+   ]
+  },
+  "149": {
+   "de": "Was ist ein Beispiel für antisemitisches Verhalten?",
+   "options": [
+    "ein jüdisches Fest besuchen",
+    "die israelische Regierung kritisieren",
+    "den Holocaust leugnen",
+    "gegen Juden Fußball spielen."
+   ]
+  },
+  "150": {
+   "de": "Eine Gerichtsschöffin/ein Gerichtsschöffe in Deutschland ist …",
+   "options": [
+    "die Stellvertreterin/der Stellvertreter des Stadtoberhaupts.",
+    "eine ehrenamtliche Richterin/ein ehrenamtlicher Richter.",
+    "ein Mitglied eines Gemeinderats.",
+    "eine Person, die Jura studiert hat."
+   ]
+  },
+  "151": {
+   "de": "Wer baute die Mauer in Berlin?",
+   "options": [
+    "Großbritannien",
+    "die DDR",
+    "die Bundesrepublik Deutschland",
+    "die USA"
+   ]
+  },
+  "152": {
+   "de": "Wann waren die Nationalsozialisten mit Adolf Hitler in Deutschland an der Macht?",
+   "options": [
+    "1918 bis 1923",
+    "1932 bis 1950",
+    "1933 bis 1945",
+    "1945 bis 1989"
+   ]
+  },
+  "153": {
+   "de": "Was war am 8. Mai 1945?",
+   "options": [
+    "Tod Adolf Hitlers",
+    "Beginn des Berliner Mauerbaus",
+    "Wahl von Konrad Adenauer zum Bundeskanzler",
+    "Ende des Zweiten Weltkriegs in Europa"
+   ]
+  },
+  "154": {
+   "de": "Wann war der Zweite Weltkrieg zu Ende?",
+   "options": [
+    "1933",
+    "1945",
+    "1949",
+    "1961"
+   ]
+  },
+  "155": {
+   "de": "Wann waren die Nationalsozialisten in Deutschland an der Macht?",
+   "options": [
+    "1888 bis 1918",
+    "1921 bis 1934",
+    "1933 bis 1945",
+    "1949 bis 1963"
+   ]
+  },
+  "156": {
+   "de": "In welchem Jahr wurde Hitler Reichskanzler?",
+   "options": [
+    "1923",
+    "1927",
+    "1933",
+    "1936"
+   ]
+  },
+  "157": {
+   "de": "Die Nationalsozialisten mit Adolf Hitler errichteten 1933 in Deutschland …",
+   "options": [
+    "eine Diktatur.",
+    "einen demokratischen Staat.",
+    "eine Monarchie.",
+    "ein Fürstentum."
+   ]
+  },
+  "158": {
+   "de": "Das „Dritte Reich“ war eine …",
+   "options": [
+    "Diktatur.",
+    "Demokratie.",
+    "Monarchie.",
+    "Räterepublik."
+   ]
+  },
+  "159": {
+   "de": "Was gab es in Deutschland nicht während der Zeit des Nationalsozialismus?",
+   "options": [
+    "freie Wahlen",
+    "Pressezensur",
+    "willkürliche Verhaftungen",
+    "Verfolgung von Juden"
+   ]
+  },
+  "160": {
+   "de": "Welcher Krieg dauerte von 1939 bis 1945?",
+   "options": [
+    "der Erste Weltkrieg",
+    "der Zweite Weltkrieg",
+    "der Vietnamkrieg",
+    "der Golfkrieg"
+   ]
+  },
+  "161": {
+   "de": "Was kennzeichnete den NS-Staat? Eine Politik …",
+   "options": [
+    "des staatlichen Rassismus",
+    "der Meinungsfreiheit",
+    "der allgemeinen Religionsfreiheit",
+    "der Entwicklung der Demokratie"
+   ]
+  },
+  "162": {
+   "de": "Claus Schenk Graf von Stauffenberg wurde bekannt durch …",
+   "options": [
+    "eine Goldmedaille bei den Olympischen Spielen 1936.",
+    "den Bau des Reichstagsgebäudes.",
+    "den Aufbau der Wehrmacht.",
+    "das Attentat auf Hitler am 20. Juli 1944."
+   ]
+  },
+  "163": {
+   "de": "In welchem Jahr zerstörten die Nationalsozialisten Synagogen und jüdische Geschäfte in Deutschland?",
+   "options": [
+    "1925",
+    "1930",
+    "1938",
+    "1945"
+   ]
+  },
+  "164": {
+   "de": "Was passierte am 9. November 1938 in Deutschland?",
+   "options": [
+    "Mit dem Angriff auf Polen beginnt der Zweite Weltkrieg.",
+    "Die Nationalsozialisten verlieren eine Wahl und lösen den Reichstag auf.",
+    "Jüdische Geschäfte und Synagogen werden durch Nationalsozialisten und ihre Anhänger zerstört.",
+    "Hitler wird Reichspräsident und lässt alle Parteien verbieten."
+   ]
+  },
+  "165": {
+   "de": "Wie hieß der erste Bundeskanzler der Bundesrepublik Deutschland?",
+   "options": [
+    "Konrad Adenauer",
+    "Kurt Georg Kiesinger",
+    "Helmut Schmidt",
+    "Willy Brandt"
+   ]
+  },
+  "166": {
+   "de": "Bei welchen Demonstrationen in Deutschland riefen die Menschen „Wir sind das Volk“?",
+   "options": [
+    "beim Arbeiteraufstand 1953 in der DDR",
+    "bei den Demonstrationen 1968 in der Bundesrepublik Deutschland",
+    "bei den Anti-Atomkraft-Demonstrationen 1985 in der Bundesrepublik Deutschland",
+    "bei den Montagsdemonstrationen 1989 in der DDR"
+   ]
+  },
+  "167": {
+   "de": "Welche Länder wurden nach dem Zweiten Weltkrieg in Deutschland als „Alliierte Besatzungsmächte“ bezeichnet?",
+   "options": [
+    "Sowjetunion, Großbritannien, Polen, Schweden",
+    "Frankreich, Sowjetunion, Italien, Japan",
+    "USA, Sowjetunion, Spanien, Portugal",
+    "USA, Sowjetunion, Großbritannien, Frankreich"
+   ]
+  },
+  "168": {
+   "de": "Welches Land war keine „Alliierte Besatzungsmacht“ in Deutschland?",
+   "options": [
+    "USA",
+    "Sowjetunion",
+    "Frankreich",
+    "Japan"
+   ]
+  },
+  "169": {
+   "de": "Wann wurde die Bundesrepublik Deutschland gegründet?",
+   "options": [
+    "1939",
+    "1945",
+    "1949",
+    "1951"
+   ]
+  },
+  "170": {
+   "de": "Was gab es während der Zeit des Nationalsozialismus in Deutschland?",
+   "options": [
+    "das Verbot von Parteien",
+    "das Recht zur freien Entfaltung der Persönlichkeit",
+    "Pressefreiheit",
+    "den Schutz der Menschenwürde"
+   ]
+  },
+  "171": {
+   "de": "Soziale Marktwirtschaft bedeutet, die Wirtschaft …",
+   "options": [
+    "steuert sich allein nach Angebot und Nachfrage.",
+    "wird vom Staat geplant und gesteuert, Angebot und Nachfrage werden nicht berücksichtigt.",
+    "richtet sich nach der Nachfrage im Ausland.",
+    "richtet sich nach Angebot und Nachfrage, aber der Staat sorgt für einen sozialen Ausgleich."
+   ]
+  },
+  "172": {
+   "de": "In welcher Besatzungszone wurde die DDR gegründet? In der …",
+   "options": [
+    "amerikanischen Besatzungszone",
+    "französischen Besatzungszone",
+    "britischen Besatzungszone",
+    "sowjetischen Besatzungszone"
+   ]
+  },
+  "173": {
+   "de": "Die Bundesrepublik Deutschland ist ein Gründungsmitglied …",
+   "options": [
+    "des Nordatlantikpakts (NATO).",
+    "der Vereinten Nationen (VN).",
+    "der Europäischen Union (EU).",
+    "des Warschauer Pakts."
+   ]
+  },
+  "174": {
+   "de": "Wann wurde die DDR gegründet?",
+   "options": [
+    "1947",
+    "1949",
+    "1953",
+    "1956"
+   ]
+  },
+  "175": {
+   "de": "Wie viele Besatzungszonen gab es in Deutschland nach dem Zweiten Weltkrieg?",
+   "options": [
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  "176": {
+   "de": "Wie waren die Besatzungszonen Deutschlands nach 1945 verteilt?",
+   "options": [
+    "1=Großbritannien, 2=Sowjetunion, 3=Frankreich, 4=USA",
+    "1=Sowjetunion, 2=Großbritannien, 3=USA, 4=Frankreich",
+    "1=Großbritannien, 2=Sowjetunion, 3=USA, 4=Frankreich",
+    "1=Großbritannien, 2=USA, 3=Sowjetunion, 4=Frankreich"
+   ]
+  },
+  "177": {
+   "de": "Welche deutsche Stadt wurde nach dem Zweiten Weltkrieg in vier Sektoren aufgeteilt?",
+   "options": [
+    "München",
+    "Berlin",
+    "Dresden",
+    "Frankfurt/Oder"
+   ]
+  },
+  "178": {
+   "de": "Vom Juni 1948 bis zum Mai 1949 wurden die Bürgerinnen und Bürger von West-Berlin durch eine Luftbrücke versorgt. Welcher Umstand war dafür verantwortlich?",
+   "options": [
+    "Für Frankreich war eine Versorgung der West-Berliner Bevölkerung mit dem Flugzeug kostengünstiger.",
+    "Die amerikanischen Soldatinnen und Soldaten hatten beim Landtransport Angst vor Überfällen.",
+    "Für Großbritannien war die Versorgung über die Luftbrücke schneller.",
+    "Die Sowjetunion unterbrach den gesamten Verkehr auf dem Landwege."
+   ]
+  },
+  "179": {
+   "de": "Wie endete der Zweite Weltkrieg in Europa offiziell?",
+   "options": [
+    "mit dem Tod Adolf Hitlers",
+    "durch die bedingungslose Kapitulation Deutschlands",
+    "mit dem Rückzug der Deutschen aus den besetzten Gebieten",
+    "durch eine Revolution in Deutschland"
+   ]
+  },
+  "180": {
+   "de": "Der erste Bundeskanzler der Bundesrepublik Deutschland war …",
+   "options": [
+    "Ludwig Erhard.",
+    "Willy Brandt.",
+    "Konrad Adenauer.",
+    "Gerhard Schröder."
+   ]
+  },
+  "181": {
+   "de": "Was wollte Willy Brandt mit seinem Kniefall 1970 im ehemaligen jüdischen Ghetto in Warschau ausdrücken?",
+   "options": [
+    "Er hat sich den ehemaligen Alliierten unterworfen.",
+    "Er bat Polen und die polnischen Juden um Vergebung.",
+    "Er zeigte seine Demut vor dem Warschauer Pakt.",
+    "Er sprach ein Gebet am Grab des Unbekannten Soldaten."
+   ]
+  },
+  "182": {
+   "de": "Wie heißt das jüdische Gebetshaus?",
+   "options": [
+    "Basilika",
+    "Moschee",
+    "Synagoge",
+    "Kirche"
+   ]
+  },
+  "183": {
+   "de": "Wann war in der Bundesrepublik Deutschland das „Wirtschaftswunder“?",
+   "options": [
+    "40er Jahre",
+    "50er Jahre",
+    "70er Jahre",
+    "80er Jahre"
+   ]
+  },
+  "184": {
+   "de": "Auf welcher rechtlichen Grundlage wurde der Staat Israel gegründet?",
+   "options": [
+    "eine Resolution der Vereinten Nationen",
+    "ein Beschluss des Zionistenkongresses",
+    "ein Vorschlag der Bundesregierung",
+    "ein Vorschlag der UdSSR"
+   ]
+  },
+  "185": {
+   "de": "Wofür stand der Ausdruck „Eiserner Vorhang“? Für die Abschottung …",
+   "options": [
+    "des Warschauer Pakts gegen den Westen",
+    "Norddeutschlands gegen Süddeutschland",
+    "Nazi-Deutschlands gegen die Alliierten",
+    "Europas gegen die USA"
+   ]
+  },
+  "186": {
+   "de": "Im Jahr 1953 gab es in der DDR einen Aufstand, an den lange Zeit in der Bundesrepublik Deutschland ein Feiertag erinnerte. Wann war das?",
+   "options": [
+    "1. Mai",
+    "17. Juni",
+    "20. Juli",
+    "9. November"
+   ]
+  },
+  "187": {
+   "de": "Welcher deutsche Staat hatte eine schwarz-rot-goldene Flagge mit Hammer, Zirkel und Ährenkranz?",
+   "options": [
+    "Preußen",
+    "Bundesrepublik Deutschland",
+    "„Drittes Reich“",
+    "DDR"
+   ]
+  },
+  "188": {
+   "de": "In welchem Jahr wurde die Mauer in Berlin gebaut?",
+   "options": [
+    "1953",
+    "1956",
+    "1959",
+    "1961"
+   ]
+  },
+  "189": {
+   "de": "Wann baute die DDR die Mauer in Berlin?",
+   "options": [
+    "1919",
+    "1933",
+    "1961",
+    "1990"
+   ]
+  },
+  "190": {
+   "de": "Was bedeutet die Abkürzung DDR?",
+   "options": [
+    "Dritter Deutscher Rundfunk",
+    "Die Deutsche Republik",
+    "Dritte Deutsche Republik",
+    "Deutsche Demokratische Republik"
+   ]
+  },
+  "191": {
+   "de": "Wann wurde die Mauer in Berlin für alle geöffnet?",
+   "options": [
+    "1987",
+    "1989",
+    "1992",
+    "1995"
+   ]
+  },
+  "192": {
+   "de": "Welches heutige deutsche Bundesland gehörte früher zum Gebiet der DDR?",
+   "options": [
+    "Brandenburg",
+    "Bayern",
+    "Saarland",
+    "Hessen"
+   ]
+  },
+  "193": {
+   "de": "Von 1961 bis 1989 war Berlin …",
+   "options": [
+    "ohne Bürgermeister.",
+    "ein eigener Staat.",
+    "durch eine Mauer geteilt.",
+    "nur mit dem Flugzeug erreichbar."
+   ]
+  },
+  "194": {
+   "de": "Am 3. Oktober feiert man in Deutschland den Tag der Deutschen …",
+   "options": [
+    "Einheit.",
+    "Nation.",
+    "Bundesländer.",
+    "Städte."
+   ]
+  },
+  "195": {
+   "de": "Welches heutige deutsche Bundesland gehörte früher zum Gebiet der DDR?",
+   "options": [
+    "Hessen",
+    "Sachsen-Anhalt",
+    "Nordrhein-Westfalen",
+    "Saarland"
+   ]
+  },
+  "196": {
+   "de": "Warum nennt man die Zeit im Herbst 1989 in der DDR „Die Wende“? In dieser Zeit veränderte sich die DDR politisch …",
+   "options": [
+    "von einer Diktatur zur Demokratie.",
+    "von einer liberalen Marktwirtschaft zum Sozialismus.",
+    "von einer Monarchie zur Sozialdemokratie.",
+    "von einem religiösen Staat zu einem kommunistischen Staat."
+   ]
+  },
+  "197": {
+   "de": "Welches heutige deutsche Bundesland gehörte früher zum Gebiet der DDR?",
+   "options": [
+    "Thüringen",
+    "Hessen",
+    "Bayern",
+    "Bremen"
+   ]
+  },
+  "198": {
+   "de": "Welches heutige deutsche Bundesland gehörte früher zum Gebiet der DDR?",
+   "options": [
+    "Bayern",
+    "Niedersachsen",
+    "Sachsen",
+    "Baden-Württemberg"
+   ]
+  },
+  "199": {
+   "de": "Mit der Abkürzung „Stasi“ meinte man in der DDR …",
+   "options": [
+    "das Parlament.",
+    "das Ministerium für Staatssicherheit.",
+    "eine regierende Partei.",
+    "das Ministerium für Volksbildung."
+   ]
+  },
+  "200": {
+   "de": "Welches heutige deutsche Bundesland gehörte früher zum Gebiet der DDR?",
+   "options": [
+    "Hessen",
+    "Schleswig-Holstein",
+    "Mecklenburg-Vorpommern",
+    "Saarland"
+   ]
+  },
+  "201": {
+   "de": "Welche der folgenden Auflistungen enthält nur Bundesländer, die zum Gebiet der früheren DDR gehörten?",
+   "options": [
+    "Niedersachsen, Nordrhein-Westfalen, Hessen, Schleswig-Holstein, Brandenburg",
+    "Mecklenburg-Vorpommern, Brandenburg, Sachsen, Sachsen-Anhalt, Thüringen",
+    "Bayern, Baden-Württemberg, Rheinland-Pfalz, Thüringen, Sachsen",
+    "Sachsen, Thüringen, Hessen, Niedersachsen, Brandenburg"
+   ]
+  },
+  "202": {
+   "de": "Zu wem gehörte die DDR im „Kalten Krieg“?",
+   "options": [
+    "zu den Westmächten",
+    "zum Warschauer Pakt",
+    "zur NATO",
+    "zu den blockfreien Staaten"
+   ]
+  },
+  "203": {
+   "de": "Wie hieß das Wirtschaftssystem der DDR?",
+   "options": [
+    "Marktwirtschaft",
+    "Planwirtschaft",
+    "Angebot und Nachfrage",
+    "Kapitalismus"
+   ]
+  },
+  "204": {
+   "de": "Wie wurden die Bundesrepublik Deutschland und die DDR zu einem Staat?",
+   "options": [
+    "Die Bundesrepublik hat die DDR besetzt.",
+    "Die heutigen fünf östlichen Bundesländer sind der Bundesrepublik Deutschland beigetreten.",
+    "Die westlichen Bundesländer sind der DDR beigetreten.",
+    "Die DDR hat die Bundesrepublik Deutschland besetzt."
+   ]
+  },
+  "205": {
+   "de": "Mit dem Beitritt der DDR zur Bundesrepublik Deutschland gehören die neuen Bundesländer nun auch …",
+   "options": [
+    "zur Europäischen Union.",
+    "zum Warschauer Pakt.",
+    "zur OPEC.",
+    "zur Europäischen Verteidigungsgemeinschaft."
+   ]
+  },
+  "206": {
+   "de": "Woran erinnern die sogenannten „Stolpersteine“ in Deutschland?",
+   "options": [
+    "an berühmte deutsche Politikerinnen und Politiker",
+    "an die Opfer des Nationalsozialismus",
+    "an Verkehrstote",
+    "an bekannte jüdische Musiker"
+   ]
+  },
+  "207": {
+   "de": "In welchem Militärbündnis war die DDR Mitglied?",
+   "options": [
+    "in der NATO",
+    "im Rheinbund",
+    "im Warschauer Pakt",
+    "im Europabündnis"
+   ]
+  },
+  "208": {
+   "de": "Was war die „Stasi“?",
+   "options": [
+    "der Geheimdienst im „Dritten Reich“",
+    "eine berühmte deutsche Gedenkstätte",
+    "der Geheimdienst der DDR",
+    "ein deutscher Sportverein während des Zweiten Weltkrieges"
+   ]
+  },
+  "209": {
+   "de": "Welches war das Wappen der Deutschen Demokratischen Republik?",
+   "options": [
+    "Bild 1",
+    "Bild 2",
+    "Bild 3",
+    "Bild 4"
+   ]
+  },
+  "210": {
+   "de": "Was ereignete sich am 17. Juni 1953 in der DDR?",
+   "options": [
+    "der feierliche Beitritt zum Warschauer Pakt",
+    "landesweite Streiks und ein Volksaufstand",
+    "der 1. SED-Parteitag",
+    "der erste Besuch Fidel Castros"
+   ]
+  },
+  "211": {
+   "de": "Welcher Politiker steht für die „Ostverträge“?",
+   "options": [
+    "Helmut Kohl",
+    "Willy Brandt",
+    "Michail Gorbatschow",
+    "Ludwig Erhard"
+   ]
+  },
+  "212": {
+   "de": "Wie heißt Deutschland mit vollem Namen?",
+   "options": [
+    "Bundesstaat Deutschland",
+    "Bundesländer Deutschland",
+    "Bundesrepublik Deutschland",
+    "Bundesbezirk Deutschland"
+   ]
+  },
+  "213": {
+   "de": "Wie viele Einwohner hat Deutschland?",
+   "options": [
+    "70 Millionen",
+    "78 Millionen",
+    "84 Millionen",
+    "90 Millionen"
+   ]
+  },
+  "214": {
+   "de": "Welche Farben hat die deutsche Flagge?",
+   "options": [
+    "schwarz-rot-gold",
+    "rot-weiß-schwarz",
+    "schwarz-rot-grün",
+    "schwarz-gelb-rot"
+   ]
+  },
+  "215": {
+   "de": "Wer wird als „Kanzler der Deutschen Einheit“ bezeichnet?",
+   "options": [
+    "Gerhard Schröder",
+    "Helmut Kohl",
+    "Konrad Adenauer",
+    "Helmut Schmidt"
+   ]
+  },
+  "216": {
+   "de": "Welches Symbol ist im Plenarsaal des Deutschen Bundestages zu sehen?",
+   "options": [
+    "der Bundesadler",
+    "die Fahne der Stadt Berlin",
+    "der Reichsadler",
+    "die Reichskrone"
+   ]
+  },
+  "217": {
+   "de": "In welchem Zeitraum gab es die Deutsche Demokratische Republik (DDR)?",
+   "options": [
+    "1919 bis 1927",
+    "1933 bis 1945",
+    "1945 bis 1961",
+    "1949 bis 1990"
+   ]
+  },
+  "218": {
+   "de": "Wie viele Bundesländer kamen bei der Wiedervereinigung 1990 zur Bundesrepublik Deutschland hinzu?",
+   "options": [
+    "4",
+    "5",
+    "6",
+    "7"
+   ]
+  },
+  "219": {
+   "de": "Die Bundesrepublik Deutschland hat die Grenzen von heute seit …",
+   "options": [
+    "1933",
+    "1949",
+    "1971",
+    "1990"
+   ]
+  },
+  "220": {
+   "de": "Der 27. Januar ist in Deutschland ein offizieller Gedenktag. Woran erinnert dieser Tag?",
+   "options": [
+    "an das Ende des Zweiten Weltkrieges",
+    "an die Verabschiedung des Grundgesetzes",
+    "an die Wiedervereinigung Deutschlands",
+    "an die Opfer des Nationalsozialismus (Tag der Befreiung des Vernichtungslagers Auschwitz)"
+   ]
+  },
+  "221": {
+   "de": "Deutschland ist Mitglied des Schengener Abkommens. Was bedeutet das?",
+   "options": [
+    "Deutsche können in viele Länder Europas ohne Passkontrolle reisen.",
+    "Alle Menschen können ohne Personenkontrolle in Deutschland einreisen.",
+    "Deutsche können ohne Passkontrolle in jedes Land reisen.",
+    "Deutsche können in jedem Land mit dem Euro bezahlen."
+   ]
+  },
+  "222": {
+   "de": "Welches Land ist ein Nachbarland von Deutschland?",
+   "options": [
+    "Ungarn",
+    "Portugal",
+    "Spanien",
+    "Schweiz"
+   ]
+  },
+  "223": {
+   "de": "Welches Land ist ein Nachbarland von Deutschland?",
+   "options": [
+    "Rumänien",
+    "Bulgarien",
+    "Polen",
+    "Griechenland"
+   ]
+  },
+  "224": {
+   "de": "Was bedeutet die Abkürzung EU?",
+   "options": [
+    "Europäische Unternehmen",
+    "Europäische Union",
+    "Einheitliche Union",
+    "Euro Union"
+   ]
+  },
+  "225": {
+   "de": "In welchem anderen Land gibt es eine große deutschsprachige Bevölkerung?",
+   "options": [
+    "Tschechien",
+    "Norwegen",
+    "Spanien",
+    "Österreich"
+   ]
+  },
+  "226": {
+   "de": "Welche ist die Flagge der Europäischen Union?",
+   "options": [
+    "Bild 1",
+    "Bild 2",
+    "Bild 3",
+    "Bild 4"
+   ]
+  },
+  "227": {
+   "de": "Welches Land ist ein Nachbarland von Deutschland?",
+   "options": [
+    "Finnland",
+    "Dänemark",
+    "Norwegen",
+    "Schweden"
+   ]
+  },
+  "228": {
+   "de": "Wie wird der Beitritt der DDR zur Bundesrepublik Deutschland im Jahr 1990 allgemein genannt?",
+   "options": [
+    "NATO-Osterweiterung",
+    "EU-Osterweiterung",
+    "Deutsche Wiedervereinigung",
+    "Europäische Gemeinschaft"
+   ]
+  },
+  "229": {
+   "de": "Welches Land ist ein Nachbarland von Deutschland?",
+   "options": [
+    "Spanien",
+    "Bulgarien",
+    "Norwegen",
+    "Luxemburg"
+   ]
+  },
+  "230": {
+   "de": "Das Europäische Parlament wird regelmäßig gewählt, nämlich alle …",
+   "options": [
+    "5 Jahre.",
+    "6 Jahre.",
+    "7 Jahre.",
+    "8 Jahre."
+   ]
+  },
+  "231": {
+   "de": "Was bedeutet der Begriff „europäische Integration“?",
+   "options": [
+    "Damit sind amerikanische Einwanderinnen und Einwanderer in Europa gemeint.",
+    "Der Begriff meint den Einwanderungsstopp nach Europa.",
+    "Damit sind europäische Auswanderinnen und Auswanderer in den USA gemeint.",
+    "Der Begriff meint den Zusammenschluss europäischer Staaten zur EU."
+   ]
+  },
+  "232": {
+   "de": "Wer wird bei der Europawahl gewählt?",
+   "options": [
+    "die Europäische Kommission",
+    "die Länder, die in die EU eintreten dürfen",
+    "die Abgeordneten des Europäischen Parlaments",
+    "die europäische Verfassung"
+   ]
+  },
+  "233": {
+   "de": "Welches Land ist ein Nachbarland von Deutschland?",
+   "options": [
+    "Tschechien",
+    "Bulgarien",
+    "Griechenland",
+    "Portugal"
+   ]
+  },
+  "234": {
+   "de": "Wo ist ein Sitz des Europäischen Parlaments?",
+   "options": [
+    "London",
+    "Paris",
+    "Berlin",
+    "Straßburg"
+   ]
+  },
+  "235": {
+   "de": "Der damalige französische Staatspräsident François Mitterrand und der damalige deutsche Bundeskanzler Helmut Kohl gedenken in Verdun gemeinsam der Toten beider Weltkriege. Welches Ziel der Europäischen Union wird bei diesem Treffen deutlich?",
+   "options": [
+    "Freundschaft zwischen England und Deutschland",
+    "Reisefreiheit in alle Länder der EU",
+    "Frieden und Sicherheit in den Ländern der EU",
+    "einheitliche Feiertage in den Ländern der EU"
+   ]
+  },
+  "236": {
+   "de": "Wie viele Mitgliedstaaten hat die EU heute?",
+   "options": [
+    "21",
+    "23",
+    "25",
+    "27"
+   ]
+  },
+  "237": {
+   "de": "2007 wurde das 50-jährige Jubiläum der „Römischen Verträge“ gefeiert. Was war der Inhalt der Verträge?",
+   "options": [
+    "Beitritt Deutschlands zur NATO",
+    "Gründung der Europäischen Wirtschaftsgemeinschaft (EWG)",
+    "Verpflichtung Deutschlands zu Reparationsleistungen",
+    "Festlegung der Oder-Neiße-Linie als Ostgrenze"
+   ]
+  },
+  "238": {
+   "de": "An welchen Orten arbeitet das Europäische Parlament?",
+   "options": [
+    "Paris, London und Den Haag",
+    "Straßburg, Luxemburg und Brüssel",
+    "Rom, Bern und Wien",
+    "Bonn, Zürich und Mailand"
+   ]
+  },
+  "239": {
+   "de": "Durch welche Verträge schloss sich die Bundesrepublik Deutschland mit anderen Staaten zur Europäischen Wirtschaftsgemeinschaft zusammen?",
+   "options": [
+    "durch die „Hamburger Verträge“",
+    "durch die „Römischen Verträge“",
+    "durch die „Pariser Verträge“",
+    "durch die „Londoner Verträge“"
+   ]
+  },
+  "240": {
+   "de": "Seit wann bezahlt man in Deutschland mit dem Euro in bar?",
+   "options": [
+    "1995",
+    "1998",
+    "2002",
+    "2005"
+   ]
+  },
+  "241": {
+   "de": "Frau Seger bekommt ein Kind. Was muss sie tun, um Elterngeld zu erhalten?",
+   "options": [
+    "Sie muss an ihre Krankenkasse schreiben.",
+    "Sie muss einen Antrag bei der Elterngeldstelle stellen.",
+    "Sie muss nichts tun, denn sie bekommt automatisch Elterngeld.",
+    "Sie muss das Arbeitsamt um Erlaubnis bitten."
+   ]
+  },
+  "242": {
+   "de": "Wer entscheidet, ob ein Kind in Deutschland in den Kindergarten geht?",
+   "options": [
+    "der Staat",
+    "die Bundesländer",
+    "die Eltern/die Erziehungsberechtigten",
+    "die Schulen"
+   ]
+  },
+  "243": {
+   "de": "Maik und Sybille wollen mit Freunden an ihrem deutschen Wohnort eine Demonstration auf der Straße abhalten. Was müssen sie vorher tun?",
+   "options": [
+    "Sie müssen die Demonstration anmelden.",
+    "Sie müssen nichts tun. Man darf in Deutschland jederzeit überall demonstrieren.",
+    "Sie können gar nichts tun, denn Demonstrationen sind in Deutschland grundsätzlich verboten.",
+    "Maik und Sybille müssen einen neuen Verein gründen, weil nur Vereine demonstrieren dürfen."
+   ]
+  },
+  "244": {
+   "de": "Welchen Schulabschluss braucht man normalerweise, um an einer Universität in Deutschland ein Studium zu beginnen?",
+   "options": [
+    "das Abitur",
+    "ein Diplom",
+    "die Prokura",
+    "eine Gesellenprüfung"
+   ]
+  },
+  "245": {
+   "de": "Wer darf in Deutschland nicht als Paar zusammenleben?",
+   "options": [
+    "Hans (20 Jahre) und Marie (19 Jahre)",
+    "Tom (20 Jahre) und Klaus (45 Jahre)",
+    "Sofie (35 Jahre) und Lisa (40 Jahre)",
+    "Anne (13 Jahre) und Tim (25 Jahre)"
+   ]
+  },
+  "246": {
+   "de": "Ab welchem Alter ist man in Deutschland volljährig?",
+   "options": [
+    "16",
+    "18",
+    "19",
+    "21"
+   ]
+  },
+  "247": {
+   "de": "Eine Frau ist schwanger. Sie ist kurz vor und nach der Geburt ihres Kindes vom Gesetz besonders beschützt. Wie heißt dieser Schutz?",
+   "options": [
+    "Elternzeit",
+    "Mutterschutz",
+    "Geburtsvorbereitung",
+    "Wochenbett"
+   ]
+  },
+  "248": {
+   "de": "Die Erziehung der Kinder ist in Deutschland vor allem Aufgabe …",
+   "options": [
+    "des Staates.",
+    "der Eltern.",
+    "der Großeltern.",
+    "der Schulen."
+   ]
+  },
+  "249": {
+   "de": "Wer ist in Deutschland hauptsächlich verantwortlich für die Kindererziehung?",
+   "options": [
+    "der Staat",
+    "die Eltern",
+    "die Verwandten",
+    "die Schulen"
+   ]
+  },
+  "250": {
+   "de": "In Deutschland hat man die besten Chancen auf einen gut bezahlten Arbeitsplatz, wenn man …",
+   "options": [
+    "katholisch ist.",
+    "gut ausgebildet ist.",
+    "eine Frau ist.",
+    "Mitglied einer Partei ist."
+   ]
+  },
+  "251": {
+   "de": "Wenn man in Deutschland ein Kind schlägt, …",
+   "options": [
+    "geht das niemanden etwas an.",
+    "geht das nur die Familie etwas an.",
+    "kann man dafür nicht bestraft werden.",
+    "kann man dafür bestraft werden."
+   ]
+  },
+  "252": {
+   "de": "In Deutschland …",
+   "options": [
+    "darf man zur gleichen Zeit nur mit einer Partnerin/einem Partner verheiratet sein.",
+    "kann man mehrere Ehepartnerinnen/Ehepartner gleichzeitig haben.",
+    "darf man nicht wieder heiraten, wenn man einmal verheiratet war.",
+    "darf eine Frau nicht wieder heiraten, wenn ihr Mann gestorben ist."
+   ]
+  },
+  "253": {
+   "de": "Wo müssen Sie sich anmelden, wenn Sie in Deutschland umziehen?",
+   "options": [
+    "beim Einwohnermeldeamt",
+    "beim Standesamt",
+    "beim Ordnungsamt",
+    "beim Gewerbeamt"
+   ]
+  },
+  "254": {
+   "de": "In Deutschland dürfen Ehepaare sich scheiden lassen. Meistens müssen sie dazu das „Trennungsjahr“ einhalten. Was bedeutet das?",
+   "options": [
+    "Der Scheidungsprozess dauert ein Jahr.",
+    "Die Ehegatten sind ein Jahr verheiratet, dann ist die Scheidung möglich.",
+    "Das Besuchsrecht für die Kinder gilt ein Jahr.",
+    "Die Ehegatten führen mindestens ein Jahr getrennt ihr eigenes Leben. Danach ist die Scheidung möglich."
+   ]
+  },
+  "255": {
+   "de": "Bei Erziehungsproblemen können Eltern in Deutschland Hilfe erhalten vom …",
+   "options": [
+    "Ordnungsamt.",
+    "Schulamt.",
+    "Jugendamt.",
+    "Gesundheitsamt."
+   ]
+  },
+  "256": {
+   "de": "Ein Ehepaar möchte in Deutschland ein Restaurant eröffnen. Was braucht es dazu unbedingt?",
+   "options": [
+    "eine Erlaubnis der Polizei",
+    "eine Genehmigung einer Partei",
+    "eine Genehmigung des Einwohnermeldeamts",
+    "eine Gaststättenerlaubnis von der zuständigen Behörde"
+   ]
+  },
+  "257": {
+   "de": "Eine erwachsene Frau möchte in Deutschland das Abitur nachholen. Das kann sie an …",
+   "options": [
+    "einer Hochschule.",
+    "einem Abendgymnasium.",
+    "einer Hauptschule.",
+    "einer Privatuniversität."
+   ]
+  },
+  "258": {
+   "de": "Was darf das Jugendamt in Deutschland?",
+   "options": [
+    "Es entscheidet, welche Schule das Kind besucht.",
+    "Es kann ein Kind, das geschlagen wird oder hungern muss, aus der Familie nehmen.",
+    "Es bezahlt das Kindergeld an die Eltern.",
+    "Es kontrolliert, ob das Kind einen Kindergarten besucht."
+   ]
+  },
+  "259": {
+   "de": "Das Berufsinformationszentrum BIZ bei der Bundesagentur für Arbeit in Deutschland hilft bei der …",
+   "options": [
+    "Rentenberechnung.",
+    "Lehrstellensuche.",
+    "Steuererklärung.",
+    "Krankenversicherung."
+   ]
+  },
+  "260": {
+   "de": "In Deutschland hat ein Kind in der Schule …",
+   "options": [
+    "Recht auf unbegrenzte Freizeit.",
+    "Wahlfreiheit für alle Fächer.",
+    "Anspruch auf Schulgeld.",
+    "Anwesenheitspflicht."
+   ]
+  },
+  "261": {
+   "de": "Ein Mann möchte mit 30 Jahren in Deutschland sein Abitur nachholen. Wo kann er das tun? An …",
+   "options": [
+    "einer Hochschule.",
+    "einem Abendgymnasium.",
+    "einer Hauptschule.",
+    "einer Privatuniversität."
+   ]
+  },
+  "262": {
+   "de": "Was bedeutet in Deutschland der Grundsatz der Gleichbehandlung?",
+   "options": [
+    "Niemand darf z.B. wegen einer Behinderung benachteiligt werden.",
+    "Man darf andere Personen benachteiligen, wenn ausreichende persönliche Gründe hierfür vorliegen.",
+    "Niemand darf gegen Personen klagen, wenn sie benachteiligt wurden.",
+    "Es ist für alle Gesetz, benachteiligten Gruppen jährlich Geld zu spenden."
+   ]
+  },
+  "263": {
+   "de": "In Deutschland sind Jugendliche ab 14 Jahren strafmündig. Das bedeutet: Jugendliche, die 14 Jahre und älter sind und gegen Strafgesetze verstoßen, …",
+   "options": [
+    "werden bestraft.",
+    "werden wie Erwachsene behandelt.",
+    "teilen die Strafe mit ihren Eltern.",
+    "werden nicht bestraft."
+   ]
+  },
+  "264": {
+   "de": "Zu welchem Fest tragen Menschen in Deutschland bunte Kostüme und Masken?",
+   "options": [
+    "am Rosenmontag",
+    "am Maifeiertag",
+    "beim Oktoberfest",
+    "an Pfingsten"
+   ]
+  },
+  "265": {
+   "de": "Wohin muss man in Deutschland zuerst gehen, wenn man heiraten möchte?",
+   "options": [
+    "zum Einwohnermeldeamt",
+    "zum Ordnungsamt",
+    "zur Agentur für Arbeit",
+    "zum Standesamt"
+   ]
+  },
+  "266": {
+   "de": "Wann beginnt die gesetzliche Nachtruhe in Deutschland?",
+   "options": [
+    "wenn die Sonne untergeht",
+    "wenn die Nachbarn schlafen gehen",
+    "um 0 Uhr, Mitternacht",
+    "um 22 Uhr"
+   ]
+  },
+  "267": {
+   "de": "Eine junge Frau in Deutschland, 22 Jahre alt, lebt mit ihrem Freund zusammen. Die Eltern der Frau finden das nicht gut, weil ihnen der Freund nicht gefällt. Was können die Eltern tun?",
+   "options": [
+    "Sie müssen die Entscheidung der volljährigen Tochter respektieren.",
+    "Sie haben das Recht, die Tochter in die elterliche Wohnung zurückzuholen.",
+    "Sie können zur Polizei gehen und die Tochter anzeigen.",
+    "Sie suchen einen anderen Mann für die Tochter."
+   ]
+  },
+  "268": {
+   "de": "Eine junge Frau will den Führerschein machen. Sie hat Angst vor der Prüfung, weil ihre Muttersprache nicht Deutsch ist. Was ist richtig?",
+   "options": [
+    "Sie muss mindestens zehn Jahre in Deutschland leben, bevor sie den Führerschein machen kann.",
+    "Wenn sie kein Deutsch kann, darf sie keinen Führerschein haben.",
+    "Sie muss den Führerschein in dem Land machen, in dem man ihre Sprache spricht.",
+    "Sie kann die Theorie-Prüfung vielleicht in ihrer Muttersprache machen. Es gibt mehr als zehn Sprachen zur Auswahl."
+   ]
+  },
+  "269": {
+   "de": "In Deutschland haben Kinder ab dem Alter von drei Jahren bis zur Ersteinschulung einen Anspruch auf …",
+   "options": [
+    "monatliches Taschengeld.",
+    "einen Platz in einem Sportverein.",
+    "einen Kindergartenplatz.",
+    "einen Ferienpass."
+   ]
+  },
+  "270": {
+   "de": "Die Volkshochschule in Deutschland ist eine Einrichtung …",
+   "options": [
+    "für den Religionsunterricht.",
+    "nur für Jugendliche.",
+    "zur Weiterbildung.",
+    "nur für Rentnerinnen und Rentner."
+   ]
+  },
+  "271": {
+   "de": "Was ist in Deutschland ein Brauch zu Weihnachten?",
+   "options": [
+    "bunte Eier verstecken",
+    "einen Tannenbaum schmücken",
+    "sich mit Masken und Kostümen verkleiden",
+    "Kürbisse vor die Tür stellen"
+   ]
+  },
+  "272": {
+   "de": "Welche Lebensform ist in Deutschland nicht erlaubt?",
+   "options": [
+    "Mann und Frau sind geschieden und leben mit neuen Partnern zusammen.",
+    "Zwei Frauen leben zusammen.",
+    "Ein alleinerziehender Vater lebt mit seinen zwei Kindern zusammen.",
+    "Ein Mann ist mit zwei Frauen zur selben Zeit verheiratet."
+   ]
+  },
+  "273": {
+   "de": "Bei Erziehungsproblemen gehen Sie in Deutschland …",
+   "options": [
+    "zur Ärztin/zum Arzt.",
+    "zum Gesundheitsamt.",
+    "zum Einwohnermeldeamt.",
+    "zum Jugendamt."
+   ]
+  },
+  "274": {
+   "de": "Sie haben in Deutschland absichtlich einen Brief geöffnet, der an eine andere Person adressiert ist. Was haben Sie nicht beachtet?",
+   "options": [
+    "das Schweigerecht",
+    "das Briefgeheimnis",
+    "die Schweigepflicht",
+    "die Meinungsfreiheit"
+   ]
+  },
+  "275": {
+   "de": "Was braucht man in Deutschland für eine Ehescheidung?",
+   "options": [
+    "die Einwilligung der Eltern",
+    "ein Attest einer Ärztin/eines Arztes",
+    "die Einwilligung der Kinder",
+    "die Unterstützung einer Anwältin/eines Anwalts"
+   ]
+  },
+  "276": {
+   "de": "Was sollten Sie tun, wenn Sie von Ihrer Ansprechpartnerin/Ihrem Ansprechpartner in einer deutschen Behörde schlecht behandelt werden?",
+   "options": [
+    "Ich kann nichts tun.",
+    "Ich muss mir diese Behandlung gefallen lassen.",
+    "Ich drohe der Person.",
+    "Ich kann mich bei der Behördenleiterin/beim Behördenleiter beschweren."
+   ]
+  },
+  "277": {
+   "de": "Eine Frau, die ein zweijähriges Kind hat, bewirbt sich in Deutschland um eine Stelle. Was ist ein Beispiel für Diskriminierung? Sie bekommt die Stelle nur deshalb nicht, weil sie …",
+   "options": [
+    "kein Englisch spricht.",
+    "zu hohe Gehaltsvorstellungen hat.",
+    "keine Erfahrungen in diesem Beruf hat.",
+    "Mutter ist."
+   ]
+  },
+  "278": {
+   "de": "Ein Mann im Rollstuhl hat sich auf eine Stelle als Buchhalter beworben. Was ist ein Beispiel für Diskriminierung? Er bekommt die Stelle nur deshalb nicht, weil er …",
+   "options": [
+    "im Rollstuhl sitzt.",
+    "keine Erfahrung hat.",
+    "zu hohe Gehaltsvorstellungen hat.",
+    "kein Englisch spricht."
+   ]
+  },
+  "279": {
+   "de": "In den meisten Mietshäusern in Deutschland gibt es eine „Hausordnung“. Was steht in einer solchen „Hausordnung“? Sie nennt …",
+   "options": [
+    "Regeln für die Benutzung öffentlicher Verkehrsmittel.",
+    "alle Mieterinnen und Mieter im Haus.",
+    "Regeln, an die sich alle Bewohnerinnen und Bewohner halten müssen.",
+    "die Adresse des nächsten Ordnungsamtes."
+   ]
+  },
+  "280": {
+   "de": "Wenn Sie sich in Deutschland gegen einen falschen Steuerbescheid wehren wollen, müssen Sie …",
+   "options": [
+    "nichts machen.",
+    "den Bescheid wegwerfen.",
+    "Einspruch einlegen.",
+    "warten, bis ein anderer Bescheid kommt."
+   ]
+  },
+  "281": {
+   "de": "Zwei Freunde wollen in ein öffentliches Schwimmbad in Deutschland. Beide haben eine dunkle Hautfarbe und werden deshalb nicht hineingelassen. Welches Recht wird in dieser Situation verletzt? Das Recht auf …",
+   "options": [
+    "Meinungsfreiheit",
+    "Gleichbehandlung",
+    "Versammlungsfreiheit",
+    "Freizügigkeit"
+   ]
+  },
+  "282": {
+   "de": "Welches Ehrenamt müssen deutsche Staatsbürgerinnen und Staatsbürger übernehmen, wenn sie dazu aufgefordert werden?",
+   "options": [
+    "Vereinstrainerin/Vereinstrainer",
+    "Wahlhelferin/Wahlhelfer",
+    "Bibliotheksaufsicht",
+    "Lehrerin/Lehrer"
+   ]
+  },
+  "283": {
+   "de": "Was tun Sie, wenn Sie eine falsche Rechnung von einer deutschen Behörde bekommen?",
+   "options": [
+    "Ich lasse die Rechnung liegen.",
+    "Ich lege Widerspruch bei der Behörde ein.",
+    "Ich schicke die Rechnung an die Behörde zurück.",
+    "Ich gehe mit der Rechnung zum Finanzamt."
+   ]
+  },
+  "284": {
+   "de": "Was man für die Arbeit können muss, ändert sich in Zukunft sehr schnell. Was kann man tun?",
+   "options": [
+    "Es ist egal, was man lernt.",
+    "Erwachsene müssen auch nach der Ausbildung immer weiter lernen.",
+    "Kinder lernen in der Schule alles, was im Beruf wichtig ist. Nach der Schule muss man nicht weiter lernen.",
+    "Alle müssen früher aufhören zu arbeiten, weil sich alles ändert."
+   ]
+  },
+  "285": {
+   "de": "Frau Frost arbeitet als fest angestellte Mitarbeiterin in einem Büro. Was muss sie nicht von ihrem Gehalt bezahlen?",
+   "options": [
+    "Lohnsteuer",
+    "Beiträge zur Arbeitslosenversicherung",
+    "Beiträge zur Renten- und Krankenversicherung",
+    "Umsatzsteuer"
+   ]
+  },
+  "286": {
+   "de": "Welche Organisation in einer Firma hilft den Arbeitnehmerinnen und Arbeitnehmern bei Problemen mit der Arbeitgeberin/dem Arbeitgeber?",
+   "options": [
+    "der Betriebsrat",
+    "die Betriebsprüferin/der Betriebsprüfer",
+    "die Betriebsgruppe",
+    "das Betriebsmanagement"
+   ]
+  },
+  "287": {
+   "de": "Sie möchten bei einer Firma in Deutschland ihr Arbeitsverhältnis beenden. Was müssen Sie beachten?",
+   "options": [
+    "die Gehaltszahlungen",
+    "die Arbeitszeit",
+    "die Kündigungsfrist",
+    "die Versicherungspflicht"
+   ]
+  },
+  "288": {
+   "de": "Woraus begründet sich Deutschlands besondere Verantwortung für Israel?",
+   "options": [
+    "aus der Mitgliedschaft in der Europäischen Union (EU)",
+    "aus den nationalsozialistischen Verbrechen gegen Juden",
+    "aus dem Grundgesetz der Bundesrepublik Deutschland",
+    "aus der christlichen Tradition"
+   ]
+  },
+  "289": {
+   "de": "Ein Mann mit dunkler Hautfarbe bewirbt sich um eine Stelle als Kellner in einem Restaurant in Deutschland. Was ist ein Beispiel für Diskriminierung? Er bekommt die Stelle nur deshalb nicht, weil …",
+   "options": [
+    "seine Deutschkenntnisse zu gering sind.",
+    "er zu hohe Gehaltsvorstellungen hat.",
+    "er eine dunkle Haut hat.",
+    "er keine Erfahrungen im Beruf hat."
+   ]
+  },
+  "290": {
+   "de": "Sie haben in Deutschland einen Fernseher gekauft. Zu Hause packen Sie den Fernseher aus, doch er funktioniert nicht. Der Fernseher ist kaputt. Was können Sie machen?",
+   "options": [
+    "eine Anzeige schreiben",
+    "den Fernseher reklamieren",
+    "das Gerät ungefragt austauschen",
+    "die Garantie verlängern"
+   ]
+  },
+  "291": {
+   "de": "Warum muss man in Deutschland bei der Steuererklärung aufschreiben, ob man zu einer Kirche gehört oder nicht? Weil …",
+   "options": [
+    "es eine Kirchensteuer gibt, die an die Einkommen- und Lohnsteuer geknüpft ist.",
+    "das für die Statistik in Deutschland wichtig ist.",
+    "man mehr Steuern zahlen muss, wenn man nicht zu einer Kirche gehört.",
+    "die Kirche für die Steuererklärung verantwortlich ist."
+   ]
+  },
+  "292": {
+   "de": "Die Menschen in Deutschland leben nach dem Grundsatz der religiösen Toleranz. Was bedeutet das?",
+   "options": [
+    "Es dürfen keine Moscheen gebaut werden.",
+    "Alle Menschen glauben an Gott.",
+    "Jeder kann glauben, was er möchte.",
+    "Der Staat entscheidet, an welchen Gott die Menschen glauben."
+   ]
+  },
+  "293": {
+   "de": "Was ist in Deutschland ein Brauch zu Ostern?",
+   "options": [
+    "Kürbisse vor die Tür stellen",
+    "einen Tannenbaum schmücken",
+    "Eier bemalen",
+    "Raketen in die Luft schießen"
+   ]
+  },
+  "294": {
+   "de": "Pfingsten ist ein …",
+   "options": [
+    "christlicher Feiertag.",
+    "deutscher Gedenktag.",
+    "internationaler Trauertag.",
+    "bayerischer Brauch."
+   ]
+  },
+  "295": {
+   "de": "Welche Religion hat die europäische und deutsche Kultur geprägt?",
+   "options": [
+    "der Hinduismus",
+    "das Christentum",
+    "der Buddhismus",
+    "der Islam"
+   ]
+  },
+  "296": {
+   "de": "In Deutschland nennt man die letzten vier Wochen vor Weihnachten …",
+   "options": [
+    "den Buß- und Bettag.",
+    "das Erntedankfest.",
+    "die Adventszeit.",
+    "Allerheiligen."
+   ]
+  },
+  "297": {
+   "de": "Aus welchem Land sind die meisten Migrantinnen und Migranten nach Deutschland gekommen?",
+   "options": [
+    "Italien",
+    "Polen",
+    "Marokko",
+    "Türkei"
+   ]
+  },
+  "298": {
+   "de": "In der DDR lebten vor allem Migrantinnen und Migranten aus …",
+   "options": [
+    "Vietnam, Polen, Mosambik.",
+    "Frankreich, Rumänien, Somalia.",
+    "Chile, Ungarn, Simbabwe.",
+    "Nordkorea, Mexiko, Ägypten."
+   ]
+  },
+  "299": {
+   "de": "Ausländische Arbeitnehmerinnen und Arbeitnehmer, die in den 50er und 60er Jahren von der Bundesrepublik Deutschland angeworben wurden, nannte man …",
+   "options": [
+    "Schwarzarbeiterinnen/Schwarzarbeiter.",
+    "Gastarbeiterinnen/Gastarbeiter.",
+    "Zeitarbeiterinnen/Zeitarbeiter.",
+    "Schichtarbeiterinnen/Schichtarbeiter."
+   ]
+  },
+  "300": {
+   "de": "Aus welchem Land kamen die ersten Gastarbeiterinnen und Gastarbeiter in die Bundesrepublik Deutschland?",
+   "options": [
+    "Italien",
+    "Spanien",
+    "Portugal",
+    "Türkei"
+   ]
+  }
+ },
+ "states": {
+  "baden-wuerttemberg": {
+   "301": {
+    "de": "Welches Wappen gehört zum Bundesland Baden-Württemberg?",
+    "options": [
+     "Bild 1",
+     "Bild 2",
+     "Bild 3",
+     "Bild 4"
+    ]
+   },
+   "302": {
+    "de": "Welches ist ein Landkreis in Baden-Württemberg?",
+    "options": [
+     "Mecklenburgische Seenplatte",
+     "Neckar-Odenwald-Kreis",
+     "Nordfriesland",
+     "Altötting"
+    ]
+   },
+   "303": {
+    "de": "Für wie viele Jahre wird der Landtag in Baden-Württemberg gewählt?",
+    "options": [
+     "3",
+     "4",
+     "5",
+     "6"
+    ]
+   },
+   "304": {
+    "de": "Ab welchem Alter darf man in Baden-Württemberg bei Kommunalwahlen wählen?",
+    "options": [
+     "14",
+     "16",
+     "18",
+     "20"
+    ]
+   },
+   "305": {
+    "de": "Welche Farben hat die Landesflagge von Baden-Württemberg?",
+    "options": [
+     "blau-weiß-rot",
+     "schwarz-gold",
+     "weiß-blau",
+     "grün-weiß-rot"
+    ]
+   },
+   "306": {
+    "de": "Wo können Sie sich in Baden-Württemberg über politische Themen informieren?",
+    "options": [
+     "beim Ordnungsamt der Gemeinde",
+     "bei der Verbraucherzentrale",
+     "bei der Landeszentrale für politische Bildung",
+     "bei den Kirchen"
+    ]
+   },
+   "307": {
+    "de": "Die Landeshauptstadt von Baden-Württemberg heißt …",
+    "options": [
+     "Heidelberg.",
+     "Stuttgart.",
+     "Karlsruhe.",
+     "Mannheim."
+    ]
+   },
+   "308": {
+    "de": "Welches Bundesland ist Baden-Württemberg?",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "309": {
+    "de": "Wie nennt man die Regierungschefin/den Regierungschef in Baden-Württemberg?",
+    "options": [
+     "Erste Ministerin/Erster Minister",
+     "Premierministerin/Premierminister",
+     "Bürgermeisterin/Bürgermeister",
+     "Ministerpräsidentin/Ministerpräsident"
+    ]
+   },
+   "310": {
+    "de": "Welche Ministerin/welchen Minister hat Baden-Württemberg nicht?",
+    "options": [
+     "Finanzministerin/Finanzminister",
+     "Justizministerin/Justizminister",
+     "Innenministerin/Innenminister",
+     "Außenministerin/Außenminister"
+    ]
+   }
+  },
+  "bayern": {
+   "301": {
+    "de": "Welches Wappen gehört zum Freistaat Bayern?",
+    "options": [
+     "Bild 1",
+     "Bild 2",
+     "Bild 3",
+     "Bild 4"
+    ]
+   },
+   "302": {
+    "de": "Welches ist ein Landkreis in Bayern?",
+    "options": [
+     "Prignitz",
+     "Rhein-Sieg-Kreis",
+     "Nordfriesland",
+     "Altötting"
+    ]
+   },
+   "303": {
+    "de": "Für wie viele Jahre wird der Landtag in Bayern gewählt?",
+    "options": [
+     "3",
+     "4",
+     "5",
+     "6"
+    ]
+   },
+   "304": {
+    "de": "Ab welchem Alter darf man in Bayern bei Kommunalwahlen wählen?",
+    "options": [
+     "14",
+     "16",
+     "18",
+     "20"
+    ]
+   },
+   "305": {
+    "de": "Welche Farben hat die Landesflagge von Bayern?",
+    "options": [
+     "blau-weiß-rot",
+     "weiß-blau",
+     "grün-weiß-rot",
+     "schwarz-gelb"
+    ]
+   },
+   "306": {
+    "de": "Wo können Sie sich in Bayern über politische Themen informieren?",
+    "options": [
+     "beim Ordnungsamt der Gemeinde",
+     "bei der Landeszentrale für politische Bildung",
+     "bei der Verbraucherzentrale",
+     "bei den Kirchen"
+    ]
+   },
+   "307": {
+    "de": "Die Landeshauptstadt von Bayern heißt …",
+    "options": [
+     "Ingolstadt.",
+     "Regensburg.",
+     "Nürnberg.",
+     "München."
+    ]
+   },
+   "308": {
+    "de": "Welches Bundesland ist Bayern?",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "309": {
+    "de": "Wie nennt man die Regierungschefin/den Regierungschef in Bayern?",
+    "options": [
+     "Erste Ministerin/Erster Minister",
+     "Premierministerin/Premierminister",
+     "Bürgermeisterin/Bürgermeister",
+     "Ministerpräsidentin/Ministerpräsident"
+    ]
+   },
+   "310": {
+    "de": "Welche Ministerin/welchen Minister hat Bayern nicht?",
+    "options": [
+     "Justizministerin/Justizminister",
+     "Außenministerin/Außenminister",
+     "Finanzministerin/Finanzminister",
+     "Innenministerin/Innenminister"
+    ]
+   }
+  },
+  "berlin": {
+   "301": {
+    "de": "Welches Wappen gehört zum Bundesland Berlin?",
+    "options": [
+     "Bild 1",
+     "Bild 2",
+     "Bild 3",
+     "Bild 4"
+    ]
+   },
+   "302": {
+    "de": "Welches ist ein Bezirk von Berlin?",
+    "options": [
+     "Altona",
+     "Prignitz",
+     "Pankow",
+     "Mecklenburgische Seenplatte"
+    ]
+   },
+   "303": {
+    "de": "Für wie viele Jahre wird das Landesparlament in Berlin gewählt?",
+    "options": [
+     "3",
+     "4",
+     "5",
+     "6"
+    ]
+   },
+   "304": {
+    "de": "Ab welchem Alter darf man in Berlin bei Kommunalwahlen (Wahl der Bezirksverordnetenversammlung) wählen?",
+    "options": [
+     "14",
+     "16",
+     "18",
+     "20"
+    ]
+   },
+   "305": {
+    "de": "Welche Farben hat die Landesflagge von Berlin?",
+    "options": [
+     "blau-weiß-rot",
+     "weiß-rot",
+     "grün-weiß-rot",
+     "schwarz-gold"
+    ]
+   },
+   "306": {
+    "de": "Wo können Sie sich in Berlin über politische Themen informieren?",
+    "options": [
+     "beim Ordnungsamt der Gemeinde",
+     "bei den Kirchen",
+     "bei der Verbraucherzentrale",
+     "bei der Landeszentrale für politische Bildung"
+    ]
+   },
+   "307": {
+    "de": "Welches Bundesland ist ein Stadtstaat?",
+    "options": [
+     "Berlin",
+     "Saarland",
+     "Brandenburg",
+     "Hessen"
+    ]
+   },
+   "308": {
+    "de": "Welches Bundesland ist Berlin?",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "309": {
+    "de": "Wie nennt man die Regierungschefin/den Regierungschef des Stadtstaates Berlin?",
+    "options": [
+     "Ministerpräsidentin/Ministerpräsident",
+     "Oberbürgermeisterin/Oberbürgermeister",
+     "Präsidentin/Präsident des Senates",
+     "Regierende Bürgermeisterin/Regierender Bürgermeister"
+    ]
+   },
+   "310": {
+    "de": "Welche Senatorin/welchen Senator hat Berlin nicht?",
+    "options": [
+     "Finanzsenatorin/Finanzsenator",
+     "Innensenatorin/Innensenator",
+     "Senatorin/Senator für Außenbeziehungen",
+     "Justizsenatorin/Justizsenator"
+    ]
+   }
+  },
+  "brandenburg": {
+   "301": {
+    "de": "Welches Wappen gehört zum Bundesland Brandenburg?",
+    "options": [
+     "Bild 1",
+     "Bild 2",
+     "Bild 3",
+     "Bild 4"
+    ]
+   },
+   "302": {
+    "de": "Welches ist ein Landkreis in Brandenburg?",
+    "options": [
+     "Prignitz",
+     "Rhein-Sieg-Kreis",
+     "Vogtlandkreis",
+     "Amberg-Sulzbach"
+    ]
+   },
+   "303": {
+    "de": "Für wie viele Jahre wird der Landtag in Brandenburg gewählt?",
+    "options": [
+     "3",
+     "4",
+     "5",
+     "6"
+    ]
+   },
+   "304": {
+    "de": "Ab welchem Alter darf man in Brandenburg bei Kommunalwahlen wählen?",
+    "options": [
+     "14",
+     "16",
+     "18",
+     "20"
+    ]
+   },
+   "305": {
+    "de": "Welche Farben hat die Landesflagge von Brandenburg?",
+    "options": [
+     "blau-weiß-rot",
+     "rot-weiß",
+     "grün-weiß-rot",
+     "schwarz-gelb"
+    ]
+   },
+   "306": {
+    "de": "Wo können Sie sich in Brandenburg über politische Themen informieren?",
+    "options": [
+     "bei den Kirchen",
+     "beim Ordnungsamt der Gemeinde",
+     "bei der Landeszentrale für politische Bildung",
+     "bei der Verbraucherzentrale"
+    ]
+   },
+   "307": {
+    "de": "Die Landeshauptstadt von Brandenburg heißt …",
+    "options": [
+     "Potsdam.",
+     "Cottbus.",
+     "Brandenburg.",
+     "Frankfurt/Oder."
+    ]
+   },
+   "308": {
+    "de": "Welches Bundesland ist Brandenburg?",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "309": {
+    "de": "Wie nennt man die Regierungschefin/den Regierungschef in Brandenburg?",
+    "options": [
+     "Erste Ministerin/Erster Minister",
+     "Premierministerin/Premierminister",
+     "Bürgermeisterin/Bürgermeister",
+     "Ministerpräsidentin/Ministerpräsident"
+    ]
+   },
+   "310": {
+    "de": "Welche Ministerin/welchen Minister hat Brandenburg nicht?",
+    "options": [
+     "Justizministerin/Justizminister",
+     "Außenministerin/Außenminister",
+     "Finanzministerin/Finanzminister",
+     "Innenministerin/Innenminister"
+    ]
+   }
+  },
+  "bremen": {
+   "301": {
+    "de": "Welches Wappen gehört zur Freien Hansestadt Bremen?",
+    "options": [
+     "Bild 1",
+     "Bild 2",
+     "Bild 3",
+     "Bild 4"
+    ]
+   },
+   "302": {
+    "de": "Welches ist ein Stadtteil von Bremen?",
+    "options": [
+     "Altona",
+     "Hemelingen",
+     "Pankow",
+     "Babelsberg"
+    ]
+   },
+   "303": {
+    "de": "Für wie viele Jahre wird das Landesparlament in Bremen gewählt?",
+    "options": [
+     "3",
+     "4",
+     "5",
+     "6"
+    ]
+   },
+   "304": {
+    "de": "Ab welchem Alter darf man in Bremen bei den Wahlen zur Bürgerschaft (Landtag) wählen?",
+    "options": [
+     "14",
+     "16",
+     "18",
+     "20"
+    ]
+   },
+   "305": {
+    "de": "Welche Farben hat die Landesflagge von Bremen?",
+    "options": [
+     "blau-weiß-rot",
+     "rot-weiß",
+     "grün-weiß-rot",
+     "schwarz-gold"
+    ]
+   },
+   "306": {
+    "de": "Wo können Sie sich in Bremen über politische Themen informieren?",
+    "options": [
+     "beim Ordnungsamt der Gemeinde",
+     "bei der Landeszentrale für politische Bildung",
+     "bei den Kirchen",
+     "bei der Verbraucherzentrale"
+    ]
+   },
+   "307": {
+    "de": "Was ist ein deutscher Stadtstaat?",
+    "options": [
+     "Bremen",
+     "München",
+     "Frankfurt",
+     "Erfurt"
+    ]
+   },
+   "308": {
+    "de": "Welches Bundesland ist Bremen?",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "309": {
+    "de": "Wie nennt man die Regierungschefin/den Regierungschef des Stadtstaates Bremen?",
+    "options": [
+     "Ministerpräsidentin/Ministerpräsident",
+     "Erste Bürgermeisterin/Erster Bürgermeister",
+     "Präsidentin/Präsident des Senates",
+     "Regierende Bürgermeisterin/Regierender Bürgermeister"
+    ]
+   },
+   "310": {
+    "de": "Welche Senatorin/welchen Senator hat Bremen nicht?",
+    "options": [
+     "Senatorin/Senator für Außenbeziehungen",
+     "Finanzsenatorin/Finanzsenator",
+     "Justizsenatorin/Justizsenator",
+     "Innensenatorin/Innensenator"
+    ]
+   }
+  },
+  "hamburg": {
+   "301": {
+    "de": "Welches Wappen gehört zur Freien und Hansestadt Hamburg?",
+    "options": [
+     "Bild 1",
+     "Bild 2",
+     "Bild 3",
+     "Bild 4"
+    ]
+   },
+   "302": {
+    "de": "Welches ist ein Bezirk von Hamburg?",
+    "options": [
+     "Altona",
+     "Hemelingen",
+     "Pankow",
+     "Mecklenburgische Seenplatte"
+    ]
+   },
+   "303": {
+    "de": "Für wie viele Jahre wird das Landesparlament in Hamburg gewählt?",
+    "options": [
+     "3",
+     "4",
+     "5",
+     "6"
+    ]
+   },
+   "304": {
+    "de": "Ab welchem Alter darf man in Hamburg bei Kommunalwahlen (Wahl der Bezirksversammlungen) wählen?",
+    "options": [
+     "14",
+     "16",
+     "18",
+     "20"
+    ]
+   },
+   "305": {
+    "de": "Welche Farben hat die Landesflagge von Hamburg?",
+    "options": [
+     "blau-weiß-rot",
+     "weiß-rot",
+     "grün-weiß-rot",
+     "schwarz-gelb"
+    ]
+   },
+   "306": {
+    "de": "Wo können Sie sich in Hamburg über politische Themen informieren?",
+    "options": [
+     "beim Ordnungsamt der Gemeinde",
+     "bei der Verbraucherzentrale",
+     "bei den Kirchen",
+     "bei der Landeszentrale für politische Bildung"
+    ]
+   },
+   "307": {
+    "de": "Welches Bundesland ist ein Stadtstaat?",
+    "options": [
+     "Hamburg",
+     "Sachsen",
+     "Bayern",
+     "Thüringen"
+    ]
+   },
+   "308": {
+    "de": "Welches Bundesland ist Hamburg?",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "309": {
+    "de": "Wie nennt man die Regierungschefin/den Regierungschef des Stadtstaates Hamburg?",
+    "options": [
+     "Ministerpräsidentin/Ministerpräsident",
+     "Erste Bürgermeisterin/Erster Bürgermeister",
+     "Regierende Senatorin/Regierender Senator",
+     "Oberbürgermeisterin/Oberbürgermeister"
+    ]
+   },
+   "310": {
+    "de": "Welche Senatorin/welchen Senator hat Hamburg nicht?",
+    "options": [
+     "Justizsenatorin/Justizsenator",
+     "Senatorin/Senator für Außenbeziehungen",
+     "Finanzsenatorin/Finanzsenator",
+     "Innensenatorin/Innensenator"
+    ]
+   }
+  },
+  "hessen": {
+   "301": {
+    "de": "Welches Wappen gehört zum Bundesland Hessen?",
+    "options": [
+     "Bild 1",
+     "Bild 2",
+     "Bild 3",
+     "Bild 4"
+    ]
+   },
+   "302": {
+    "de": "Welches ist ein Landkreis in Hessen?",
+    "options": [
+     "Ammerland",
+     "Altötting",
+     "Prignitz",
+     "Main-Taunus-Kreis"
+    ]
+   },
+   "303": {
+    "de": "Für wie viele Jahre wird der Landtag in Hessen gewählt?",
+    "options": [
+     "3",
+     "4",
+     "5",
+     "6"
+    ]
+   },
+   "304": {
+    "de": "Ab welchem Alter darf man in Hessen bei Kommunalwahlen wählen?",
+    "options": [
+     "14",
+     "16",
+     "18",
+     "20"
+    ]
+   },
+   "305": {
+    "de": "Welche Farben hat die Landesflagge von Hessen?",
+    "options": [
+     "blau-weiß-rot",
+     "rot-weiß",
+     "schwarz-gold",
+     "grün-weiß-rot"
+    ]
+   },
+   "306": {
+    "de": "Wo können Sie sich in Hessen über politische Themen informieren?",
+    "options": [
+     "bei der Landeszentrale für politische Bildung",
+     "bei der Verbraucherzentrale",
+     "beim Ordnungsamt der Gemeinde",
+     "bei den Kirchen"
+    ]
+   },
+   "307": {
+    "de": "Die Landeshauptstadt von Hessen heißt …",
+    "options": [
+     "Kassel.",
+     "Darmstadt.",
+     "Frankfurt.",
+     "Wiesbaden."
+    ]
+   },
+   "308": {
+    "de": "Welches Bundesland ist Hessen?",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "309": {
+    "de": "Wie nennt man die Regierungschefin/den Regierungschef in Hessen?",
+    "options": [
+     "Erste Ministerin/Erster Minister",
+     "Premierministerin/Premierminister",
+     "Bürgermeisterin/Bürgermeister",
+     "Ministerpräsidentin/Ministerpräsident"
+    ]
+   },
+   "310": {
+    "de": "Welche Ministerin/welchen Minister hat Hessen nicht?",
+    "options": [
+     "Justizministerin/Justizminister",
+     "Außenministerin/Außenminister",
+     "Finanzministerin/Finanzminister",
+     "Innenministerin/Innenminister"
+    ]
+   }
+  },
+  "mecklenburg-vorpommern": {
+   "301": {
+    "de": "Welches Wappen gehört zum Bundesland Mecklenburg-Vorpommern?",
+    "options": [
+     "Bild 1",
+     "Bild 2",
+     "Bild 3",
+     "Bild 4"
+    ]
+   },
+   "302": {
+    "de": "Welches ist ein Landkreis in Mecklenburg-Vorpommern?",
+    "options": [
+     "Prignitz",
+     "Mecklenburgische Seenplatte",
+     "Vogtlandkreis",
+     "Rhein-Sieg-Kreis"
+    ]
+   },
+   "303": {
+    "de": "Für wie viele Jahre wird der Landtag in Mecklenburg-Vorpommern gewählt?",
+    "options": [
+     "3",
+     "4",
+     "5",
+     "6"
+    ]
+   },
+   "304": {
+    "de": "Ab welchem Alter darf man in Mecklenburg-Vorpommern bei Kommunalwahlen wählen?",
+    "options": [
+     "14",
+     "16",
+     "18",
+     "20"
+    ]
+   },
+   "305": {
+    "de": "Welche Farben hat die Landesflagge von Mecklenburg-Vorpommern?",
+    "options": [
+     "schwarz-rot-gold",
+     "blau-weiß-gelb-rot",
+     "grün-weiß-rot",
+     "schwarz-gelb"
+    ]
+   },
+   "306": {
+    "de": "Wo können Sie sich in Mecklenburg-Vorpommern über politische Themen informieren?",
+    "options": [
+     "bei der Landeszentrale für politische Bildung",
+     "bei den Kirchen",
+     "beim Ordnungsamt der Gemeinde",
+     "bei der Verbraucherzentrale"
+    ]
+   },
+   "307": {
+    "de": "Die Landeshauptstadt von Mecklenburg-Vorpommern heißt …",
+    "options": [
+     "Greifswald.",
+     "Schwerin.",
+     "Rostock.",
+     "Wismar."
+    ]
+   },
+   "308": {
+    "de": "Welches Bundesland ist Mecklenburg-Vorpommern?",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "309": {
+    "de": "Wie nennt man die Regierungschefin/den Regierungschef in Mecklenburg-Vorpommern?",
+    "options": [
+     "Erste Ministerin/Erster Minister",
+     "Premierministerin/Premierminister",
+     "Bürgermeisterin/Bürgermeister",
+     "Ministerpräsidentin/Ministerpräsident"
+    ]
+   },
+   "310": {
+    "de": "Welche Ministerin/welchen Minister hat Mecklenburg-Vorpommern nicht?",
+    "options": [
+     "Justizministerin/Justizminister",
+     "Außenministerin/Außenminister",
+     "Finanzministerin/Finanzminister",
+     "Innenministerin/Innenminister"
+    ]
+   }
+  },
+  "niedersachsen": {
+   "301": {
+    "de": "Welches Wappen gehört zum Bundesland Niedersachsen?",
+    "options": [
+     "Bild 1",
+     "Bild 2",
+     "Bild 3",
+     "Bild 4"
+    ]
+   },
+   "302": {
+    "de": "Welches ist ein Landkreis in Niedersachsen?",
+    "options": [
+     "Ammerland",
+     "Rhein-Sieg-Kreis",
+     "Nordfriesland",
+     "Vogtlandkreis"
+    ]
+   },
+   "303": {
+    "de": "Für wie viele Jahre wird der Landtag in Niedersachsen gewählt?",
+    "options": [
+     "3",
+     "4",
+     "5",
+     "6"
+    ]
+   },
+   "304": {
+    "de": "Ab welchem Alter darf man in Niedersachsen bei Kommunalwahlen wählen?",
+    "options": [
+     "14",
+     "16",
+     "18",
+     "20"
+    ]
+   },
+   "305": {
+    "de": "Welche Farben hat die Landesflagge von Niedersachsen?",
+    "options": [
+     "weiß-blau",
+     "schwarz-rot-gold",
+     "schwarz-gelb",
+     "blau-weiß-rot"
+    ]
+   },
+   "306": {
+    "de": "Wo können Sie sich in Niedersachsen über politische Themen informieren?",
+    "options": [
+     "bei der Landeszentrale für politische Bildung",
+     "beim Ordnungsamt der Gemeinde",
+     "bei der Verbraucherzentrale",
+     "bei den Kirchen"
+    ]
+   },
+   "307": {
+    "de": "Die Landeshauptstadt von Niedersachsen heißt …",
+    "options": [
+     "Hannover.",
+     "Braunschweig.",
+     "Wolfsburg.",
+     "Osnabrück."
+    ]
+   },
+   "308": {
+    "de": "Welches Bundesland ist Niedersachsen?",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "309": {
+    "de": "Wie nennt man die Regierungschefin/den Regierungschef in Niedersachsen?",
+    "options": [
+     "Erste Ministerin/Erster Minister",
+     "Premierministerin/Premierminister",
+     "Bürgermeisterin/Bürgermeister",
+     "Ministerpräsidentin/Ministerpräsident"
+    ]
+   },
+   "310": {
+    "de": "Welche Ministerin/welchen Minister hat Niedersachsen nicht?",
+    "options": [
+     "Justizministerin/Justizminister",
+     "Außenministerin/Außenminister",
+     "Finanzministerin/Finanzminister",
+     "Innenministerin/Innenminister"
+    ]
+   }
+  },
+  "nordrhein-westfalen": {
+   "301": {
+    "de": "Welches Wappen gehört zum Bundesland Nordrhein-Westfalen?",
+    "options": [
+     "Bild 1",
+     "Bild 2",
+     "Bild 3",
+     "Bild 4"
+    ]
+   },
+   "302": {
+    "de": "Welches ist ein Landkreis in Nordrhein-Westfalen?",
+    "options": [
+     "Ammerland",
+     "Rhein-Sieg-Kreis",
+     "Nordfriesland",
+     "Vogtlandkreis"
+    ]
+   },
+   "303": {
+    "de": "Für wie viele Jahre wird der Landtag in Nordrhein-Westfalen gewählt?",
+    "options": [
+     "3",
+     "4",
+     "5",
+     "6"
+    ]
+   },
+   "304": {
+    "de": "Ab welchem Alter darf man in Nordrhein-Westfalen bei Kommunalwahlen wählen?",
+    "options": [
+     "14",
+     "16",
+     "18",
+     "20"
+    ]
+   },
+   "305": {
+    "de": "Welche Farben hat die Landesflagge von Nordrhein-Westfalen?",
+    "options": [
+     "rot-weiß",
+     "grün-weiß-rot",
+     "schwarz-gold",
+     "blau-weiß-rot"
+    ]
+   },
+   "306": {
+    "de": "Wo können Sie sich in Nordrhein-Westfalen über politische Themen informieren?",
+    "options": [
+     "bei den Kirchen",
+     "beim Ordnungsamt der Gemeinde",
+     "bei der Verbraucherzentrale",
+     "bei der Landeszentrale für politische Bildung"
+    ]
+   },
+   "307": {
+    "de": "Die Landeshauptstadt von Nordrhein-Westfalen heißt …",
+    "options": [
+     "Köln.",
+     "Bonn.",
+     "Düsseldorf.",
+     "Dortmund."
+    ]
+   },
+   "308": {
+    "de": "Welches Bundesland ist Nordrhein-Westfalen?",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "309": {
+    "de": "Wie nennt man die Regierungschefin/den Regierungschef in Nordrhein-Westfalen?",
+    "options": [
+     "Erste Ministerin/Erster Minister",
+     "Premierministerin/Premierminister",
+     "Bürgermeisterin/Bürgermeister",
+     "Ministerpräsidentin/Ministerpräsident"
+    ]
+   },
+   "310": {
+    "de": "Welche Ministerin/welchen Minister hat Nordrhein-Westfalen nicht?",
+    "options": [
+     "Justizministerin/Justizminister",
+     "Außenministerin/Außenminister",
+     "Finanzministerin/Finanzminister",
+     "Innenministerin/Innenminister"
+    ]
+   }
+  },
+  "rheinland-pfalz": {
+   "301": {
+    "de": "Welches Wappen gehört zum Bundesland Rheinland-Pfalz?",
+    "options": [
+     "Bild 1",
+     "Bild 2",
+     "Bild 3",
+     "Bild 4"
+    ]
+   },
+   "302": {
+    "de": "Welches ist ein Landkreis in Rheinland-Pfalz?",
+    "options": [
+     "Westerwaldkreis",
+     "Altötting",
+     "Emsland",
+     "Prignitz"
+    ]
+   },
+   "303": {
+    "de": "Für wie viele Jahre wird der Landtag in Rheinland-Pfalz gewählt?",
+    "options": [
+     "3",
+     "4",
+     "5",
+     "6"
+    ]
+   },
+   "304": {
+    "de": "Ab welchem Alter darf man in Rheinland-Pfalz bei Kommunalwahlen wählen?",
+    "options": [
+     "14",
+     "16",
+     "18",
+     "20"
+    ]
+   },
+   "305": {
+    "de": "Welche Farben hat die Landesflagge von Rheinland-Pfalz?",
+    "options": [
+     "weiß-rot",
+     "schwarz-rot-gold",
+     "schwarz-gelb",
+     "grün-weiß-rot"
+    ]
+   },
+   "306": {
+    "de": "Wo können Sie sich in Rheinland-Pfalz über politische Themen informieren?",
+    "options": [
+     "bei den Kirchen",
+     "bei der Verbraucherzentrale",
+     "beim Ordnungsamt der Gemeinde",
+     "bei der Landeszentrale für politische Bildung"
+    ]
+   },
+   "307": {
+    "de": "Die Landeshauptstadt von Rheinland-Pfalz heißt …",
+    "options": [
+     "Mainz.",
+     "Kaiserslautern.",
+     "Ludwigshafen.",
+     "Koblenz."
+    ]
+   },
+   "308": {
+    "de": "Welches Bundesland ist Rheinland-Pfalz?",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "309": {
+    "de": "Wie nennt man die Regierungschefin/den Regierungschef in Rheinland-Pfalz?",
+    "options": [
+     "Erste Ministerin/Erster Minister",
+     "Premierministerin/Premierminister",
+     "Bürgermeisterin/Bürgermeister",
+     "Ministerpräsidentin/Ministerpräsident"
+    ]
+   },
+   "310": {
+    "de": "Welche Ministerin/welchen Minister hat Rheinland-Pfalz nicht?",
+    "options": [
+     "Justizministerin/Justizminister",
+     "Außenministerin/Außenminister",
+     "Finanzministerin/Finanzminister",
+     "Innenministerin/Innenminister"
+    ]
+   }
+  },
+  "saarland": {
+   "301": {
+    "de": "Welches Wappen gehört zum Bundesland Saarland?",
+    "options": [
+     "Bild 1",
+     "Bild 2",
+     "Bild 3",
+     "Bild 4"
+    ]
+   },
+   "302": {
+    "de": "Welches ist ein Landkreis im Saarland?",
+    "options": [
+     "Mecklenburgische Seenplatte",
+     "Altötting",
+     "Neunkirchen",
+     "Rhein-Sieg-Kreis"
+    ]
+   },
+   "303": {
+    "de": "Für wie viele Jahre wird der Landtag des Saarlandes gewählt?",
+    "options": [
+     "3",
+     "4",
+     "5",
+     "6"
+    ]
+   },
+   "304": {
+    "de": "Ab welchem Alter darf man im Saarland bei Kommunalwahlen wählen?",
+    "options": [
+     "14",
+     "16",
+     "18",
+     "20"
+    ]
+   },
+   "305": {
+    "de": "Welche Farben hat die Landesflagge des Saarlandes?",
+    "options": [
+     "weiß-blau",
+     "schwarz-rot-gold",
+     "schwarz-gelb",
+     "grün-weiß-rot"
+    ]
+   },
+   "306": {
+    "de": "Wo können Sie sich im Saarland über politische Themen informieren?",
+    "options": [
+     "bei den Kirchen",
+     "bei der Landeszentrale für politische Bildung",
+     "bei der Verbraucherzentrale",
+     "beim Ordnungsamt der Gemeinde"
+    ]
+   },
+   "307": {
+    "de": "Die Landeshauptstadt des Saarlandes heißt …",
+    "options": [
+     "Neunkirchen.",
+     "Homburg.",
+     "Saarbrücken.",
+     "Völklingen."
+    ]
+   },
+   "308": {
+    "de": "Welches Bundesland ist das Saarland?",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "309": {
+    "de": "Wie nennt man die Regierungschefin/den Regierungschef des Saarlandes?",
+    "options": [
+     "Erste Ministerin/Erster Minister",
+     "Premierministerin/Premierminister",
+     "Bürgermeisterin/Bürgermeister",
+     "Ministerpräsidentin/Ministerpräsident"
+    ]
+   },
+   "310": {
+    "de": "Welche Ministerin/welchen Minister hat das Saarland nicht?",
+    "options": [
+     "Justizministerin/Justizminister",
+     "Außenministerin/Außenminister",
+     "Finanzministerin/Finanzminister",
+     "Innenministerin/Innenminister"
+    ]
+   }
+  },
+  "sachsen": {
+   "301": {
+    "de": "Welches Wappen gehört zum Freistaat Sachsen?",
+    "options": [
+     "Bild 1",
+     "Bild 2",
+     "Bild 3",
+     "Bild 4"
+    ]
+   },
+   "302": {
+    "de": "Welches ist ein Landkreis in Sachsen?",
+    "options": [
+     "Vogtlandkreis",
+     "Altötting",
+     "Uckermark",
+     "Nordfriesland"
+    ]
+   },
+   "303": {
+    "de": "Für wie viele Jahre wird der Landtag in Sachsen gewählt?",
+    "options": [
+     "3",
+     "4",
+     "5",
+     "6"
+    ]
+   },
+   "304": {
+    "de": "Ab welchem Alter darf man in Sachsen bei Kommunalwahlen wählen?",
+    "options": [
+     "14",
+     "16",
+     "18",
+     "20"
+    ]
+   },
+   "305": {
+    "de": "Welche Farben hat die Landesflagge von Sachsen?",
+    "options": [
+     "blau-weiß-rot",
+     "weiß-grün",
+     "grün-weiß-rot",
+     "schwarz-gelb"
+    ]
+   },
+   "306": {
+    "de": "Wo können Sie sich in Sachsen über politische Themen informieren?",
+    "options": [
+     "bei der Landeszentrale für politische Bildung",
+     "beim Ordnungsamt der Gemeinde",
+     "bei den Kirchen",
+     "bei der Verbraucherzentrale"
+    ]
+   },
+   "307": {
+    "de": "Die Landeshauptstadt von Sachsen heißt …",
+    "options": [
+     "Leipzig.",
+     "Dresden.",
+     "Chemnitz.",
+     "Zwickau."
+    ]
+   },
+   "308": {
+    "de": "Welches Bundesland ist Sachsen?",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "309": {
+    "de": "Wie nennt man die Regierungschefin/den Regierungschef in Sachsen?",
+    "options": [
+     "Erste Ministerin/Erster Minister",
+     "Premierministerin/Premierminister",
+     "Bürgermeisterin/Bürgermeister",
+     "Ministerpräsidentin/Ministerpräsident"
+    ]
+   },
+   "310": {
+    "de": "Welche Ministerin/welchen Minister hat Sachsen nicht?",
+    "options": [
+     "Justizministerin/Justizminister",
+     "Außenministerin/Außenminister",
+     "Finanzministerin/Finanzminister",
+     "Innenministerin/Innenminister"
+    ]
+   }
+  },
+  "sachsen-anhalt": {
+   "301": {
+    "de": "Welches Wappen gehört zum Bundesland Sachsen-Anhalt?",
+    "options": [
+     "Bild 1",
+     "Bild 2",
+     "Bild 3",
+     "Bild 4"
+    ]
+   },
+   "302": {
+    "de": "Welches ist ein Landkreis in Sachsen-Anhalt?",
+    "options": [
+     "Ammerland",
+     "Altötting",
+     "Uckermark",
+     "Börde"
+    ]
+   },
+   "303": {
+    "de": "Für wie viele Jahre wird der Landtag in Sachsen-Anhalt gewählt?",
+    "options": [
+     "3",
+     "4",
+     "5",
+     "6"
+    ]
+   },
+   "304": {
+    "de": "Ab welchem Alter darf man in Sachsen-Anhalt bei Kommunalwahlen wählen?",
+    "options": [
+     "14",
+     "16",
+     "18",
+     "20"
+    ]
+   },
+   "305": {
+    "de": "Welche Farben hat die Landesflagge von Sachsen-Anhalt?",
+    "options": [
+     "blau-weiß-rot",
+     "gelb-schwarz",
+     "grün-weiß-rot",
+     "weiß-rot"
+    ]
+   },
+   "306": {
+    "de": "Wo können Sie sich in Sachsen-Anhalt über politische Themen informieren?",
+    "options": [
+     "bei den Kirchen",
+     "bei der Landeszentrale für politische Bildung",
+     "beim Ordnungsamt der Gemeinde",
+     "bei der Verbraucherzentrale"
+    ]
+   },
+   "307": {
+    "de": "Die Landeshauptstadt von Sachsen-Anhalt heißt …",
+    "options": [
+     "Halle.",
+     "Dessau.",
+     "Magdeburg.",
+     "Wittenberg."
+    ]
+   },
+   "308": {
+    "de": "Welches Bundesland ist Sachsen-Anhalt?",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "309": {
+    "de": "Wie nennt man die Regierungschefin/den Regierungschef in Sachsen-Anhalt?",
+    "options": [
+     "Erste Ministerin/Erster Minister",
+     "Premierministerin/Premierminister",
+     "Bürgermeisterin/Bürgermeister",
+     "Ministerpräsidentin/Ministerpräsident"
+    ]
+   },
+   "310": {
+    "de": "Welche Ministerin/welchen Minister hat Sachsen-Anhalt nicht?",
+    "options": [
+     "Justizministerin/Justizminister",
+     "Außenministerin/Außenminister",
+     "Finanzministerin/Finanzminister",
+     "Innenministerin/Innenminister"
+    ]
+   }
+  },
+  "schleswig-holstein": {
+   "301": {
+    "de": "Welches Wappen gehört zum Bundesland Schleswig-Holstein?",
+    "options": [
+     "Bild 1",
+     "Bild 2",
+     "Bild 3",
+     "Bild 4"
+    ]
+   },
+   "302": {
+    "de": "Welches ist ein Landkreis in Schleswig-Holstein?",
+    "options": [
+     "Ammerland",
+     "Mecklenburgische Seenplatte",
+     "Nordfriesland",
+     "Rhein-Sieg-Kreis"
+    ]
+   },
+   "303": {
+    "de": "Für wie viele Jahre wird der Landtag in Schleswig-Holstein gewählt?",
+    "options": [
+     "3",
+     "4",
+     "5",
+     "6"
+    ]
+   },
+   "304": {
+    "de": "Ab welchem Alter darf man in Schleswig-Holstein bei Kommunalwahlen wählen?",
+    "options": [
+     "14",
+     "16",
+     "18",
+     "20"
+    ]
+   },
+   "305": {
+    "de": "Welche Farben hat die Landesflagge von Schleswig-Holstein?",
+    "options": [
+     "weiß-blau",
+     "blau-weiß-rot",
+     "weiß-rot",
+     "grün-weiß-rot"
+    ]
+   },
+   "306": {
+    "de": "Wo können Sie sich in Schleswig-Holstein über politische Themen informieren?",
+    "options": [
+     "bei der Verbraucherzentrale",
+     "beim Ordnungsamt der Gemeinde",
+     "beim / bei der Landesbeauftragten für politische Bildung",
+     "bei den Kirchen"
+    ]
+   },
+   "307": {
+    "de": "Die Landeshauptstadt von Schleswig-Holstein heißt …",
+    "options": [
+     "Husum.",
+     "Flensburg.",
+     "Lübeck.",
+     "Kiel."
+    ]
+   },
+   "308": {
+    "de": "Welches Bundesland ist Schleswig-Holstein?",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "309": {
+    "de": "Wie nennt man die Regierungschefin/den Regierungschef in Schleswig-Holstein?",
+    "options": [
+     "Erste Ministerin/Erster Minister",
+     "Premierministerin/Premierminister",
+     "Bürgermeisterin/Bürgermeister",
+     "Ministerpräsidentin/Ministerpräsident"
+    ]
+   },
+   "310": {
+    "de": "Welche Ministerin/welchen Minister hat Schleswig-Holstein nicht?",
+    "options": [
+     "Justizministerin/Justizminister",
+     "Außenministerin/Außenminister",
+     "Finanzministerin/Finanzminister",
+     "Innenministerin/Innenminister"
+    ]
+   }
+  },
+  "thueringen": {
+   "301": {
+    "de": "Welches Wappen gehört zum Freistaat Thüringen?",
+    "options": [
+     "Bild 1",
+     "Bild 2",
+     "Bild 3",
+     "Bild 4"
+    ]
+   },
+   "302": {
+    "de": "Welches ist ein Landkreis in Thüringen?",
+    "options": [
+     "Ammerland",
+     "Altötting",
+     "Nordfriesland",
+     "Wartburgkreis"
+    ]
+   },
+   "303": {
+    "de": "Für wie viele Jahre wird der Landtag in Thüringen gewählt?",
+    "options": [
+     "3",
+     "4",
+     "5",
+     "6"
+    ]
+   },
+   "304": {
+    "de": "Ab welchem Alter darf man in Thüringen bei Kommunalwahlen wählen?",
+    "options": [
+     "14",
+     "16",
+     "18",
+     "20"
+    ]
+   },
+   "305": {
+    "de": "Welche Farben hat die Landesflagge von Thüringen?",
+    "options": [
+     "blau-weiß-rot",
+     "weiß-rot",
+     "grün-weiß-rot",
+     "schwarz-gold"
+    ]
+   },
+   "306": {
+    "de": "Wo können Sie sich in Thüringen über politische Themen informieren?",
+    "options": [
+     "bei den Kirchen",
+     "bei der Verbraucherzentrale",
+     "bei der Landeszentrale für politische Bildung",
+     "beim Ordnungsamt der Gemeinde"
+    ]
+   },
+   "307": {
+    "de": "Die Landeshauptstadt von Thüringen heißt …",
+    "options": [
+     "Eisenach.",
+     "Erfurt.",
+     "Gera.",
+     "Jena."
+    ]
+   },
+   "308": {
+    "de": "Welches Bundesland ist Thüringen?",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "309": {
+    "de": "Wie nennt man die Regierungschefin/den Regierungschef in Thüringen?",
+    "options": [
+     "Erste Ministerin/Erster Minister",
+     "Premierministerin/Premierminister",
+     "Bürgermeisterin/Bürgermeister",
+     "Ministerpräsidentin/Ministerpräsident"
+    ]
+   },
+   "310": {
+    "de": "Welche Ministerin/welchen Minister hat Thüringen nicht?",
+    "options": [
+     "Justizministerin/Justizminister",
+     "Außenministerin/Außenminister",
+     "Finanzministerin/Finanzminister",
+     "Innenministerin/Innenminister"
+    ]
+   }
+  }
+ }
+}

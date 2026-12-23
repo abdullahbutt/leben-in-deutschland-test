@@ -13,9 +13,9 @@
 | | Deutsch | اردو |
 |---|---|---|
 | ○ | Jugendlichen. | نوجوانوں کی۔ |
-| ✅ | **Arbeitnehmer und Arbeitnehmerinnen.** | **ملازمین کی۔** |
-| ○ | Rentner und Rentnerinnen. | پنشنرز کی۔ |
-| ○ | Arbeitgeber und Arbeitgeberinnen. | آجروں کی۔ |
+| ✅ | **Arbeitnehmerinnen und Arbeitnehmer.** | **ملازمین کی۔** |
+| ○ | Rentnerinnen und Rentner. | پنشنرز کی۔ |
+| ○ | Arbeitgeberinnen und Arbeitgeber. | آجروں کی۔ |
 
 > **📝 وضاحت:** یونینز (Gewerkschaften) ملازمین (کارکنوں) کے مفادات کی نمائندگی کرتی ہیں، آجروں کے ساتھ اجرت اور کام کی شرائط پر مذاکرات کرتی ہیں۔
 
@@ -28,10 +28,10 @@
 
 | | Deutsch | اردو |
 |---|---|---|
-| ○ | Bundesadler. | وفاقی عقاب۔ |
-| ✅ | **Bundesverdienstkreuz.** | **وفاقی صلیبِ خدمات۔** |
-| ○ | Vaterländischen Verdienstorden. | وطنی صلیبِ خدمات۔ |
-| ○ | Ehrentitel „Held der Deutschen Demokratischen Republik". | اعزازی خطاب "ہیرو آف دی جی ڈی آر"۔ |
+| ✅ | **Bundesverdienstkreuz** | **وفاقی صلیبِ خدمات۔** |
+| ○ | Bundesadler | وفاقی عقاب۔ |
+| ○ | Vaterländischen Verdienstorden | وطنی صلیبِ خدمات۔ |
+| ○ | Ehrentitel „Held der Deutschen Demokratischen Republik“ | اعزازی خطاب "ہیرو آف دی جی ڈی آر"۔ |
 
 > **📝 وضاحت:** بنڈس ورڈینسٹ کروئس (وفاقی صلیبِ خدمات) جرمنی کا سب سے بڑا اعزاز ہے جو نمایاں خدمات پر دیا جاتا ہے؛ باقی آپشنز یا تو علامات ہیں، اعزاز نہیں، یا سابقہ GDR سے تعلق رکھتے ہیں۔
 
@@ -46,7 +46,7 @@
 |---|---|---|
 | ○ | der Bundestagsfraktionen von CDU und CSU | سی ڈی یو اور سی ایس یو کے پارلیمانی گروپوں کے درمیان |
 | ✅ | **von SPD, FDP und Bündnis 90/Die Grünen in einer Regierung** | **ایس پی ڈی، ایف ڈی پی، اور بونڈنس 90/گرینز کا ایک حکومت میں** |
-| ○ | von CSU, Die Linke und Bündnis 90/Die Grünen in einer Regierung | سی ایس یو، دی لنکے اور بونڈنس 90/گرینز کا ایک حکومت میں |
+| ○ | von CSU, Die LINKE und Bündnis 90/Die Grünen in einer Regierung | سی ایس یو، دی لنکے اور بونڈنس 90/گرینز کا ایک حکومت میں |
 | ○ | der Bundestagsfraktionen von CDU und SPD | سی ڈی یو اور ایس پی ڈی کے پارلیمانی گروپوں کے درمیان |
 
 > **📝 وضاحت:** "ٹریفک لائٹ اتحاد" (Ampelkoalition) ایس پی ڈی (سرخ)، ایف ڈی پی (پیلا)، اور بونڈنس 90/گرینز (سبز) کی حکومت کو کہا جاتا ہے — جو ٹریفک لائٹ کے رنگوں سے مماثل ہے۔
@@ -71,7 +71,7 @@
 
 ### Question 105
 
-**🇩🇪** Was ist eine Aufgabe von Wahlhelfern / Wahlhelferinnen in Deutschland?
+**🇩🇪** Was ist eine Aufgabe von Wahlhelferinnen/Wahlhelfern in Deutschland?
 **🇵🇰** جرمنی میں انتخابی معاونین کا ایک فرض کیا ہے؟
 
 | | Deutsch | اردو |
@@ -87,7 +87,7 @@
 
 ### Question 106
 
-**🇩🇪** In Deutschland helfen ehrenamtliche Wahlhelfer und Wahlhelferinnen bei den Wahlen. Was ist eine Aufgabe von Wahlhelfern / Wahlhelferinnen?
+**🇩🇪** In Deutschland helfen ehrenamtliche Wahlhelferinnen und Wahlhelfer bei den Wahlen. Was ist eine Aufgabe von Wahlhelferinnen/Wahlhelfern?
 **🇵🇰** جرمنی میں رضاکار انتخابی معاونین انتخابات میں مدد کرتے ہیں۔ انتخابی معاونین کا ایک فرض کیا ہے؟
 
 | | Deutsch | اردو |
@@ -119,15 +119,15 @@
 
 ### Question 108
 
-**🇩🇪** Bei einer Bundestagswahl in Deutschland darf jeder wählen, der …
-**🇵🇰** جرمنی میں بنڈس ٹاگ کے انتخاب میں ووٹ کون دے سکتا ہے؟
+**🇩🇪** Bei einer Bundestagswahl in Deutschland darf jede/jeder wählen, die/der …
+**🇵🇰** جرمنی میں بنڈس ٹاگ کے انتخاب میں ہر وہ شخص ووٹ دے سکتا ہے جو …
 
 | | Deutsch | اردو |
 |---|---|---|
 | ○ | in der Bundesrepublik Deutschland wohnt und wählen möchte. | جرمنی میں رہتا ہو اور ووٹ دینا چاہتا ہو۔ |
-| ✅ | **Bürger / Bürgerin der Bundesrepublik Deutschland ist und mindestens 18 Jahre alt ist.** | **جرمنی کا شہری ہو اور کم از کم 18 سال کا ہو۔** |
+| ✅ | **Bürgerin/Bürger der Bundesrepublik Deutschland ist und mindestens 18 Jahre alt ist.** | **جرمنی کا شہری ہو اور کم از کم 18 سال کا ہو۔** |
 | ○ | seit mindestens 3 Jahren in der Bundesrepublik Deutschland lebt. | کم از کم 3 سال سے جرمنی میں رہ رہا ہو۔ |
-| ○ | Bürger / Bürgerin der Bundesrepublik Deutschland ist und mindestens 21 Jahre alt ist. | جرمنی کا شہری ہو اور کم از کم 21 سال کا ہو۔ |
+| ○ | Bürgerin/Bürger der Bundesrepublik Deutschland ist und mindestens 21 Jahre alt ist. | جرمنی کا شہری ہو اور کم از کم 21 سال کا ہو۔ |
 
 > **📝 وضاحت:** صرف 18 سال یا اس سے زیادہ عمر کے جرمن شہری بنڈس ٹاگ کے انتخابات میں ووٹ دے سکتے ہیں — صرف رہائش کافی نہیں۔
 
@@ -161,7 +161,7 @@
 | ✅ | **4 Jahre** | **4 سال** |
 | ○ | 5 Jahre | 5 سال |
 
-> **📝 وضاحت:** جیسا کہ سوال 107 میں بتایا گیا، بنڈس ٹاگ کی مدت 4 سال ہے۔
+> **📝 وضاحت:** بنڈس ٹاگ چار سال کے لیے منتخب ہوتی ہے (بنیادی قانون کا آرٹیکل 39)۔ قبل از وقت انتخابات صرف خاص حالات میں ہوتے ہیں، مثلاً جب چانسلر اعتماد کا ووٹ ہار جائے، جیسا کہ فروری 2025 کے انتخابات سے پہلے ہوا۔
 
 ---
 
@@ -206,8 +206,8 @@
 |---|---|---|
 | ✅ | **die meisten Stimmen bekommt.** | **سب سے زیادہ ووٹ حاصل کرتی ہے۔** |
 | ○ | die meisten Männer mehrheitlich gewählt haben. | جسے زیادہ تر مردوں نے ووٹ دیا ہو۔ |
-| ○ | die meisten Stimmen bei den Arbeitern / Arbeiterinnen bekommen hat. | جسے مزدوروں میں سب سے زیادہ ووٹ ملے۔ |
-| ○ | die meisten Erststimmen für ihren Kanzlerkandidaten / ihre Kanzlerkandidatin erhalten hat. | جسے اپنے چانسلر امیدوار کے لیے سب سے زیادہ پہلی ووٹیں ملیں۔ |
+| ○ | die meisten Stimmen bei den Arbeiterinnen/Arbeitern bekommen hat. | جسے مزدوروں میں سب سے زیادہ ووٹ ملے۔ |
+| ○ | die meisten Erststimmen für ihre Kanzlerkandidatin/ihren Kanzlerkandidaten erhalten hat. | جسے اپنے چانسلر امیدوار کے لیے سب سے زیادہ پہلی ووٹیں ملیں۔ |
 
 > **📝 وضاحت:** مجموعی طور پر سب سے زیادہ ووٹ حاصل کرنے والی جماعت (یا اتحاد) جیتتی ہے — کسی مخصوص گروہ یا ووٹ کی قسم پر مبنی نہیں۔
 
@@ -231,7 +231,7 @@
 
 ### Question 115
 
-**🇩🇪** Was bedeutet „aktives Wahlrecht" in Deutschland?
+**🇩🇪** Was bedeutet „aktives Wahlrecht“ in Deutschland?
 **🇵🇰** "فعال حقِ رائے دہی" کا جرمنی میں کیا مطلب ہے؟
 
 | | Deutsch | اردو |
@@ -268,10 +268,10 @@
 
 | | Deutsch | اردو |
 |---|---|---|
-| ○ | 3 % | 3% |
-| ○ | 4 % | 4% |
-| ✅ | **5 %** | **5%** |
-| ○ | 6 % | 6% |
+| ○ | 3% | 3% |
+| ○ | 4% | 4% |
+| ✅ | **5%** | **5%** |
+| ○ | 6% | 6% |
 
 > **📝 وضاحت:** 5% کی حد (5%-Hürde) کے مطابق جماعتوں کو بنڈس ٹاگ میں داخل ہونے کے لیے ملک بھر میں کم از کم 5% دوسری ووٹیں (یا 3 براہ راست حلقے) جیتنی ہوں گی۔
 
@@ -300,8 +300,8 @@
 
 | | Deutsch | اردو |
 |---|---|---|
-| ○ | Alle verurteilten Straftäter / Straftäterinnen dürfen nicht wählen. | تمام مجرم قرار پانے والے ووٹ نہیں دے سکتے۔ |
-| ○ | Wenn ich wählen gehen möchte, muss mein Arbeitgeber / meine Arbeitgeberin mir frei geben. | اگر میں ووٹ دینا چاہوں تو میرے آجر کو مجھے چھٹی دینی ہوگی۔ |
+| ○ | Alle verurteilten Straftäterinnen/Straftäter dürfen nicht wählen. | تمام مجرم قرار پانے والے ووٹ نہیں دے سکتے۔ |
+| ○ | Wenn ich wählen gehen möchte, muss meine Arbeitgeberin/mein Arbeitgeber mir frei geben. | اگر میں ووٹ دینا چاہوں تو میرے آجر کو مجھے چھٹی دینی ہوگی۔ |
 | ✅ | **Jede Person kann ohne Zwang entscheiden, ob sie wählen möchte und wen sie wählen möchte.** | **ہر شخص بغیر کسی جبر کے فیصلہ کر سکتا ہے کہ وہ ووٹ دے گا یا نہیں اور کسے دے گا۔** |
 | ○ | Ich kann frei entscheiden, wo ich wählen gehen möchte. | میں آزادانہ فیصلہ کر سکتا ہوں کہ کہاں ووٹ دینے جاؤں۔ |
 
@@ -332,7 +332,7 @@
 
 | | Deutsch | اردو |
 |---|---|---|
-| ✅ | **5 %-Hürde.** | **5% کی حد۔** |
+| ✅ | **5%-Hürde.** | **5% کی حد۔** |
 | ○ | Zulassungsgrenze. | اجازت کی حد۔ |
 | ○ | Basiswert. | بنیادی قدر۔ |
 | ○ | Richtlinie. | رہنما اصول۔ |
@@ -359,7 +359,7 @@
 
 ### Question 123
 
-**🇩🇪** Was ist in Deutschland die „5 %-Hürde"?
+**🇩🇪** Was ist in Deutschland die „5%-Hürde“?
 **🇵🇰** جرمنی میں "5% کی حد" کیا ہے؟
 
 | | Deutsch | اردو |
@@ -380,10 +380,10 @@
 
 | | Deutsch | اردو |
 |---|---|---|
-| ○ | des Bundeskanzlers / der Bundeskanzlerin. | وفاقی چانسلر کا۔ |
+| ○ | der Bundeskanzlerin/des Bundeskanzlers. | وفاقی چانسلر کا۔ |
 | ○ | der Parlamente der Länder. | ریاستی پارلیمانوں کا۔ |
 | ✅ | **des Parlaments für Deutschland.** | **جرمنی کی پارلیمان کا۔** |
-| ○ | des Bundespräsidenten / der Bundespräsidentin. | وفاقی صدر کا۔ |
+| ○ | der Bundespräsidentin/des Bundespräsidenten. | وفاقی صدر کا۔ |
 
 > **📝 وضاحت:** بنڈس ٹاگ کا انتخاب جرمنی کی قومی پارلیمان (بنڈس ٹاگ خود) کا انتخاب کرتا ہے، چانسلر یا صدر کا براہ راست نہیں۔
 
@@ -396,7 +396,7 @@
 
 | | Deutsch | اردو |
 |---|---|---|
-| ○ | die Bürger und Bürgerinnen zu zwingen, ihre Stimme abzugeben. | شہریوں کو ووٹ ڈالنے پر مجبور کرنا۔ |
+| ○ | die Bürgerinnen und Bürger zu zwingen, ihre Stimme abzugeben. | شہریوں کو ووٹ ڈالنے پر مجبور کرنا۔ |
 | ✅ | **nach dem Willen der Wählermehrheit den Wechsel der Regierung zu ermöglichen.** | **اکثریتی ووٹرز کی خواہش کے مطابق حکومت کی تبدیلی کو ممکن بنانا۔** |
 | ○ | im Land bestehende Gesetze beizubehalten. | ملک میں موجود قوانین کو برقرار رکھنا۔ |
 | ○ | den Armen mehr Macht zu geben. | غریبوں کو زیادہ طاقت دینا۔ |
@@ -407,13 +407,13 @@
 
 ### Question 126
 
-**🇩🇪** Was bekommen wahlberechtigte Bürger und Bürgerinnen in Deutschland vor einer Wahl?
+**🇩🇪** Was bekommen wahlberechtigte Bürgerinnen und Bürger in Deutschland vor einer Wahl?
 **🇵🇰** جرمنی میں ووٹ دینے کے اہل شہریوں کو انتخاب سے پہلے کیا ملتا ہے؟
 
 | | Deutsch | اردو |
 |---|---|---|
 | ✅ | **eine Wahlbenachrichtigung von der Gemeinde** | **بلدیہ سے ووٹنگ نوٹیفیکیشن** |
-| ○ | eine Wahlerlaubnis vom Bundespräsidenten / von der Bundespräsidentin | وفاقی صدر سے ووٹنگ کی اجازت نامہ |
+| ○ | eine Wahlerlaubnis von der Bundespräsidentin/von dem Bundespräsidenten | وفاقی صدر سے ووٹنگ کی اجازت نامہ |
 | ○ | eine Benachrichtigung von der Bundesversammlung | وفاقی کنونشن سے نوٹیفیکیشن |
 | ○ | eine Benachrichtigung vom Pfarramt | پادری کے دفتر سے نوٹیفیکیشن |
 
@@ -423,15 +423,15 @@
 
 ### Question 127
 
-**🇩🇪** Warum gibt es die 5 %-Hürde im Wahlgesetz der Bundesrepublik Deutschland? Es gibt sie, weil …
+**🇩🇪** Warum gibt es die 5%-Hürde im Wahlgesetz der Bundesrepublik Deutschland? Es gibt sie, weil …
 **🇵🇰** جرمن انتخابی قانون میں 5% کی حد کیوں ہے؟ یہ اس لیے ہے کہ …
 
 | | Deutsch | اردو |
 |---|---|---|
 | ○ | die Programme von vielen kleinen Parteien viele Gemeinsamkeiten haben. | بہت سی چھوٹی جماعتوں کے پروگراموں میں کافی مماثلت ہوتی ہے۔ |
-| ○ | die Bürger und Bürgerinnen bei vielen kleinen Parteien die Orientierung verlieren können. | بہت سی چھوٹی جماعتوں کی وجہ سے شہری الجھن کا شکار ہو سکتے ہیں۔ |
+| ○ | die Bürgerinnen und Bürger bei vielen kleinen Parteien die Orientierung verlieren können. | بہت سی چھوٹی جماعتوں کی وجہ سے شہری الجھن کا شکار ہو سکتے ہیں۔ |
 | ✅ | **viele kleine Parteien die Regierungsbildung erschweren.** | **بہت سی چھوٹی جماعتیں حکومت سازی کو مشکل بنا دیتی ہیں۔** |
-| ○ | die kleinen Parteien nicht so viel Geld haben, um die Politiker und Politikerinnen zu bezahlen. | چھوٹی جماعتوں کے پاس سیاستدانوں کو ادائیگی کرنے کے لیے کافی پیسے نہیں ہوتے۔ |
+| ○ | die kleinen Parteien nicht so viel Geld haben, um die Politikerinnen und Politiker zu bezahlen. | چھوٹی جماعتوں کے پاس سیاستدانوں کو ادائیگی کرنے کے لیے کافی پیسے نہیں ہوتے۔ |
 
 > **📝 وضاحت:** یہ حد اس لیے ہے تاکہ جماعتوں کی حد سے زیادہ تقسیم کو روکا جا سکے، جو تاریخی طور پر مستحکم حکومتیں بنانا مشکل بنا دیتی تھی (جیسا کہ ویمار جمہوریہ میں تھا)۔
 
@@ -439,15 +439,15 @@
 
 ### Question 128
 
-**🇩🇪** Parlamentsmitglieder, die von den Bürgern und Bürgerinnen gewählt werden, nennt man …
+**🇩🇪** Parlamentsmitglieder, die von den Bürgerinnen und Bürgern gewählt werden, nennt man …
 **🇵🇰** شہریوں کے منتخب کردہ پارلیمانی اراکین کو کیا کہا جاتا ہے؟
 
 | | Deutsch | اردو |
 |---|---|---|
 | ✅ | **Abgeordnete.** | **ارکانِ پارلیمان۔** |
-| ○ | Kanzler / Kanzlerinnen. | چانسلرز۔ |
-| ○ | Botschafter / Botschafterinnen. | سفراء۔ |
-| ○ | Ministerpräsidenten / Ministerpräsidentinnen. | وزرائے اعلیٰ۔ |
+| ○ | Kanzlerinnen/Kanzler. | چانسلرز۔ |
+| ○ | Botschafterinnen/Botschafter. | سفراء۔ |
+| ○ | Ministerpräsidentinnen/Ministerpräsidenten. | وزرائے اعلیٰ۔ |
 
 > **📝 وضاحت:** منتخب پارلیمانی اراکین کو ابگیارڈنیٹے (Abgeordnete) کہا جاتا ہے۔
 
@@ -460,10 +460,10 @@
 
 | | Deutsch | اردو |
 |---|---|---|
-| ○ | der Bundeskanzler / die Bundeskanzlerin. | وفاقی چانسلر۔ |
-| ○ | der Ministerpräsident / die Ministerpräsidentin eines Bundeslandes. | کسی ریاست کا وزیراعلیٰ۔ |
+| ○ | die Bundeskanzlerin/der Bundeskanzler. | وفاقی چانسلر۔ |
+| ○ | die Ministerpräsidentin/der Ministerpräsident eines Bundeslandes. | کسی ریاست کا وزیراعلیٰ۔ |
 | ✅ | **der Bundestag.** | **بنڈس ٹاگ۔** |
-| ○ | der Bundespräsident / die Bundespräsidentin. | وفاقی صدر۔ |
+| ○ | die Bundespräsidentin/der Bundespräsident. | وفاقی صدر۔ |
 
 > **📝 وضاحت:** شہری براہِ راست بنڈس ٹاگ کا انتخاب کرتے ہیں؛ چانسلر، وزرائے اعلیٰ، اور وفاقی صدر دیگر اداروں کے ذریعے بالواسطہ منتخب ہوتے ہیں۔
 
@@ -483,21 +483,21 @@
 | ○ | 3 | 3 |
 | ○ | 4 | 4 |
 
-> **📝 وضاحت:** ایک درست بیلٹ پیپر میں پہلی ووٹ کے کالم میں بالکل ایک نشان اور دوسری ووٹ کے کالم میں ایک نشان ہوتا ہے — کوئی اور نشان زدہ انداز بیلٹ کو غلط قرار دیتا ہے۔
+> **📝 وضاحت:** آپ کے دو ووٹ ہوتے ہیں: بائیں طرف کسی شخص کے لیے ایک نشان (پہلا ووٹ) اور دائیں طرف کسی جماعت کے لیے ایک نشان (دوسرا ووٹ)۔ بیلٹ پیپر 1 اسی طرح پُر کیا گیا ہے۔ ایک کالم میں ایک سے زیادہ نشان لگانے سے وہ ووٹ منسوخ ہو جاتا ہے، اور بیلٹ پر اضافی تحریر سے بھی۔ ایک کالم خالی چھوڑنے سے صرف وہی ووٹ شمار نہیں ہوتا۔
 
 ---
 
 ### Question 131
 
-**🇩🇪** In Deutschland ist ein Bürgermeister / eine Bürgermeisterin …
+**🇩🇪** In Deutschland ist eine Bürgermeisterin/ein Bürgermeister …
 **🇵🇰** جرمنی میں میئر کیا ہوتا ہے؟
 
 | | Deutsch | اردو |
 |---|---|---|
-| ○ | der Leiter / die Leiterin einer Schule. | اسکول کا سربراہ۔ |
-| ○ | der Chef / die Chefin einer Bank. | بینک کا سربراہ۔ |
+| ○ | die Leiterin/der Leiter einer Schule. | اسکول کا سربراہ۔ |
+| ○ | die Chefin/der Chef einer Bank. | بینک کا سربراہ۔ |
 | ✅ | **das Oberhaupt einer Gemeinde.** | **بلدیہ کا سربراہ۔** |
-| ○ | der / die Vorsitzende einer Partei. | سیاسی جماعت کا سربراہ۔ |
+| ○ | die/der Vorsitzende einer Partei. | سیاسی جماعت کا سربراہ۔ |
 
 > **📝 وضاحت:** میئر بلدیہ (Gemeinde) کا سربراہ ہوتا ہے — نہ کہ اسکول، بینک یا سیاسی جماعت کا۔
 
@@ -510,7 +510,7 @@
 
 | | Deutsch | اردو |
 |---|---|---|
-| ○ | Sie arbeiten als Soldaten / Soldatinnen. | وہ سپاہی کے طور پر کام کرتے ہیں۔ |
+| ○ | Sie arbeiten als Soldatinnen/Soldaten. | وہ سپاہی کے طور پر کام کرتے ہیں۔ |
 | ✅ | **Sie arbeiten freiwillig und unbezahlt in Vereinen und Verbänden.** | **وہ کلبوں اور انجمنوں میں رضاکارانہ اور بلا معاوضہ کام کرتے ہیں۔** |
 | ○ | Sie arbeiten in der Bundesregierung. | وہ وفاقی حکومت میں کام کرتے ہیں۔ |
 | ○ | Sie arbeiten in einem Krankenhaus und verdienen dabei Geld. | وہ ہسپتال میں کام کرتے ہیں اور پیسے کماتے ہیں۔ |
@@ -543,8 +543,8 @@
 | | Deutsch | اردو |
 |---|---|---|
 | ✅ | **Ich beteilige mich an einer Bürgerinitiative für die Erhaltung der Buslinie oder gründe selber eine Initiative.** | **میں بس لائن کے تحفظ کے لیے شہری اقدام میں شامل ہوں یا خود ایک اقدام شروع کروں۔** |
-| ○ | Ich werde Mitglied in einem Sportverein und trainiere Rad fahren. | میں کھیلوں کے کلب میں شامل ہو کر سائیکلنگ کی مشق کرتا ہوں۔ |
-| ○ | Ich wende mich an das Finanzamt, weil ich als Steuerzahler / Steuerzahlerin ein Recht auf die Buslinie habe. | میں ٹیکس آفس سے رجوع کرتا ہوں کیونکہ بطور ٹیکس دہندہ مجھے بس لائن کا حق ہے۔ |
+| ○ | Ich werde Mitglied in einem Sportverein und trainiere Radfahren. | میں کھیلوں کے کلب میں شامل ہو کر سائیکلنگ کی مشق کرتا ہوں۔ |
+| ○ | Ich wende mich an das Finanzamt, weil ich als Steuerzahlerin/Steuerzahler ein Recht auf die Buslinie habe. | میں ٹیکس آفس سے رجوع کرتا ہوں کیونکہ بطور ٹیکس دہندہ مجھے بس لائن کا حق ہے۔ |
 | ○ | Ich schreibe einen Brief an das Forstamt der Gemeinde. | میں بلدیہ کے جنگلات کے دفتر کو خط لکھتا ہوں۔ |
 
 > **📝 وضاحت:** شہری اقدام (Bürgerinitiative) میں شامل ہونا یا اسے قائم کرنا جرمنی میں مقامی معاملات جیسے پبلک ٹرانزٹ کی وکالت کرنے کا تسلیم شدہ اور مؤثر طریقہ ہے۔
@@ -561,7 +561,7 @@
 | ○ | große Unternehmen | بڑی کمپنیاں |
 | ○ | kleine Unternehmen | چھوٹی کمپنیاں |
 | ○ | Selbstständige | خود روزگار افراد |
-| ✅ | **Arbeitnehmer und Arbeitnehmerinnen** | **ملازمین** |
+| ✅ | **Arbeitnehmerinnen und Arbeitnehmer** | **ملازمین** |
 
 > **📝 وضاحت:** یونینز ملازمین (کارکنوں) کی نمائندگی کرتی ہیں، ان کی طرف سے آجروں کے ساتھ مذاکرات کرتی ہیں — کاروبار یا خود روزگار افراد کی نہیں۔
 
@@ -575,8 +575,8 @@
 | | Deutsch | اردو |
 |---|---|---|
 | ○ | falscher Nebenkostenabrechnung. | غلط اضافی اخراجات کے بل۔ |
-| ✅ | **ungerechtfertigter Kündigung durch Ihren Chef / Ihre Chefin.** | **باس کی طرف سے ناجائز برطرفی۔** |
-| ○ | Problemen mit den Nachbarn / Nachbarinnen. | پڑوسیوں کے ساتھ مسائل۔ |
+| ✅ | **ungerechtfertigter Kündigung durch Ihre Chefin/Ihren Chef.** | **باس کی طرف سے ناجائز برطرفی۔** |
+| ○ | Problemen mit den Nachbarinnen/Nachbarn. | پڑوسیوں کے ساتھ مسائل۔ |
 | ○ | Schwierigkeiten nach einem Verkehrsunfall. | ٹریفک حادثے کے بعد مشکلات۔ |
 
 > **📝 وضاحت:** لیبر عدالتیں (Arbeitsgerichte) ملازمت کے تنازعات جیسے ناجائز برطرفی کو نمٹاتی ہیں — نہ کہ بلوں، پڑوسیوں کے تنازعات، یا ٹریفک حادثات کو۔
@@ -601,15 +601,15 @@
 
 ### Question 138
 
-**🇩🇪** Was kann ich in Deutschland machen, wenn mir mein Arbeitgeber / meine Arbeitgeberin zu Unrecht gekündigt hat?
+**🇩🇪** Was kann ich in Deutschland machen, wenn mir meine Arbeitgeberin/mein Arbeitgeber zu Unrecht gekündigt hat?
 **🇵🇰** اگر جرمنی میں میرا آجر مجھے ناجائز طور پر برطرف کر دے تو میں کیا کر سکتا ہوں؟
 
 | | Deutsch | اردو |
 |---|---|---|
-| ○ | weiter arbeiten und freundlich zum Chef / zur Chefin sein | کام جاری رکھنا اور باس سے دوستانہ رویہ رکھنا |
-| ○ | ein Mahnverfahren gegen den Arbeitgeber / die Arbeitgeberin führen | آجر کے خلاف تقاضائے قرض کا عمل شروع کرنا |
+| ○ | weiterarbeiten und freundlich zur Chefin/zum Chef sein | کام جاری رکھنا اور باس سے دوستانہ رویہ رکھنا |
+| ○ | ein Mahnverfahren gegen die Arbeitgeberin/den Arbeitgeber führen | آجر کے خلاف تقاضائے قرض کا عمل شروع کرنا |
 | ✅ | **Kündigungsschutzklage erheben** | **برطرفی کے تحفظ کا مقدمہ دائر کرنا** |
-| ○ | den Arbeitgeber / die Arbeitgeberin bei der Polizei anzeigen | آجر کے خلاف پولیس میں رپورٹ درج کرانا |
+| ○ | die Arbeitgeberin/den Arbeitgeber bei der Polizei anzeigen | آجر کے خلاف پولیس میں رپورٹ درج کرانا |
 
 > **📝 وضاحت:** درست قانونی حل برطرفی کے تحفظ کا مقدمہ (Kündigungsschutzklage) ہے جو لیبر عدالت میں دائر کیا جاتا ہے — پولیس رپورٹ یا قرض کا دعویٰ نہیں۔
 
@@ -633,15 +633,15 @@
 
 ### Question 140
 
-**🇩🇪** Was macht ein Schöffe / eine Schöffin in Deutschland? Er / Sie …
+**🇩🇪** Was macht eine Schöffin/ein Schöffe in Deutschland? Sie/Er …
 **🇵🇰** جرمنی میں ایک عوامی جج (Schöffe) کیا کرتا ہے؟ وہ …
 
 | | Deutsch | اردو |
 |---|---|---|
-| ✅ | **entscheidet mit Richtern / Richterinnen über Schuld und Strafe.** | **ججز کے ساتھ مل کر جرم اور سزا کا فیصلہ کرتا ہے۔** |
-| ○ | gibt Bürgern / Bürgerinnen rechtlichen Rat. | شہریوں کو قانونی مشورہ دیتا ہے۔ |
+| ✅ | **entscheidet mit Richterinnen/Richtern über Schuld und Strafe.** | **ججز کے ساتھ مل کر جرم اور سزا کا فیصلہ کرتا ہے۔** |
+| ○ | gibt Bürgerinnen/Bürgern rechtlichen Rat. | شہریوں کو قانونی مشورہ دیتا ہے۔ |
 | ○ | stellt Urkunden aus. | سرکاری دستاویزات جاری کرتا ہے۔ |
-| ○ | verteidigt den Angeklagten / die Angeklagte. | ملزم کا دفاع کرتا ہے۔ |
+| ○ | verteidigt die Angeklagte/den Angeklagten. | ملزم کا دفاع کرتا ہے۔ |
 
 > **📝 وضاحت:** شوفے (عوامی جج) ایک شہری رضاکار ہوتا ہے جو پیشہ ور ججوں کے ساتھ بیٹھ کر جرم اور سزا پر ووٹ دیتا ہے — یہ قانونی مشیر یا وکیلِ صفائی نہیں۔
 
@@ -654,10 +654,10 @@
 
 | | Deutsch | اردو |
 |---|---|---|
-| ✅ | **ein Rechtsanwalt / eine Rechtsanwältin** | **ایک وکیل** |
-| ○ | ein Richter / eine Richterin | ایک جج |
-| ○ | ein Schöffe / eine Schöffin | ایک عوامی جج |
-| ○ | ein Staatsanwalt / eine Staatsanwältin | ایک سرکاری وکیل |
+| ✅ | **eine Rechtsanwältin/ein Rechtsanwalt** | **ایک وکیل** |
+| ○ | eine Richterin/ein Richter | ایک جج |
+| ○ | eine Schöffin/ein Schöffe | ایک عوامی جج |
+| ○ | eine Staatsanwältin/ein Staatsanwalt | ایک سرکاری وکیل |
 
 > **📝 وضاحت:** وکیل (Rechtsanwalt) موکلین کو مشورہ دیتا ہے اور قانونی طور پر ان کی نمائندگی کرتا ہے — ججز، عوامی ججز، اور سرکاری وکلاء عدالت میں مختلف، غیر جانبدار کردار رکھتے ہیں۔
 
@@ -665,12 +665,12 @@
 
 ### Question 142
 
-**🇩🇪** Was ist die Hauptaufgabe eines Richters / einer Richterin in Deutschland? Ein Richter / eine Richterin …
+**🇩🇪** Was ist die Hauptaufgabe einer Richterin/eines Richters in Deutschland? Eine Richterin/ein Richter …
 **🇵🇰** جرمنی میں جج کا بنیادی فرض کیا ہے؟ ایک جج …
 
 | | Deutsch | اردو |
 |---|---|---|
-| ○ | vertritt Bürger und Bürgerinnen vor einem Gericht. | عدالت میں شہریوں کی نمائندگی کرتا ہے۔ |
+| ○ | vertritt Bürgerinnen und Bürger vor einem Gericht. | عدالت میں شہریوں کی نمائندگی کرتا ہے۔ |
 | ✅ | **arbeitet an einem Gericht und spricht Urteile.** | **عدالت میں کام کرتا ہے اور فیصلے سناتا ہے۔** |
 | ○ | ändert Gesetze. | قوانین تبدیل کرتا ہے۔ |
 | ○ | betreut Jugendliche vor Gericht. | عدالت میں نوجوانوں کی دیکھ بھال کرتا ہے۔ |
@@ -681,7 +681,7 @@
 
 ### Question 143
 
-**🇩🇪** Ein Richter / eine Richterin in Deutschland gehört zur …
+**🇩🇪** Eine Richterin/ein Richter in Deutschland gehört zur …
 **🇵🇰** جرمنی میں جج کس شاخ کا تعلق رکھتا ہے؟
 
 | | Deutsch | اردو |
@@ -697,7 +697,7 @@
 
 ### Question 144
 
-**🇩🇪** Ein Richter / eine Richterin gehört in Deutschland zur …
+**🇩🇪** Eine Richterin/ein Richter gehört in Deutschland zur …
 **🇵🇰** جرمنی میں جج کس اختیار کا حصہ ہے؟
 
 | | Deutsch | اردو |
@@ -713,15 +713,15 @@
 
 ### Question 145
 
-**🇩🇪** In Deutschland wird die Staatsgewalt geteilt. Für welche Staatsgewalt arbeitet ein Richter / eine Richterin? Für die …
+**🇩🇪** In Deutschland wird die Staatsgewalt geteilt. Für welche Staatsgewalt arbeitet eine Richterin/ein Richter? Für die …
 **🇵🇰** جرمنی میں ریاستی طاقت کو تقسیم کیا گیا ہے۔ جج کس ریاستی طاقت کے لیے کام کرتا ہے؟
 
 | | Deutsch | اردو |
 |---|---|---|
-| ✅ | **Judikative.** | **عدلیہ۔** |
-| ○ | Exekutive. | انتظامیہ۔ |
-| ○ | Presse. | پریس۔ |
-| ○ | Legislative. | مقننہ۔ |
+| ✅ | **Judikative** | **عدلیہ۔** |
+| ○ | Exekutive | انتظامیہ۔ |
+| ○ | Presse | پریس۔ |
+| ○ | Legislative | مقننہ۔ |
 
 > **📝 وضاحت:** ججز عدلیہ (Judikative) کا حصہ ہیں، جو قانون کی تشریح اور اطلاق کے لیے ذمہ دار ریاستی طاقت کی شاخ ہے — انتظامیہ، مقننہ، یا پریس (جو ریاستی طاقت کی شاخ ہی نہیں) سے مختلف۔
 
@@ -744,7 +744,7 @@
 
 ### Question 147
 
-**🇩🇪** Was ist die Arbeit eines Richters / einer Richterin in Deutschland?
+**🇩🇪** Was ist die Arbeit einer Richterin/eines Richters in Deutschland?
 **🇵🇰** جرمنی میں جج کا کام کیا ہے؟
 
 | | Deutsch | اردو |
@@ -784,7 +784,7 @@
 | ○ | ein jüdisches Fest besuchen | یہودی تہوار میں شرکت کرنا |
 | ○ | die israelische Regierung kritisieren | اسرائیلی حکومت پر تنقید کرنا |
 | ✅ | **den Holocaust leugnen** | **ہولوکاسٹ سے انکار کرنا** |
-| ○ | gegen Juden Fußball spielen | یہودیوں کے خلاف فٹبال کھیلنا |
+| ○ | gegen Juden Fußball spielen. | یہودیوں کے خلاف فٹبال کھیلنا |
 
 > **📝 وضاحت:** ہولوکاسٹ سے انکار سام دشمنی کی واضح مثال ہے اور جرمنی میں مجرمانہ جرم ہے۔ اہم فرق: یہودی تہواروں میں شرکت، اسرائیلی حکومتی پالیسیوں پر تنقید، اور یہودیوں کے ساتھ کھیلنا سب عام اور قابل قبول سرگرمیاں ہیں۔ اسرائیلی حکومت کی پالیسی پر تنقید سام دشمنی نہیں ہے۔
 
@@ -792,13 +792,13 @@
 
 ### Question 150
 
-**🇩🇪** Ein Gerichtsschöffe / eine Gerichtsschöffin in Deutschland ist …
+**🇩🇪** Eine Gerichtsschöffin/ein Gerichtsschöffe in Deutschland ist …
 **🇵🇰** جرمنی میں عدالتی عوامی جج کیا ہوتا ہے؟
 
 | | Deutsch | اردو |
 |---|---|---|
-| ○ | der Stellvertreter / die Stellvertreterin des Stadtoberhaupts. | شہر کے سربراہ کا نائب۔ |
-| ✅ | **ein ehrenamtlicher Richter / eine ehrenamtliche Richterin.** | **ایک رضاکار (اعزازی) جج۔** |
+| ○ | die Stellvertreterin/der Stellvertreter des Stadtoberhaupts. | شہر کے سربراہ کا نائب۔ |
+| ✅ | **eine ehrenamtliche Richterin/ein ehrenamtlicher Richter.** | **ایک رضاکار (اعزازی) جج۔** |
 | ○ | ein Mitglied eines Gemeinderats. | بلدیاتی کونسل کا رکن۔ |
 | ○ | eine Person, die Jura studiert hat. | ایک شخص جس نے قانون پڑھا ہو۔ |
 

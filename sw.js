@@ -13,7 +13,7 @@
 
 // Cache key includes a build timestamp so every deploy invalidates the cache.
 // The build timestamp is replaced at build time by build.js.
-const CACHE_VERSION = '2026-12-14T18-10-39-190Z';
+const CACHE_VERSION = '2026-12-23T19-20-00-834Z';
 const CACHE_NAME = `gct-cache-${CACHE_VERSION}`;
 
 // The shell, pre-cached on install (small: root pages, assets, icons)
@@ -23,11 +23,11 @@ const PRECACHE_URLS = [
   './quiz.html',
   './assets/bootstrap.css?v=f1789c22c2',
   './assets/flags.css?v=3e425316da',
-  './assets/core.js?v=da90bb1773',
-  './assets/page.js?v=0b0976b52d',
+  './assets/core.js?v=0f28039127',
+  './assets/page.js?v=f67f322664',
   './assets/site.css?v=fc38859e3e',
-  './assets/quiz.css?v=070af1df49',
-  './assets/quiz.js?v=3f6bd3bbc7',
+  './assets/quiz.css?v=3a65871ee6',
+  './assets/quiz.js?v=d414918c78',
   './assets/home.css?v=60dbd3c65b',
   './assets/home.js?v=725488ea1f',
   './assets/privacy.css?v=e24ff4103e',
@@ -72,7 +72,7 @@ const LANG_URLS = {
     "./en/schleswig-holstein.html",
     "./en/thueringen.html",
     "./en/LICENSE-CONTENT.html",
-    "./quiz-data/en.json?v=533ca7c2af"
+    "./quiz-data/en.json?v=f5bd77628a"
   ],
   "ur": [
     "./ur/",
@@ -99,7 +99,7 @@ const LANG_URLS = {
     "./ur/schleswig-holstein.html",
     "./ur/thueringen.html",
     "./ur/LICENSE-CONTENT.html",
-    "./quiz-data/ur.json?v=1150e3fa93"
+    "./quiz-data/ur.json?v=019ca25313"
   ],
   "ar": [
     "./ar/",
@@ -126,7 +126,7 @@ const LANG_URLS = {
     "./ar/schleswig-holstein.html",
     "./ar/thueringen.html",
     "./ar/LICENSE-CONTENT.html",
-    "./quiz-data/ar.json?v=65790c03b8"
+    "./quiz-data/ar.json?v=af6a776ed4"
   ],
   "de": [
     "./de/",
@@ -153,7 +153,7 @@ const LANG_URLS = {
     "./de/schleswig-holstein.html",
     "./de/thueringen.html",
     "./de/LICENSE-CONTENT.html",
-    "./quiz-data/de.json?v=7a0780524c"
+    "./quiz-data/de.json?v=a3f3273a11"
   ],
   "tr": [
     "./tr/",
@@ -180,7 +180,7 @@ const LANG_URLS = {
     "./tr/schleswig-holstein.html",
     "./tr/thueringen.html",
     "./tr/LICENSE-CONTENT.html",
-    "./quiz-data/tr.json?v=224a950018"
+    "./quiz-data/tr.json?v=9531629072"
   ],
   "ru": [
     "./ru/",
@@ -207,7 +207,7 @@ const LANG_URLS = {
     "./ru/schleswig-holstein.html",
     "./ru/thueringen.html",
     "./ru/LICENSE-CONTENT.html",
-    "./quiz-data/ru.json?v=b654201f3d"
+    "./quiz-data/ru.json?v=462643baec"
   ],
   "uk": [
     "./uk/",
@@ -234,7 +234,7 @@ const LANG_URLS = {
     "./uk/schleswig-holstein.html",
     "./uk/thueringen.html",
     "./uk/LICENSE-CONTENT.html",
-    "./quiz-data/uk.json?v=b7b56bc32d"
+    "./quiz-data/uk.json?v=ed5508fb23"
   ],
   "fa": [
     "./fa/",
@@ -261,7 +261,7 @@ const LANG_URLS = {
     "./fa/schleswig-holstein.html",
     "./fa/thueringen.html",
     "./fa/LICENSE-CONTENT.html",
-    "./quiz-data/fa.json?v=db5881af23"
+    "./quiz-data/fa.json?v=19c850e38a"
   ]
 };
 
@@ -303,9 +303,9 @@ self.addEventListener('activate', (event) => {
     }
     await Promise.all(oldKeys.map((k) => caches.delete(k)));
     await self.clients.claim();
-    // Tell every open client that a new SW just took over so the page can show
-    // an "update available — tap to refresh" banner.
-    const allClients = await self.clients.matchAll({ includeUncontrolled: true });
+    // An older version was replaced: tell every open page, which then shows the
+    // "new version - refresh" banner. (On a first visit there is nothing to refresh.)
+    const allClients = oldKeys.length ? await self.clients.matchAll({ includeUncontrolled: true }) : [];
     for (const c of allClients) {
       c.postMessage({ type: 'SW_UPDATED', version: CACHE_VERSION });
     }
@@ -313,11 +313,7 @@ self.addEventListener('activate', (event) => {
   })());
 });
 
-// Allow page to ask SW to skip waiting (used when user taps "Refresh now")
 self.addEventListener('message', (event) => {
-  if (event.data && event.data.type === 'SKIP_WAITING') {
-    self.skipWaiting();
-  }
   // A page of language X was opened: keep all of X's pages and quiz data offline
   if (event.data && event.data.type === 'CACHE_LANG') {
     event.waitUntil(cacheLanguage(event.data.lang));

@@ -13,9 +13,9 @@
 | | Deutsch | العربية |
 |---|---|---|
 | ○ | Jugendlichen. | الشباب. |
-| ✅ | **Arbeitnehmer und Arbeitnehmerinnen.** | **الموظفين.** |
-| ○ | Rentner und Rentnerinnen. | المتقاعدين. |
-| ○ | Arbeitgeber und Arbeitgeberinnen. | أصحاب العمل. |
+| ✅ | **Arbeitnehmerinnen und Arbeitnehmer.** | **الموظفين.** |
+| ○ | Rentnerinnen und Rentner. | المتقاعدين. |
+| ○ | Arbeitgeberinnen und Arbeitgeber. | أصحاب العمل. |
 
 > **📝 الشرح:** تمثل النقابات (Gewerkschaften) مصالح الموظفين (العمال)، وتتفاوض مع أصحاب العمل حول الأجور وظروف العمل.
 
@@ -28,10 +28,10 @@
 
 | | Deutsch | العربية |
 |---|---|---|
-| ○ | Bundesadler. | النسر الاتحادي. |
-| ✅ | **Bundesverdienstkreuz.** | **وسام الاستحقاق الاتحادي.** |
-| ○ | Vaterländischen Verdienstorden. | وسام الاستحقاق الوطني. |
-| ○ | Ehrentitel „Held der Deutschen Demokratischen Republik". | اللقب الفخري "بطل جمهورية ألمانيا الديمقراطية". |
+| ✅ | **Bundesverdienstkreuz** | **وسام الاستحقاق الاتحادي.** |
+| ○ | Bundesadler | النسر الاتحادي. |
+| ○ | Vaterländischen Verdienstorden | وسام الاستحقاق الوطني. |
+| ○ | Ehrentitel „Held der Deutschen Demokratischen Republik“ | اللقب الفخري "بطل جمهورية ألمانيا الديمقراطية". |
 
 > **📝 الشرح:** وسام الاستحقاق الاتحادي (Bundesverdienstkreuz) هو أعلى وسام في ألمانيا للإنجازات المتميزة؛ أما الخيارات الأخرى فهي إما رموز وليست أوسمة، أو تعود لجمهورية ألمانيا الديمقراطية السابقة.
 
@@ -46,7 +46,7 @@
 |---|---|---|
 | ○ | der Bundestagsfraktionen von CDU und CSU | بين كتلتي CDU وCSU البرلمانيتين |
 | ✅ | **von SPD, FDP und Bündnis 90/Die Grünen in einer Regierung** | **بين SPD وFDP وتحالف 90/الخضر في حكومة واحدة** |
-| ○ | von CSU, Die Linke und Bündnis 90/Die Grünen in einer Regierung | بين CSU وDie Linke وتحالف 90/الخضر في حكومة واحدة |
+| ○ | von CSU, Die LINKE und Bündnis 90/Die Grünen in einer Regierung | بين CSU وDie Linke وتحالف 90/الخضر في حكومة واحدة |
 | ○ | der Bundestagsfraktionen von CDU und SPD | بين كتلتي CDU وSPD البرلمانيتين |
 
 > **📝 الشرح:** يشير "ائتلاف إشارة المرور" (Ampelkoalition) إلى حكومة تضم SPD (أحمر)، وFDP (أصفر)، وتحالف 90/الخضر (أخضر) — بما يتوافق مع ألوان إشارة المرور.
@@ -71,7 +71,7 @@
 
 ### Question 105
 
-**🇩🇪** Was ist eine Aufgabe von Wahlhelfern / Wahlhelferinnen in Deutschland?
+**🇩🇪** Was ist eine Aufgabe von Wahlhelferinnen/Wahlhelfern in Deutschland?
 **🇸🇦** ما هي إحدى مهام مساعدي الانتخابات في ألمانيا؟
 
 | | Deutsch | العربية |
@@ -87,7 +87,7 @@
 
 ### Question 106
 
-**🇩🇪** In Deutschland helfen ehrenamtliche Wahlhelfer und Wahlhelferinnen bei den Wahlen. Was ist eine Aufgabe von Wahlhelfern / Wahlhelferinnen?
+**🇩🇪** In Deutschland helfen ehrenamtliche Wahlhelferinnen und Wahlhelfer bei den Wahlen. Was ist eine Aufgabe von Wahlhelferinnen/Wahlhelfern?
 **🇸🇦** في ألمانيا، يساعد متطوعون في الانتخابات. ما هي إحدى مهام مساعدي الانتخابات؟
 
 | | Deutsch | العربية |
@@ -119,15 +119,15 @@
 
 ### Question 108
 
-**🇩🇪** Bei einer Bundestagswahl in Deutschland darf jeder wählen, der …
-**🇸🇦** في انتخابات البوندستاغ في ألمانيا، يجوز لكل من …
+**🇩🇪** Bei einer Bundestagswahl in Deutschland darf jede/jeder wählen, die/der …
+**🇸🇦** في انتخابات البوندستاغ في ألمانيا، يجوز التصويت لكل من …
 
 | | Deutsch | العربية |
 |---|---|---|
 | ○ | in der Bundesrepublik Deutschland wohnt und wählen möchte. | يقيم في ألمانيا ويرغب في التصويت. |
-| ✅ | **Bürger / Bürgerin der Bundesrepublik Deutschland ist und mindestens 18 Jahre alt ist.** | **مواطن ألماني ويبلغ 18 عامًا على الأقل.** |
+| ✅ | **Bürgerin/Bürger der Bundesrepublik Deutschland ist und mindestens 18 Jahre alt ist.** | **مواطن ألماني ويبلغ 18 عامًا على الأقل.** |
 | ○ | seit mindestens 3 Jahren in der Bundesrepublik Deutschland lebt. | يقيم في ألمانيا منذ 3 سنوات على الأقل. |
-| ○ | Bürger / Bürgerin der Bundesrepublik Deutschland ist und mindestens 21 Jahre alt ist. | مواطن ألماني ويبلغ 21 عامًا على الأقل. |
+| ○ | Bürgerin/Bürger der Bundesrepublik Deutschland ist und mindestens 21 Jahre alt ist. | مواطن ألماني ويبلغ 21 عامًا على الأقل. |
 
 > **📝 الشرح:** فقط المواطنون الألمان البالغون 18 عامًا فأكثر يمكنهم التصويت في انتخابات البوندستاغ — الإقامة وحدها لا تكفي.
 
@@ -161,7 +161,7 @@
 | ✅ | **4 Jahre** | **4 سنوات** |
 | ○ | 5 Jahre | 5 سنوات |
 
-> **📝 الشرح:** كما في السؤال 107، مدة ولاية البوندستاغ هي 4 سنوات.
+> **📝 الشرح:** يُنتخب البوندستاغ لمدة أربع سنوات (المادة 39 من القانون الأساسي). ولا تُجرى انتخابات مبكرة إلا في حالات خاصة، مثلاً عندما يخسر المستشار التصويت على الثقة، كما حدث قبل انتخابات فبراير 2025.
 
 ---
 
@@ -206,8 +206,8 @@
 |---|---|---|
 | ✅ | **die meisten Stimmen bekommt.** | **يحصل على أكبر عدد من الأصوات.** |
 | ○ | die meisten Männer mehrheitlich gewählt haben. | صوّت له معظم الرجال. |
-| ○ | die meisten Stimmen bei den Arbeitern / Arbeiterinnen bekommen hat. | حصل على أكبر عدد من أصوات العمال. |
-| ○ | die meisten Erststimmen für ihren Kanzlerkandidaten / ihre Kanzlerkandidatin erhalten hat. | حصل على أكبر عدد من الأصوات الأولى لمرشحه للمستشارية. |
+| ○ | die meisten Stimmen bei den Arbeiterinnen/Arbeitern bekommen hat. | حصل على أكبر عدد من أصوات العمال. |
+| ○ | die meisten Erststimmen für ihre Kanzlerkandidatin/ihren Kanzlerkandidaten erhalten hat. | حصل على أكبر عدد من الأصوات الأولى لمرشحه للمستشارية. |
 
 > **📝 الشرح:** يفوز الحزب (أو الائتلاف) الذي يحصل على أكبر عدد إجمالي من الأصوات — وليس بناءً على فئة سكانية معينة أو نوع تصويت واحد.
 
@@ -231,7 +231,7 @@
 
 ### Question 115
 
-**🇩🇪** Was bedeutet „aktives Wahlrecht" in Deutschland?
+**🇩🇪** Was bedeutet „aktives Wahlrecht“ in Deutschland?
 **🇸🇦** ماذا يعني "حق التصويت الفعلي" في ألمانيا؟
 
 | | Deutsch | العربية |
@@ -268,10 +268,10 @@
 
 | | Deutsch | العربية |
 |---|---|---|
-| ○ | 3 % | 3% |
-| ○ | 4 % | 4% |
-| ✅ | **5 %** | **5%** |
-| ○ | 6 % | 6% |
+| ○ | 3% | 3% |
+| ○ | 4% | 4% |
+| ✅ | **5%** | **5%** |
+| ○ | 6% | 6% |
 
 > **📝 الشرح:** تتطلب عتبة الـ5% (5%-Hürde) أن يفوز الحزب بنسبة 5% على الأقل من الأصوات الثانية على مستوى البلاد (أو 3 مقاعد دوائر مباشرة) لدخول البوندستاغ.
 
@@ -300,8 +300,8 @@
 
 | | Deutsch | العربية |
 |---|---|---|
-| ○ | Alle verurteilten Straftäter / Straftäterinnen dürfen nicht wählen. | لا يجوز لجميع المجرمين المدانين التصويت. |
-| ○ | Wenn ich wählen gehen möchte, muss mein Arbeitgeber / meine Arbeitgeberin mir frei geben. | إذا أردت التصويت، يجب على صاحب العمل منحي إجازة. |
+| ○ | Alle verurteilten Straftäterinnen/Straftäter dürfen nicht wählen. | لا يجوز لجميع المجرمين المدانين التصويت. |
+| ○ | Wenn ich wählen gehen möchte, muss meine Arbeitgeberin/mein Arbeitgeber mir frei geben. | إذا أردت التصويت، يجب على صاحب العمل منحي إجازة. |
 | ✅ | **Jede Person kann ohne Zwang entscheiden, ob sie wählen möchte und wen sie wählen möchte.** | **يمكن لكل شخص أن يقرر دون إكراه ما إذا كان سيصوت ولمن.** |
 | ○ | Ich kann frei entscheiden, wo ich wählen gehen möchte. | يمكنني أن أقرر بحرية أين أذهب للتصويت. |
 
@@ -332,7 +332,7 @@
 
 | | Deutsch | العربية |
 |---|---|---|
-| ✅ | **5 %-Hürde.** | **عتبة الـ5%.** |
+| ✅ | **5%-Hürde.** | **عتبة الـ5%.** |
 | ○ | Zulassungsgrenze. | حد القبول. |
 | ○ | Basiswert. | القيمة الأساسية. |
 | ○ | Richtlinie. | التوجيه. |
@@ -359,7 +359,7 @@
 
 ### Question 123
 
-**🇩🇪** Was ist in Deutschland die „5 %-Hürde"?
+**🇩🇪** Was ist in Deutschland die „5%-Hürde“?
 **🇸🇦** ما هي "عتبة الـ5%" في ألمانيا؟
 
 | | Deutsch | العربية |
@@ -380,10 +380,10 @@
 
 | | Deutsch | العربية |
 |---|---|---|
-| ○ | des Bundeskanzlers / der Bundeskanzlerin. | المستشار الاتحادي. |
+| ○ | der Bundeskanzlerin/des Bundeskanzlers. | المستشار الاتحادي. |
 | ○ | der Parlamente der Länder. | برلمانات الولايات. |
 | ✅ | **des Parlaments für Deutschland.** | **برلمان ألمانيا.** |
-| ○ | des Bundespräsidenten / der Bundespräsidentin. | الرئيس الاتحادي. |
+| ○ | der Bundespräsidentin/des Bundespräsidenten. | الرئيس الاتحادي. |
 
 > **📝 الشرح:** تنتخب انتخابات البوندستاغ البرلمان الوطني الألماني (البوندستاغ نفسه)، وليس المستشار أو الرئيس مباشرة.
 
@@ -396,7 +396,7 @@
 
 | | Deutsch | العربية |
 |---|---|---|
-| ○ | die Bürger und Bürgerinnen zu zwingen, ihre Stimme abzugeben. | إجبار المواطنين على الإدلاء بأصواتهم. |
+| ○ | die Bürgerinnen und Bürger zu zwingen, ihre Stimme abzugeben. | إجبار المواطنين على الإدلاء بأصواتهم. |
 | ✅ | **nach dem Willen der Wählermehrheit den Wechsel der Regierung zu ermöglichen.** | **إتاحة تغيير الحكومة وفقًا لإرادة أغلبية الناخبين.** |
 | ○ | im Land bestehende Gesetze beizubehalten. | الحفاظ على القوانين القائمة في البلاد. |
 | ○ | den Armen mehr Macht zu geben. | منح الفقراء سلطة أكبر. |
@@ -407,13 +407,13 @@
 
 ### Question 126
 
-**🇩🇪** Was bekommen wahlberechtigte Bürger und Bürgerinnen in Deutschland vor einer Wahl?
+**🇩🇪** Was bekommen wahlberechtigte Bürgerinnen und Bürger in Deutschland vor einer Wahl?
 **🇸🇦** ماذا يتلقى الناخبون المؤهلون في ألمانيا قبل الانتخابات؟
 
 | | Deutsch | العربية |
 |---|---|---|
 | ✅ | **eine Wahlbenachrichtigung von der Gemeinde** | **إشعار تصويت من البلدية** |
-| ○ | eine Wahlerlaubnis vom Bundespräsidenten / von der Bundespräsidentin | تصريح تصويت من الرئيس الاتحادي |
+| ○ | eine Wahlerlaubnis von der Bundespräsidentin/von dem Bundespräsidenten | تصريح تصويت من الرئيس الاتحادي |
 | ○ | eine Benachrichtigung von der Bundesversammlung | إشعار من الجمعية الاتحادية |
 | ○ | eine Benachrichtigung vom Pfarramt | إشعار من مكتب الأبرشية |
 
@@ -423,15 +423,15 @@
 
 ### Question 127
 
-**🇩🇪** Warum gibt es die 5 %-Hürde im Wahlgesetz der Bundesrepublik Deutschland? Es gibt sie, weil …
+**🇩🇪** Warum gibt es die 5%-Hürde im Wahlgesetz der Bundesrepublik Deutschland? Es gibt sie, weil …
 **🇸🇦** لماذا توجد عتبة الـ5% في القانون الانتخابي الألماني؟ توجد لأن …
 
 | | Deutsch | العربية |
 |---|---|---|
 | ○ | die Programme von vielen kleinen Parteien viele Gemeinsamkeiten haben. | برامج العديد من الأحزاب الصغيرة تتشابه كثيرًا. |
-| ○ | die Bürger und Bürgerinnen bei vielen kleinen Parteien die Orientierung verlieren können. | يمكن أن يفقد المواطنون التوجه مع وجود العديد من الأحزاب الصغيرة. |
+| ○ | die Bürgerinnen und Bürger bei vielen kleinen Parteien die Orientierung verlieren können. | يمكن أن يفقد المواطنون التوجه مع وجود العديد من الأحزاب الصغيرة. |
 | ✅ | **viele kleine Parteien die Regierungsbildung erschweren.** | **العديد من الأحزاب الصغيرة تصعّب تشكيل الحكومة.** |
-| ○ | die kleinen Parteien nicht so viel Geld haben, um die Politiker und Politikerinnen zu bezahlen. | لا تملك الأحزاب الصغيرة ما يكفي من المال لدفع رواتب السياسيين. |
+| ○ | die kleinen Parteien nicht so viel Geld haben, um die Politikerinnen und Politiker zu bezahlen. | لا تملك الأحزاب الصغيرة ما يكفي من المال لدفع رواتب السياسيين. |
 
 > **📝 الشرح:** توجد هذه العتبة لمنع التفتت الحزبي المفرط، الذي جعل تاريخيًا تشكيل حكومات مستقرة أمرًا صعبًا (كما في جمهورية فايمار).
 
@@ -439,15 +439,15 @@
 
 ### Question 128
 
-**🇩🇪** Parlamentsmitglieder, die von den Bürgern und Bürgerinnen gewählt werden, nennt man …
+**🇩🇪** Parlamentsmitglieder, die von den Bürgerinnen und Bürgern gewählt werden, nennt man …
 **🇸🇦** يُسمى أعضاء البرلمان الذين ينتخبهم المواطنون …
 
 | | Deutsch | العربية |
 |---|---|---|
 | ✅ | **Abgeordnete.** | **النواب.** |
-| ○ | Kanzler / Kanzlerinnen. | مستشارون. |
-| ○ | Botschafter / Botschafterinnen. | سفراء. |
-| ○ | Ministerpräsidenten / Ministerpräsidentinnen. | رؤساء الوزراء. |
+| ○ | Kanzlerinnen/Kanzler. | مستشارون. |
+| ○ | Botschafterinnen/Botschafter. | سفراء. |
+| ○ | Ministerpräsidentinnen/Ministerpräsidenten. | رؤساء الوزراء. |
 
 > **📝 الشرح:** يُسمى أعضاء البرلمان المنتخبون بـ Abgeordnete (النواب).
 
@@ -460,10 +460,10 @@
 
 | | Deutsch | العربية |
 |---|---|---|
-| ○ | der Bundeskanzler / die Bundeskanzlerin. | المستشار الاتحادي. |
-| ○ | der Ministerpräsident / die Ministerpräsidentin eines Bundeslandes. | رئيس وزراء إحدى الولايات. |
+| ○ | die Bundeskanzlerin/der Bundeskanzler. | المستشار الاتحادي. |
+| ○ | die Ministerpräsidentin/der Ministerpräsident eines Bundeslandes. | رئيس وزراء إحدى الولايات. |
 | ✅ | **der Bundestag.** | **البوندستاغ.** |
-| ○ | der Bundespräsident / die Bundespräsidentin. | الرئيس الاتحادي. |
+| ○ | die Bundespräsidentin/der Bundespräsident. | الرئيس الاتحادي. |
 
 > **📝 الشرح:** ينتخب المواطنون البوندستاغ مباشرة؛ أما المستشار ورؤساء وزراء الولايات والرئيس الاتحادي فيُنتخبون بشكل غير مباشر عبر هيئات أخرى.
 
@@ -483,21 +483,21 @@
 | ○ | 3 | 3 |
 | ○ | 4 | 4 |
 
-> **📝 الشرح:** تحتوي ورقة الاقتراع الصالحة على علامة واحدة بالضبط في عمود الصوت الأول وعلامة واحدة في عمود الصوت الثاني — أي نمط تحديد آخر يُبطل الورقة.
+> **📝 الشرح:** لديك صوتان: علامة واحدة على اليسار لشخص (الصوت الأول) وعلامة واحدة على اليمين لحزب (الصوت الثاني). ورقة الاقتراع 1 معبّأة بهذا الشكل. وضع أكثر من علامة في عمود واحد يُبطل ذلك الصوت، وكذلك كتابة ملاحظات إضافية على الورقة. أما ترك أحد العمودين فارغًا فيعني فقط أن ذلك الصوت لا يُحتسب.
 
 ---
 
 ### Question 131
 
-**🇩🇪** In Deutschland ist ein Bürgermeister / eine Bürgermeisterin …
+**🇩🇪** In Deutschland ist eine Bürgermeisterin/ein Bürgermeister …
 **🇸🇦** في ألمانيا، عمدة البلدة هو …
 
 | | Deutsch | العربية |
 |---|---|---|
-| ○ | der Leiter / die Leiterin einer Schule. | رئيس مدرسة. |
-| ○ | der Chef / die Chefin einer Bank. | رئيس بنك. |
+| ○ | die Leiterin/der Leiter einer Schule. | رئيس مدرسة. |
+| ○ | die Chefin/der Chef einer Bank. | رئيس بنك. |
 | ✅ | **das Oberhaupt einer Gemeinde.** | **رئيس بلدية.** |
-| ○ | der / die Vorsitzende einer Partei. | رئيس حزب سياسي. |
+| ○ | die/der Vorsitzende einer Partei. | رئيس حزب سياسي. |
 
 > **📝 الشرح:** العمدة هو رئيس البلدية (Gemeinde) — وليس رئيس مدرسة أو بنك أو حزب سياسي.
 
@@ -510,7 +510,7 @@
 
 | | Deutsch | العربية |
 |---|---|---|
-| ○ | Sie arbeiten als Soldaten / Soldatinnen. | يعملون كجنود. |
+| ○ | Sie arbeiten als Soldatinnen/Soldaten. | يعملون كجنود. |
 | ✅ | **Sie arbeiten freiwillig und unbezahlt in Vereinen und Verbänden.** | **يعملون طوعًا وبدون أجر في النوادي والجمعيات.** |
 | ○ | Sie arbeiten in der Bundesregierung. | يعملون في الحكومة الاتحادية. |
 | ○ | Sie arbeiten in einem Krankenhaus und verdienen dabei Geld. | يعملون في مستشفى ويكسبون المال. |
@@ -543,8 +543,8 @@
 | | Deutsch | العربية |
 |---|---|---|
 | ✅ | **Ich beteilige mich an einer Bürgerinitiative für die Erhaltung der Buslinie oder gründe selber eine Initiative.** | **أشارك في مبادرة مواطنين للحفاظ على خط الحافلات أو أبدأ واحدة بنفسي.** |
-| ○ | Ich werde Mitglied in einem Sportverein und trainiere Rad fahren. | أنضم إلى نادٍ رياضي وأتدرب على ركوب الدراجات. |
-| ○ | Ich wende mich an das Finanzamt, weil ich als Steuerzahler / Steuerzahlerin ein Recht auf die Buslinie habe. | أتواصل مع مكتب الضرائب لأنني كدافع ضرائب لدي حق في خط الحافلات. |
+| ○ | Ich werde Mitglied in einem Sportverein und trainiere Radfahren. | أنضم إلى نادٍ رياضي وأتدرب على ركوب الدراجات. |
+| ○ | Ich wende mich an das Finanzamt, weil ich als Steuerzahlerin/Steuerzahler ein Recht auf die Buslinie habe. | أتواصل مع مكتب الضرائب لأنني كدافع ضرائب لدي حق في خط الحافلات. |
 | ○ | Ich schreibe einen Brief an das Forstamt der Gemeinde. | أكتب رسالة إلى مكتب الغابات في البلدية. |
 
 > **📝 الشرح:** الانضمام إلى مبادرة مواطنين (Bürgerinitiative) أو تأسيسها هو الطريقة المعترف بها والفعّالة للدفاع عن القضايا المحلية مثل النقل العام في ألمانيا.
@@ -561,7 +561,7 @@
 | ○ | große Unternehmen | الشركات الكبرى |
 | ○ | kleine Unternehmen | الشركات الصغيرة |
 | ○ | Selbstständige | العاملون لحسابهم الخاص |
-| ✅ | **Arbeitnehmer und Arbeitnehmerinnen** | **الموظفون** |
+| ✅ | **Arbeitnehmerinnen und Arbeitnehmer** | **الموظفون** |
 
 > **📝 الشرح:** تمثل النقابات الموظفين (العمال)، وتتفاوض نيابة عنهم مع أصحاب العمل — وليس الشركات أو العاملين لحسابهم الخاص.
 
@@ -575,8 +575,8 @@
 | | Deutsch | العربية |
 |---|---|---|
 | ○ | falscher Nebenkostenabrechnung. | فاتورة نفقات إضافية خاطئة. |
-| ✅ | **ungerechtfertigter Kündigung durch Ihren Chef / Ihre Chefin.** | **فصل غير مبرر من قبل رب العمل.** |
-| ○ | Problemen mit den Nachbarn / Nachbarinnen. | مشاكل مع الجيران. |
+| ✅ | **ungerechtfertigter Kündigung durch Ihre Chefin/Ihren Chef.** | **فصل غير مبرر من قبل رب العمل.** |
+| ○ | Problemen mit den Nachbarinnen/Nachbarn. | مشاكل مع الجيران. |
 | ○ | Schwierigkeiten nach einem Verkehrsunfall. | صعوبات بعد حادث مروري. |
 
 > **📝 الشرح:** تتعامل محاكم العمل (Arbeitsgerichte) مع نزاعات العمل مثل الفصل غير المبرر — وليس فواتير الخدمات أو نزاعات الجيران أو حوادث المرور.
@@ -601,15 +601,15 @@
 
 ### Question 138
 
-**🇩🇪** Was kann ich in Deutschland machen, wenn mir mein Arbeitgeber / meine Arbeitgeberin zu Unrecht gekündigt hat?
+**🇩🇪** Was kann ich in Deutschland machen, wenn mir meine Arbeitgeberin/mein Arbeitgeber zu Unrecht gekündigt hat?
 **🇸🇦** ماذا يمكنني فعله في ألمانيا إذا فصلني صاحب العمل ظلمًا؟
 
 | | Deutsch | العربية |
 |---|---|---|
-| ○ | weiter arbeiten und freundlich zum Chef / zur Chefin sein | مواصلة العمل والتصرف بلطف مع رب العمل |
-| ○ | ein Mahnverfahren gegen den Arbeitgeber / die Arbeitgeberin führen | رفع إجراء مطالبة مالية ضد صاحب العمل |
+| ○ | weiterarbeiten und freundlich zur Chefin/zum Chef sein | مواصلة العمل والتصرف بلطف مع رب العمل |
+| ○ | ein Mahnverfahren gegen die Arbeitgeberin/den Arbeitgeber führen | رفع إجراء مطالبة مالية ضد صاحب العمل |
 | ✅ | **Kündigungsschutzklage erheben** | **رفع دعوى الحماية من الفصل** |
-| ○ | den Arbeitgeber / die Arbeitgeberin bei der Polizei anzeigen | إبلاغ الشرطة عن صاحب العمل |
+| ○ | die Arbeitgeberin/den Arbeitgeber bei der Polizei anzeigen | إبلاغ الشرطة عن صاحب العمل |
 
 > **📝 الشرح:** الحل القانوني الصحيح هو رفع دعوى الحماية من الفصل (Kündigungsschutzklage) في محكمة العمل — وليس بلاغًا للشرطة أو مطالبة مالية.
 
@@ -633,15 +633,15 @@
 
 ### Question 140
 
-**🇩🇪** Was macht ein Schöffe / eine Schöffin in Deutschland? Er / Sie …
+**🇩🇪** Was macht eine Schöffin/ein Schöffe in Deutschland? Sie/Er …
 **🇸🇦** ماذا يفعل القاضي الشعبي في ألمانيا؟ …
 
 | | Deutsch | العربية |
 |---|---|---|
-| ✅ | **entscheidet mit Richtern / Richterinnen über Schuld und Strafe.** | **يقرر مع القضاة الذنب والعقوبة.** |
-| ○ | gibt Bürgern / Bürgerinnen rechtlichen Rat. | يقدم المشورة القانونية للمواطنين. |
+| ✅ | **entscheidet mit Richterinnen/Richtern über Schuld und Strafe.** | **يقرر مع القضاة الذنب والعقوبة.** |
+| ○ | gibt Bürgerinnen/Bürgern rechtlichen Rat. | يقدم المشورة القانونية للمواطنين. |
 | ○ | stellt Urkunden aus. | يصدر الوثائق الرسمية. |
-| ○ | verteidigt den Angeklagten / die Angeklagte. | يدافع عن المتهم. |
+| ○ | verteidigt die Angeklagte/den Angeklagten. | يدافع عن المتهم. |
 
 > **📝 الشرح:** القاضي الشعبي (Schöffe/in) هو مواطن متطوع يجلس إلى جانب القضاة المحترفين ويصوّت على الذنب والعقوبة — وليس مستشارًا قانونيًا أو محامي دفاع.
 
@@ -654,10 +654,10 @@
 
 | | Deutsch | العربية |
 |---|---|---|
-| ✅ | **ein Rechtsanwalt / eine Rechtsanwältin** | **محامٍ** |
-| ○ | ein Richter / eine Richterin | قاضٍ |
-| ○ | ein Schöffe / eine Schöffin | قاضٍ شعبي |
-| ○ | ein Staatsanwalt / eine Staatsanwältin | مدعٍ عام |
+| ✅ | **eine Rechtsanwältin/ein Rechtsanwalt** | **محامٍ** |
+| ○ | eine Richterin/ein Richter | قاضٍ |
+| ○ | eine Schöffin/ein Schöffe | قاضٍ شعبي |
+| ○ | eine Staatsanwältin/ein Staatsanwalt | مدعٍ عام |
 
 > **📝 الشرح:** يقدم المحامي (Rechtsanwalt) المشورة لموكليه ويمثلهم قانونيًا — بينما يلعب القضاة والقضاة الشعبيون والمدعون العامون أدوارًا مختلفة ومحايدة في المحكمة.
 
@@ -665,12 +665,12 @@
 
 ### Question 142
 
-**🇩🇪** Was ist die Hauptaufgabe eines Richters / einer Richterin in Deutschland? Ein Richter / eine Richterin …
+**🇩🇪** Was ist die Hauptaufgabe einer Richterin/eines Richters in Deutschland? Eine Richterin/ein Richter …
 **🇸🇦** ما هي المهمة الرئيسية للقاضي في ألمانيا؟ …
 
 | | Deutsch | العربية |
 |---|---|---|
-| ○ | vertritt Bürger und Bürgerinnen vor einem Gericht. | يمثل المواطنين أمام المحكمة. |
+| ○ | vertritt Bürgerinnen und Bürger vor einem Gericht. | يمثل المواطنين أمام المحكمة. |
 | ✅ | **arbeitet an einem Gericht und spricht Urteile.** | **يعمل في محكمة ويصدر الأحكام.** |
 | ○ | ändert Gesetze. | يغيّر القوانين. |
 | ○ | betreut Jugendliche vor Gericht. | يرعى الأحداث في المحكمة. |
@@ -681,7 +681,7 @@
 
 ### Question 143
 
-**🇩🇪** Ein Richter / eine Richterin in Deutschland gehört zur …
+**🇩🇪** Eine Richterin/ein Richter in Deutschland gehört zur …
 **🇸🇦** ينتمي القاضي في ألمانيا إلى …
 
 | | Deutsch | العربية |
@@ -697,7 +697,7 @@
 
 ### Question 144
 
-**🇩🇪** Ein Richter / eine Richterin gehört in Deutschland zur …
+**🇩🇪** Eine Richterin/ein Richter gehört in Deutschland zur …
 **🇸🇦** ينتمي القاضي في ألمانيا إلى …
 
 | | Deutsch | العربية |
@@ -713,15 +713,15 @@
 
 ### Question 145
 
-**🇩🇪** In Deutschland wird die Staatsgewalt geteilt. Für welche Staatsgewalt arbeitet ein Richter / eine Richterin? Für die …
+**🇩🇪** In Deutschland wird die Staatsgewalt geteilt. Für welche Staatsgewalt arbeitet eine Richterin/ein Richter? Für die …
 **🇸🇦** تنقسم سلطة الدولة في ألمانيا. لأي سلطة يعمل القاضي؟
 
 | | Deutsch | العربية |
 |---|---|---|
-| ✅ | **Judikative.** | **السلطة القضائية.** |
-| ○ | Exekutive. | السلطة التنفيذية. |
-| ○ | Presse. | الصحافة. |
-| ○ | Legislative. | السلطة التشريعية. |
+| ✅ | **Judikative** | **السلطة القضائية.** |
+| ○ | Exekutive | السلطة التنفيذية. |
+| ○ | Presse | الصحافة. |
+| ○ | Legislative | السلطة التشريعية. |
 
 > **📝 الشرح:** ينتمي القضاة إلى السلطة القضائية (Judikative)، فرع سلطة الدولة المسؤول عن تفسير القانون وتطبيقه — بخلاف السلطة التنفيذية أو التشريعية أو الصحافة (التي ليست فرعًا من سلطة الدولة أصلاً).
 
@@ -744,7 +744,7 @@
 
 ### Question 147
 
-**🇩🇪** Was ist die Arbeit eines Richters / einer Richterin in Deutschland?
+**🇩🇪** Was ist die Arbeit einer Richterin/eines Richters in Deutschland?
 **🇸🇦** ما هو عمل القاضي في ألمانيا؟
 
 | | Deutsch | العربية |
@@ -784,7 +784,7 @@
 | ○ | ein jüdisches Fest besuchen | زيارة مهرجان يهودي |
 | ○ | die israelische Regierung kritisieren | انتقاد الحكومة الإسرائيلية |
 | ✅ | **den Holocaust leugnen** | **إنكار الهولوكوست** |
-| ○ | gegen Juden Fußball spielen | لعب كرة القدم ضد فريق يهودي |
+| ○ | gegen Juden Fußball spielen. | لعب كرة القدم ضد فريق يهودي |
 
 > **📝 الشرح:** إنكار الهولوكوست من أبرز أشكال معاداة السامية وهو جريمة في ألمانيا. أما انتقاد سياسات الحكومة الإسرائيلية فهو حرية رأي مشروعة طالما كان نقدًا سياسيًا لا عداوةً عرقية.
 
@@ -792,13 +792,13 @@
 
 ### Question 150
 
-**🇩🇪** Ein Gerichtsschöffe / eine Gerichtsschöffin in Deutschland ist …
+**🇩🇪** Eine Gerichtsschöffin/ein Gerichtsschöffe in Deutschland ist …
 **🇸🇦** القاضي الشعبي في ألمانيا هو …
 
 | | Deutsch | العربية |
 |---|---|---|
-| ○ | der Stellvertreter / die Stellvertreterin des Stadtoberhaupts. | نائب رئيس المدينة. |
-| ✅ | **ein ehrenamtlicher Richter / eine ehrenamtliche Richterin.** | **قاضٍ متطوع (فخري).** |
+| ○ | die Stellvertreterin/der Stellvertreter des Stadtoberhaupts. | نائب رئيس المدينة. |
+| ✅ | **eine ehrenamtliche Richterin/ein ehrenamtlicher Richter.** | **قاضٍ متطوع (فخري).** |
 | ○ | ein Mitglied eines Gemeinderats. | عضو في مجلس بلدي. |
 | ○ | eine Person, die Jura studiert hat. | شخص درس القانون. |
 

@@ -13,9 +13,9 @@
 | | Deutsch | English |
 |---|---|---|
 | ○ | Jugendlichen. | young people. |
-| ✅ | **Arbeitnehmer und Arbeitnehmerinnen.** | **employees.** |
-| ○ | Rentner und Rentnerinnen. | retirees. |
-| ○ | Arbeitgeber und Arbeitgeberinnen. | employers. |
+| ✅ | **Arbeitnehmerinnen und Arbeitnehmer.** | **employees.** |
+| ○ | Rentnerinnen und Rentner. | retirees. |
+| ○ | Arbeitgeberinnen und Arbeitgeber. | employers. |
 
 > **📝 Explanation:** Trade unions (Gewerkschaften) represent the interests of employees (workers), negotiating wages and working conditions with employers.
 
@@ -28,10 +28,10 @@
 
 | | Deutsch | English |
 |---|---|---|
-| ○ | Bundesadler. | Federal Eagle. |
-| ✅ | **Bundesverdienstkreuz.** | **Federal Cross of Merit.** |
-| ○ | Vaterländischen Verdienstorden. | Patriotic Order of Merit. |
-| ○ | Ehrentitel „Held der Deutschen Demokratischen Republik". | Honorary title "Hero of the GDR". |
+| ✅ | **Bundesverdienstkreuz** | **Federal Cross of Merit.** |
+| ○ | Bundesadler | Federal Eagle. |
+| ○ | Vaterländischen Verdienstorden | Patriotic Order of Merit. |
+| ○ | Ehrentitel „Held der Deutschen Demokratischen Republik“ | Honorary title "Hero of the GDR". |
 
 > **📝 Explanation:** The Bundesverdienstkreuz (Federal Cross of Merit) is Germany's highest honor for outstanding contributions; the other options are either symbols, not awards, or from the former GDR.
 
@@ -46,7 +46,7 @@
 |---|---|---|
 | ○ | der Bundestagsfraktionen von CDU und CSU | of the CDU and CSU parliamentary groups |
 | ✅ | **von SPD, FDP und Bündnis 90/Die Grünen in einer Regierung** | **of SPD, FDP, and Bündnis 90/Die Grünen in one government** |
-| ○ | von CSU, Die Linke und Bündnis 90/Die Grünen in einer Regierung | of CSU, Die Linke, and Bündnis 90/Die Grünen in one government |
+| ○ | von CSU, Die LINKE und Bündnis 90/Die Grünen in einer Regierung | of CSU, Die Linke, and Bündnis 90/Die Grünen in one government |
 | ○ | der Bundestagsfraktionen von CDU und SPD | of the CDU and SPD parliamentary groups |
 
 > **📝 Explanation:** The "traffic light coalition" (Ampelkoalition) refers to a government of SPD (red), FDP (yellow), and Bündnis 90/Die Grünen (green) — matching traffic light colors.
@@ -71,7 +71,7 @@
 
 ### Question 105
 
-**🇩🇪 Deutsch:** Was ist eine Aufgabe von Wahlhelfern / Wahlhelferinnen in Deutschland?
+**🇩🇪 Deutsch:** Was ist eine Aufgabe von Wahlhelferinnen/Wahlhelfern in Deutschland?
 **🇬🇧 English:** What is a task of election helpers in Germany?
 
 | | Deutsch | English |
@@ -87,7 +87,7 @@
 
 ### Question 106
 
-**🇩🇪 Deutsch:** In Deutschland helfen ehrenamtliche Wahlhelfer und Wahlhelferinnen bei den Wahlen. Was ist eine Aufgabe von Wahlhelfern / Wahlhelferinnen?
+**🇩🇪 Deutsch:** In Deutschland helfen ehrenamtliche Wahlhelferinnen und Wahlhelfer bei den Wahlen. Was ist eine Aufgabe von Wahlhelferinnen/Wahlhelfern?
 **🇬🇧 English:** In Germany, volunteer election helpers assist with elections. What is a task of election helpers?
 
 | | Deutsch | English |
@@ -119,15 +119,15 @@
 
 ### Question 108
 
-**🇩🇪 Deutsch:** Bei einer Bundestagswahl in Deutschland darf jeder wählen, der …
+**🇩🇪 Deutsch:** Bei einer Bundestagswahl in Deutschland darf jede/jeder wählen, die/der …
 **🇬🇧 English:** In a Bundestag election in Germany, anyone may vote who …
 
 | | Deutsch | English |
 |---|---|---|
 | ○ | in der Bundesrepublik Deutschland wohnt und wählen möchte. | lives in Germany and wants to vote. |
-| ✅ | **Bürger / Bürgerin der Bundesrepublik Deutschland ist und mindestens 18 Jahre alt ist.** | **is a citizen of Germany and at least 18 years old.** |
+| ✅ | **Bürgerin/Bürger der Bundesrepublik Deutschland ist und mindestens 18 Jahre alt ist.** | **is a citizen of Germany and at least 18 years old.** |
 | ○ | seit mindestens 3 Jahren in der Bundesrepublik Deutschland lebt. | has lived in Germany for at least 3 years. |
-| ○ | Bürger / Bürgerin der Bundesrepublik Deutschland ist und mindestens 21 Jahre alt ist. | is a citizen of Germany and at least 21 years old. |
+| ○ | Bürgerin/Bürger der Bundesrepublik Deutschland ist und mindestens 21 Jahre alt ist. | is a citizen of Germany and at least 21 years old. |
 
 > **📝 Explanation:** Only German citizens aged 18 or older may vote in Bundestag elections — residency alone is not sufficient.
 
@@ -161,7 +161,7 @@
 | ✅ | **4 Jahre** | **4 years** |
 | ○ | 5 Jahre | 5 years |
 
-> **📝 Explanation:** As with question 107, the Bundestag's term is 4 years.
+> **📝 Explanation:** The Bundestag is elected for four years (Article 39 of the Basic Law). Early elections are rare: they happen, for example, when the Chancellor loses a vote of confidence, as before the election of February 2025.
 
 ---
 
@@ -206,8 +206,8 @@
 |---|---|---|
 | ✅ | **die meisten Stimmen bekommt.** | **gets the most votes.** |
 | ○ | die meisten Männer mehrheitlich gewählt haben. | was voted for mostly by men. |
-| ○ | die meisten Stimmen bei den Arbeitern / Arbeiterinnen bekommen hat. | got the most votes among workers. |
-| ○ | die meisten Erststimmen für ihren Kanzlerkandidaten / ihre Kanzlerkandidatin erhalten hat. | got the most first votes for its chancellor candidate. |
+| ○ | die meisten Stimmen bei den Arbeiterinnen/Arbeitern bekommen hat. | got the most votes among workers. |
+| ○ | die meisten Erststimmen für ihre Kanzlerkandidatin/ihren Kanzlerkandidaten erhalten hat. | got the most first votes for its chancellor candidate. |
 
 > **📝 Explanation:** The party (or coalition) with the most votes overall wins — not based on demographic subgroups or a specific vote type alone.
 
@@ -231,7 +231,7 @@
 
 ### Question 115
 
-**🇩🇪 Deutsch:** Was bedeutet „aktives Wahlrecht" in Deutschland?
+**🇩🇪 Deutsch:** Was bedeutet „aktives Wahlrecht“ in Deutschland?
 **🇬🇧 English:** What does "active voting right" mean in Germany?
 
 | | Deutsch | English |
@@ -254,7 +254,7 @@
 |---|---|---|
 | ○ | aktive Wahlkampagne. | active election campaign. |
 | ○ | aktives Wahlverfahren. | active election procedure. |
-| ○ | aktiver Wahlkampf. | active election campaign. |
+| ○ | aktiver Wahlkampf. | active campaigning. |
 | ✅ | **aktives Wahlrecht.** | **active voting right.** |
 
 > **📝 Explanation:** The right to vote itself is called aktives Wahlrecht (active voting right).
@@ -268,10 +268,10 @@
 
 | | Deutsch | English |
 |---|---|---|
-| ○ | 3 % | 3% |
-| ○ | 4 % | 4% |
-| ✅ | **5 %** | **5%** |
-| ○ | 6 % | 6% |
+| ○ | 3% | 3% |
+| ○ | 4% | 4% |
+| ✅ | **5%** | **5%** |
+| ○ | 6% | 6% |
 
 > **📝 Explanation:** The 5% threshold (5%-Hürde) requires parties to win at least 5% of second votes nationwide (or 3 direct constituency seats) to enter the Bundestag.
 
@@ -300,8 +300,8 @@
 
 | | Deutsch | English |
 |---|---|---|
-| ○ | Alle verurteilten Straftäter / Straftäterinnen dürfen nicht wählen. | All convicted criminals may not vote. |
-| ○ | Wenn ich wählen gehen möchte, muss mein Arbeitgeber / meine Arbeitgeberin mir frei geben. | If I want to vote, my employer must give me time off. |
+| ○ | Alle verurteilten Straftäterinnen/Straftäter dürfen nicht wählen. | All convicted criminals may not vote. |
+| ○ | Wenn ich wählen gehen möchte, muss meine Arbeitgeberin/mein Arbeitgeber mir frei geben. | If I want to vote, my employer must give me time off. |
 | ✅ | **Jede Person kann ohne Zwang entscheiden, ob sie wählen möchte und wen sie wählen möchte.** | **Every person can decide without coercion whether and whom to vote for.** |
 | ○ | Ich kann frei entscheiden, wo ich wählen gehen möchte. | I can freely decide where to go vote. |
 
@@ -332,7 +332,7 @@
 
 | | Deutsch | English |
 |---|---|---|
-| ✅ | **5 %-Hürde.** | **5% threshold.** |
+| ✅ | **5%-Hürde.** | **5% threshold.** |
 | ○ | Zulassungsgrenze. | Admission limit. |
 | ○ | Basiswert. | Base value. |
 | ○ | Richtlinie. | Guideline. |
@@ -359,7 +359,7 @@
 
 ### Question 123
 
-**🇩🇪 Deutsch:** Was ist in Deutschland die „5 %-Hürde"?
+**🇩🇪 Deutsch:** Was ist in Deutschland die „5%-Hürde“?
 **🇬🇧 English:** What is the "5% threshold" in Germany?
 
 | | Deutsch | English |
@@ -380,10 +380,10 @@
 
 | | Deutsch | English |
 |---|---|---|
-| ○ | des Bundeskanzlers / der Bundeskanzlerin. | of the Federal Chancellor. |
+| ○ | der Bundeskanzlerin/des Bundeskanzlers. | of the Federal Chancellor. |
 | ○ | der Parlamente der Länder. | of the state parliaments. |
 | ✅ | **des Parlaments für Deutschland.** | **of the parliament for Germany.** |
-| ○ | des Bundespräsidenten / der Bundespräsidentin. | of the Federal President. |
+| ○ | der Bundespräsidentin/des Bundespräsidenten. | of the Federal President. |
 
 > **📝 Explanation:** The Bundestagswahl elects Germany's national parliament (the Bundestag itself), not the Chancellor or President directly.
 
@@ -396,7 +396,7 @@
 
 | | Deutsch | English |
 |---|---|---|
-| ○ | die Bürger und Bürgerinnen zu zwingen, ihre Stimme abzugeben. | to force citizens to cast their vote. |
+| ○ | die Bürgerinnen und Bürger zu zwingen, ihre Stimme abzugeben. | to force citizens to cast their vote. |
 | ✅ | **nach dem Willen der Wählermehrheit den Wechsel der Regierung zu ermöglichen.** | **to enable a change of government according to the will of the majority of voters.** |
 | ○ | im Land bestehende Gesetze beizubehalten. | to preserve existing laws in the country. |
 | ○ | den Armen mehr Macht zu geben. | to give more power to the poor. |
@@ -407,13 +407,13 @@
 
 ### Question 126
 
-**🇩🇪 Deutsch:** Was bekommen wahlberechtigte Bürger und Bürgerinnen in Deutschland vor einer Wahl?
+**🇩🇪 Deutsch:** Was bekommen wahlberechtigte Bürgerinnen und Bürger in Deutschland vor einer Wahl?
 **🇬🇧 English:** What do eligible voters in Germany receive before an election?
 
 | | Deutsch | English |
 |---|---|---|
 | ✅ | **eine Wahlbenachrichtigung von der Gemeinde** | **a voting notification from the municipality** |
-| ○ | eine Wahlerlaubnis vom Bundespräsidenten / von der Bundespräsidentin | a voting permit from the Federal President |
+| ○ | eine Wahlerlaubnis von der Bundespräsidentin/von dem Bundespräsidenten | a voting permit from the Federal President |
 | ○ | eine Benachrichtigung von der Bundesversammlung | a notification from the Federal Convention |
 | ○ | eine Benachrichtigung vom Pfarramt | a notification from the parish office |
 
@@ -423,15 +423,15 @@
 
 ### Question 127
 
-**🇩🇪 Deutsch:** Warum gibt es die 5 %-Hürde im Wahlgesetz der Bundesrepublik Deutschland? Es gibt sie, weil …
+**🇩🇪 Deutsch:** Warum gibt es die 5%-Hürde im Wahlgesetz der Bundesrepublik Deutschland? Es gibt sie, weil …
 **🇬🇧 English:** Why does the 5% threshold exist in German electoral law? It exists because …
 
 | | Deutsch | English |
 |---|---|---|
 | ○ | die Programme von vielen kleinen Parteien viele Gemeinsamkeiten haben. | the programs of many small parties have a lot in common. |
-| ○ | die Bürger und Bürgerinnen bei vielen kleinen Parteien die Orientierung verlieren können. | citizens can lose orientation with too many small parties. |
+| ○ | die Bürgerinnen und Bürger bei vielen kleinen Parteien die Orientierung verlieren können. | citizens can lose orientation with too many small parties. |
 | ✅ | **viele kleine Parteien die Regierungsbildung erschweren.** | **many small parties make forming a government harder.** |
-| ○ | die kleinen Parteien nicht so viel Geld haben, um die Politiker und Politikerinnen zu bezahlen. | small parties don't have enough money to pay politicians. |
+| ○ | die kleinen Parteien nicht so viel Geld haben, um die Politikerinnen und Politiker zu bezahlen. | small parties don't have enough money to pay politicians. |
 
 > **📝 Explanation:** The threshold exists to prevent excessive party fragmentation, which historically made forming stable governments difficult (as in the Weimar Republic).
 
@@ -439,15 +439,15 @@
 
 ### Question 128
 
-**🇩🇪 Deutsch:** Parlamentsmitglieder, die von den Bürgern und Bürgerinnen gewählt werden, nennt man …
+**🇩🇪 Deutsch:** Parlamentsmitglieder, die von den Bürgerinnen und Bürgern gewählt werden, nennt man …
 **🇬🇧 English:** Members of parliament elected by citizens are called …
 
 | | Deutsch | English |
 |---|---|---|
 | ✅ | **Abgeordnete.** | **Members of parliament (Abgeordnete).** |
-| ○ | Kanzler / Kanzlerinnen. | Chancellors. |
-| ○ | Botschafter / Botschafterinnen. | Ambassadors. |
-| ○ | Ministerpräsidenten / Ministerpräsidentinnen. | Minister-Presidents. |
+| ○ | Kanzlerinnen/Kanzler. | Chancellors. |
+| ○ | Botschafterinnen/Botschafter. | Ambassadors. |
+| ○ | Ministerpräsidentinnen/Ministerpräsidenten. | Minister-Presidents. |
 
 > **📝 Explanation:** Elected members of parliament are called Abgeordnete (members/deputies).
 
@@ -460,10 +460,10 @@
 
 | | Deutsch | English |
 |---|---|---|
-| ○ | der Bundeskanzler / die Bundeskanzlerin. | the Federal Chancellor. |
-| ○ | der Ministerpräsident / die Ministerpräsidentin eines Bundeslandes. | the Minister-President of a federal state. |
+| ○ | die Bundeskanzlerin/der Bundeskanzler. | the Federal Chancellor. |
+| ○ | die Ministerpräsidentin/der Ministerpräsident eines Bundeslandes. | the Minister-President of a federal state. |
 | ✅ | **der Bundestag.** | **the Bundestag.** |
-| ○ | der Bundespräsident / die Bundespräsidentin. | the Federal President. |
+| ○ | die Bundespräsidentin/der Bundespräsident. | the Federal President. |
 
 > **📝 Explanation:** Citizens directly elect the Bundestag; the Chancellor, Minister-Presidents, and Federal President are elected indirectly by other bodies.
 
@@ -483,21 +483,21 @@
 | ○ | 3 | 3 |
 | ○ | 4 | 4 |
 
-> **📝 Explanation:** A valid ballot has exactly one mark in the first-vote column and one in the second-vote column — any other marking pattern invalidates the ballot.
+> **📝 Explanation:** You have two votes: one cross on the left for a person (first vote) and one on the right for a party (second vote). Ballot 1 is filled in this way. More than one cross in a column makes that vote invalid, and so do extra comments on the ballot. Leaving one column empty only means that this vote does not count.
 
 ---
 
 ### Question 131
 
-**🇩🇪 Deutsch:** In Deutschland ist ein Bürgermeister / eine Bürgermeisterin …
+**🇩🇪 Deutsch:** In Deutschland ist eine Bürgermeisterin/ein Bürgermeister …
 **🇬🇧 English:** In Germany, a mayor is …
 
 | | Deutsch | English |
 |---|---|---|
-| ○ | der Leiter / die Leiterin einer Schule. | the head of a school. |
-| ○ | der Chef / die Chefin einer Bank. | the head of a bank. |
+| ○ | die Leiterin/der Leiter einer Schule. | the head of a school. |
+| ○ | die Chefin/der Chef einer Bank. | the head of a bank. |
 | ✅ | **das Oberhaupt einer Gemeinde.** | **the head of a municipality.** |
-| ○ | der / die Vorsitzende einer Partei. | the chairperson of a political party. |
+| ○ | die/der Vorsitzende einer Partei. | the chairperson of a political party. |
 
 > **📝 Explanation:** A Bürgermeister/in is the head of a municipality (Gemeinde) — not a school, bank, or political party.
 
@@ -510,7 +510,7 @@
 
 | | Deutsch | English |
 |---|---|---|
-| ○ | Sie arbeiten als Soldaten / Soldatinnen. | They work as soldiers. |
+| ○ | Sie arbeiten als Soldatinnen/Soldaten. | They work as soldiers. |
 | ✅ | **Sie arbeiten freiwillig und unbezahlt in Vereinen und Verbänden.** | **They work voluntarily and unpaid in clubs and associations.** |
 | ○ | Sie arbeiten in der Bundesregierung. | They work in the federal government. |
 | ○ | Sie arbeiten in einem Krankenhaus und verdienen dabei Geld. | They work in a hospital and earn money. |
@@ -543,8 +543,8 @@
 | | Deutsch | English |
 |---|---|---|
 | ✅ | **Ich beteilige mich an einer Bürgerinitiative für die Erhaltung der Buslinie oder gründe selber eine Initiative.** | **I join a citizens' initiative to preserve the bus line, or start one myself.** |
-| ○ | Ich werde Mitglied in einem Sportverein und trainiere Rad fahren. | I join a sports club and practice cycling. |
-| ○ | Ich wende mich an das Finanzamt, weil ich als Steuerzahler / Steuerzahlerin ein Recht auf die Buslinie habe. | I contact the tax office because as a taxpayer I have a right to the bus line. |
+| ○ | Ich werde Mitglied in einem Sportverein und trainiere Radfahren. | I join a sports club and practice cycling. |
+| ○ | Ich wende mich an das Finanzamt, weil ich als Steuerzahlerin/Steuerzahler ein Recht auf die Buslinie habe. | I contact the tax office because as a taxpayer I have a right to the bus line. |
 | ○ | Ich schreibe einen Brief an das Forstamt der Gemeinde. | I write a letter to the municipal forestry office. |
 
 > **📝 Explanation:** Joining or forming a citizens' initiative (Bürgerinitiative) is the recognized, effective way to advocate for local issues like public transit in Germany.
@@ -561,7 +561,7 @@
 | ○ | große Unternehmen | large companies |
 | ○ | kleine Unternehmen | small companies |
 | ○ | Selbstständige | the self-employed |
-| ✅ | **Arbeitnehmer und Arbeitnehmerinnen** | **employees** |
+| ✅ | **Arbeitnehmerinnen und Arbeitnehmer** | **employees** |
 
 > **📝 Explanation:** Trade unions represent employees (workers), negotiating on their behalf with employers — not businesses or the self-employed.
 
@@ -575,8 +575,8 @@
 | | Deutsch | English |
 |---|---|---|
 | ○ | falscher Nebenkostenabrechnung. | an incorrect utility bill statement. |
-| ✅ | **ungerechtfertigter Kündigung durch Ihren Chef / Ihre Chefin.** | **unjustified dismissal by your boss.** |
-| ○ | Problemen mit den Nachbarn / Nachbarinnen. | problems with neighbors. |
+| ✅ | **ungerechtfertigter Kündigung durch Ihre Chefin/Ihren Chef.** | **unjustified dismissal by your boss.** |
+| ○ | Problemen mit den Nachbarinnen/Nachbarn. | problems with neighbors. |
 | ○ | Schwierigkeiten nach einem Verkehrsunfall. | difficulties following a traffic accident. |
 
 > **📝 Explanation:** Labor courts (Arbeitsgerichte) handle employment disputes such as unjustified dismissal — not utility bills, neighbor disputes, or traffic accidents.
@@ -601,15 +601,15 @@
 
 ### Question 138
 
-**🇩🇪 Deutsch:** Was kann ich in Deutschland machen, wenn mir mein Arbeitgeber / meine Arbeitgeberin zu Unrecht gekündigt hat?
+**🇩🇪 Deutsch:** Was kann ich in Deutschland machen, wenn mir meine Arbeitgeberin/mein Arbeitgeber zu Unrecht gekündigt hat?
 **🇬🇧 English:** What can I do in Germany if my employer wrongfully dismissed me?
 
 | | Deutsch | English |
 |---|---|---|
-| ○ | weiter arbeiten und freundlich zum Chef / zur Chefin sein | keep working and be friendly to the boss |
-| ○ | ein Mahnverfahren gegen den Arbeitgeber / die Arbeitgeberin führen | initiate a debt collection procedure against the employer |
+| ○ | weiterarbeiten und freundlich zur Chefin/zum Chef sein | keep working and be friendly to the boss |
+| ○ | ein Mahnverfahren gegen die Arbeitgeberin/den Arbeitgeber führen | initiate a debt collection procedure against the employer |
 | ✅ | **Kündigungsschutzklage erheben** | **file a wrongful dismissal lawsuit** |
-| ○ | den Arbeitgeber / die Arbeitgeberin bei der Polizei anzeigen | report the employer to the police |
+| ○ | die Arbeitgeberin/den Arbeitgeber bei der Polizei anzeigen | report the employer to the police |
 
 > **📝 Explanation:** The correct legal remedy is a Kündigungsschutzklage (wrongful dismissal lawsuit) filed at the labor court — not a police report or debt claim.
 
@@ -633,15 +633,15 @@
 
 ### Question 140
 
-**🇩🇪 Deutsch:** Was macht ein Schöffe / eine Schöffin in Deutschland? Er / Sie …
+**🇩🇪 Deutsch:** Was macht eine Schöffin/ein Schöffe in Deutschland? Sie/Er …
 **🇬🇧 English:** What does a lay judge do in Germany? He/she …
 
 | | Deutsch | English |
 |---|---|---|
-| ✅ | **entscheidet mit Richtern / Richterinnen über Schuld und Strafe.** | **decides on guilt and punishment together with judges.** |
-| ○ | gibt Bürgern / Bürgerinnen rechtlichen Rat. | gives citizens legal advice. |
+| ✅ | **entscheidet mit Richterinnen/Richtern über Schuld und Strafe.** | **decides on guilt and punishment together with judges.** |
+| ○ | gibt Bürgerinnen/Bürgern rechtlichen Rat. | gives citizens legal advice. |
 | ○ | stellt Urkunden aus. | issues official documents. |
-| ○ | verteidigt den Angeklagten / die Angeklagte. | defends the accused. |
+| ○ | verteidigt die Angeklagte/den Angeklagten. | defends the accused. |
 
 > **📝 Explanation:** A Schöffe/in (lay judge) is a citizen volunteer who sits alongside professional judges and votes on guilt and sentencing — not a legal advisor or defense attorney.
 
@@ -654,10 +654,10 @@
 
 | | Deutsch | English |
 |---|---|---|
-| ✅ | **ein Rechtsanwalt / eine Rechtsanwältin** | **a lawyer** |
-| ○ | ein Richter / eine Richterin | a judge |
-| ○ | ein Schöffe / eine Schöffin | a lay judge |
-| ○ | ein Staatsanwalt / eine Staatsanwältin | a public prosecutor |
+| ✅ | **eine Rechtsanwältin/ein Rechtsanwalt** | **a lawyer** |
+| ○ | eine Richterin/ein Richter | a judge |
+| ○ | eine Schöffin/ein Schöffe | a lay judge |
+| ○ | eine Staatsanwältin/ein Staatsanwalt | a public prosecutor |
 
 > **📝 Explanation:** A Rechtsanwalt/in (lawyer) advises clients and represents them legally — judges, lay judges, and prosecutors have different, impartial roles in court.
 
@@ -665,12 +665,12 @@
 
 ### Question 142
 
-**🇩🇪 Deutsch:** Was ist die Hauptaufgabe eines Richters / einer Richterin in Deutschland? Ein Richter / eine Richterin …
+**🇩🇪 Deutsch:** Was ist die Hauptaufgabe einer Richterin/eines Richters in Deutschland? Eine Richterin/ein Richter …
 **🇬🇧 English:** What is the main task of a judge in Germany? A judge …
 
 | | Deutsch | English |
 |---|---|---|
-| ○ | vertritt Bürger und Bürgerinnen vor einem Gericht. | represents citizens in court. |
+| ○ | vertritt Bürgerinnen und Bürger vor einem Gericht. | represents citizens in court. |
 | ✅ | **arbeitet an einem Gericht und spricht Urteile.** | **works at a court and delivers verdicts.** |
 | ○ | ändert Gesetze. | changes laws. |
 | ○ | betreut Jugendliche vor Gericht. | looks after youths in court. |
@@ -681,7 +681,7 @@
 
 ### Question 143
 
-**🇩🇪 Deutsch:** Ein Richter / eine Richterin in Deutschland gehört zur …
+**🇩🇪 Deutsch:** Eine Richterin/ein Richter in Deutschland gehört zur …
 **🇬🇧 English:** A judge in Germany belongs to the …
 
 | | Deutsch | English |
@@ -697,7 +697,7 @@
 
 ### Question 144
 
-**🇩🇪 Deutsch:** Ein Richter / eine Richterin gehört in Deutschland zur …
+**🇩🇪 Deutsch:** Eine Richterin/ein Richter gehört in Deutschland zur …
 **🇬🇧 English:** A judge in Germany belongs to the …
 
 | | Deutsch | English |
@@ -713,15 +713,15 @@
 
 ### Question 145
 
-**🇩🇪 Deutsch:** In Deutschland wird die Staatsgewalt geteilt. Für welche Staatsgewalt arbeitet ein Richter / eine Richterin? Für die …
+**🇩🇪 Deutsch:** In Deutschland wird die Staatsgewalt geteilt. Für welche Staatsgewalt arbeitet eine Richterin/ein Richter? Für die …
 **🇬🇧 English:** In Germany, state power is divided. Which branch of state power does a judge work for? For the …
 
 | | Deutsch | English |
 |---|---|---|
-| ✅ | **Judikative.** | **Judiciary.** |
-| ○ | Exekutive. | Executive. |
-| ○ | Presse. | Press. |
-| ○ | Legislative. | Legislature. |
+| ✅ | **Judikative** | **Judiciary.** |
+| ○ | Exekutive | Executive. |
+| ○ | Presse | Press. |
+| ○ | Legislative | Legislature. |
 
 > **📝 Explanation:** Judges belong to the Judikative (judiciary), the branch of state power responsible for interpreting and applying the law — distinct from the executive, legislature, or the press, which is not a branch of state power at all.
 
@@ -744,7 +744,7 @@
 
 ### Question 147
 
-**🇩🇪 Deutsch:** Was ist die Arbeit eines Richters / einer Richterin in Deutschland?
+**🇩🇪 Deutsch:** Was ist die Arbeit einer Richterin/eines Richters in Deutschland?
 **🇬🇧 English:** What is the work of a judge in Germany?
 
 | | Deutsch | English |
@@ -784,7 +784,7 @@
 | ○ | ein jüdisches Fest besuchen | visiting a Jewish festival |
 | ○ | die israelische Regierung kritisieren | criticizing the Israeli government |
 | ✅ | **den Holocaust leugnen** | **denying the Holocaust** |
-| ○ | gegen Juden Fußball spielen | playing football against Jews |
+| ○ | gegen Juden Fußball spielen. | playing football against Jews |
 
 > **📝 Explanation:** Denying the Holocaust is a clear example of antisemitic behavior and is a criminal offense in Germany. Important distinctions: visiting Jewish festivals, criticizing Israeli government policies, and playing sports with or against Jewish people are all normal, acceptable activities. Criticism of Israeli government policy is NOT antisemitism. However, denying the systematic murder of 6 million Jews is both antisemitic and illegal.
 
@@ -792,13 +792,13 @@
 
 ### Question 150
 
-**🇩🇪 Deutsch:** Ein Gerichtsschöffe / eine Gerichtsschöffin in Deutschland ist …
+**🇩🇪 Deutsch:** Eine Gerichtsschöffin/ein Gerichtsschöffe in Deutschland ist …
 **🇬🇧 English:** A lay judge in Germany is …
 
 | | Deutsch | English |
 |---|---|---|
-| ○ | der Stellvertreter / die Stellvertreterin des Stadtoberhaupts. | the deputy head of the city. |
-| ✅ | **ein ehrenamtlicher Richter / eine ehrenamtliche Richterin.** | **a volunteer (honorary) judge.** |
+| ○ | die Stellvertreterin/der Stellvertreter des Stadtoberhaupts. | the deputy head of the city. |
+| ✅ | **eine ehrenamtliche Richterin/ein ehrenamtlicher Richter.** | **a volunteer (honorary) judge.** |
 | ○ | ein Mitglied eines Gemeinderats. | a member of a municipal council. |
 | ○ | eine Person, die Jura studiert hat. | a person who studied law. |
 

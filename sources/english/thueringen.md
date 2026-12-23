@@ -4,8 +4,8 @@
 ---
 
 ### Question 301 — Coat of Arms
-**🇩🇪** Welches Wappen gehört zum Bundesland Thüringen?
-**🇬🇧** Which coat of arms belongs to Thuringia (Thüringen)?
+**🇩🇪** Welches Wappen gehört zum Freistaat Thüringen?
+**🇬🇧** Which coat of arms belongs to the Free State of Thuringia (Thüringen)?
 
 ![Question 301](../images/301-thueringen.png)
 
@@ -29,7 +29,7 @@
 | ○ | Nordfriesland | North Frisia |
 | ✅ | **Wartburgkreis** | **Wartburgkreis** |
 
-> **📝 Explanation:** Wartburgkreis is located in Thuringia (Thüringen); the other options are districts in different German states.
+> **📝 Explanation:** Wartburgkreis – Thuringia. The others are in different states: Ammerland – Lower Saxony, Altötting – Bavaria, North Frisia – Schleswig-Holstein.
 
 ### Question 303 — Landtag Term
 **🇩🇪** Für wie viele Jahre wird der Landtag in Thüringen gewählt?
@@ -94,7 +94,7 @@
 | ○ | Gera. | Gera. |
 | ○ | Jena. | Jena. |
 
-> **📝 Explanation:** Erfurt. is the state capital of Thuringia (Thüringen).
+> **📝 Explanation:** Erfurt is the state capital of Thuringia (Thüringen).
 
 ### Question 308 — Map Location
 **🇩🇪** Welches Bundesland ist Thüringen?
@@ -104,12 +104,12 @@
 
 | | Deutsch | English |
 |---|---|---|
-| ○ | Bild 1 | Image 1 |
-| ✅ | **Bild 2** | **Image 2** |
-| ○ | Bild 3 | Image 3 |
-| ○ | Bild 4 | Image 4 |
+| ○ | 1 | 1 |
+| ✅ | **2** | **2** |
+| ○ | 3 | 3 |
+| ○ | 4 | 4 |
 
-> **📝 Explanation:** Thuringia lies in central Germany and is often called the "green heart of Germany" due to its extensive forests.
+> **📝 Explanation:** Thuringia lies in the centre of Germany. It has no border with another country.
 
 ### Question 309 — Head of Government
 **🇩🇪** Wie nennt man die Regierungschefin/den Regierungschef in Thüringen?

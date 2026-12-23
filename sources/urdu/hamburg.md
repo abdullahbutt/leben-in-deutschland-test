@@ -4,8 +4,8 @@
 ---
 
 ### Question 301 — Coat of Arms
-**🇩🇪** Welches Wappen gehört zum Bundesland Hamburg?
-**🇵🇰** ہیمبرگ کا نشان کون سا ہے؟
+**🇩🇪** Welches Wappen gehört zur Freien und Hansestadt Hamburg?
+**🇵🇰** آزاد اور ہنسیاٹک شہر ہیمبرگ کا نشان کون سا ہے؟
 
 ![Question 301](../images/301-hamburg.png)
 
@@ -16,7 +16,7 @@
 | ○ | Bild 3 | تصویر 3 |
 | ○ | Bild 4 | تصویر 4 |
 
-> **📝 وضاحت:** درست تصویر ہیمبرگ کا سرکاری نشان دکھاتی ہے۔
+> **📝 وضاحت:** نشان میں سرخ ڈھال پر تین برجوں اور ایک دروازے والا سفید قلعہ ہے۔
 
 ### Question 302 — District
 **🇩🇪** Welches ist ein Bezirk von Hamburg?
@@ -29,7 +29,7 @@
 | ○ | Pankow | پانکاؤ |
 | ○ | Mecklenburgische Seenplatte | میکلن برگش سی پلیٹے |
 
-> **📝 وضاحت:** الٹونا ہیمبرگ میں واقع ہے؛ باقی آپشنز دیگر جرمن ریاستوں کے اضلاع ہیں۔
+> **📝 وضاحت:** الٹونا – ہیمبرگ۔ باقی دوسری ریاستوں میں ہیں: ہیملنگن – بریمن، پانکاؤ – برلن، میکلن برگش سی پلیٹے – میکلنبرگ-فورپومرن۔
 
 ### Question 303 — Landtag Term
 **🇩🇪** Für wie viele Jahre wird das Landesparlament in Hamburg gewählt?
@@ -94,7 +94,7 @@
 | ○ | Bayern | باویریا |
 | ○ | Thüringen | تھیورنگیا |
 
-> **📝 وضاحت:** ہیمبرگ جرمنی کی تین شہر ریاستوں میں سے ایک ہے۔
+> **📝 وضاحت:** ہیمبرگ بیک وقت شہر اور ریاست ہے۔ جرمنی میں تین شہری ریاستیں (Stadtstaaten) ہیں: برلن، ہیمبرگ اور بریمن۔
 
 ### Question 308 — Map Location
 **🇩🇪** Welches Bundesland ist Hamburg?
@@ -104,12 +104,12 @@
 
 | | Deutsch | اردو |
 |---|---|---|
-| ○ | Bild 1 | تصویر 1 |
-| ○ | Bild 2 | تصویر 2 |
-| ✅ | **Bild 3** | **تصویر 3** |
-| ○ | Bild 4 | تصویر 4 |
+| ○ | 1 | 1 |
+| ○ | 2 | 2 |
+| ✅ | **3** | **3** |
+| ○ | 4 | 4 |
 
-> **📝 وضاحت:** نقشہ جرمنی میں ہیمبرگ کے محلِ وقوع کو دکھاتا ہے۔
+> **📝 وضاحت:** ہیمبرگ جرمنی کے شمال میں دریائے ایلبے پر، شلیسوگ-ہولشٹائن اور لوئر سیکسنی کے درمیان واقع ہے۔
 
 ### Question 309 — Head of Government
 **🇩🇪** Wie nennt man die Regierungschefin/den Regierungschef des Stadtstaates Hamburg?

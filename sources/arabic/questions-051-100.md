@@ -8,48 +8,48 @@
 ### Question 51
 
 **🇩🇪** Zu einem demokratischen Rechtsstaat gehört es nicht, dass …
-**🇸🇦** ما الذي لا ينتمي إلى دولة ديمقراطية قائمة على سيادة القانون؟
+**🇸🇦** ما الذي لا ينتمي إلى دولة القانون الديمقراطية؟ أن …
 
 | | Deutsch | العربية |
 |---|---|---|
-| ○ | Menschen sich kritisch über die Regierung äußern können. | حكومة تسنّ قوانين دون موافقة البرلمان. |
-| ○ | Bürger friedlich demonstrieren gehen dürfen. | انتخابات حرة ونزيهة. |
-| ✅ | **Menschen von einer Privatpolizei ohne Grund verhaftet werden.** | **استقلال القضاء.** |
-| ○ | jemand ein Verbrechen begeht und deshalb verhaftet wird. | صون الحقوق الأساسية. |
+| ○ | Menschen sich kritisch über die Regierung äußern können. | يستطيع الناس انتقاد الحكومة. |
+| ○ | Bürger friedlich demonstrieren gehen dürfen. | يجوز للمواطنين التظاهر سلميًا. |
+| ✅ | **Menschen von einer Privatpolizei ohne Grund verhaftet werden.** | **تعتقل شرطة خاصة الناس دون سبب.** |
+| ○ | jemand ein Verbrechen begeht und deshalb verhaftet wird. | يرتكب شخص جريمة فيُعتقل بسببها. |
 
-> **📝 الشرح:** في دولة القانون الديمقراطية لا يجوز للحكومة سنّ قوانين دون موافقة البرلمان. الانتخابات الحرة والقضاء المستقل وصون الحقوق الأساسية مقوّمات أساسية.
+> **📝 الشرح:** في دولة القانون لا يجوز لأحد أن يعتقل الناس تعسفًا. الدولة وحدها يمكنها الاعتقال وعلى أساس قانون، ويجب أن يقرر قاضٍ في ذلك في اليوم التالي على أبعد تقدير (المادة 104).
 
 ---
 
 ### Question 52
 
-**🇩🇪** Was bedeutet "Volkssouveränität"? Alle Staatsgewalt geht vom …
-**🇸🇦** من يُدافع عن حقوق الأطفال في ألمانيا؟
+**🇩🇪** Was bedeutet „Volkssouveränität“? Alle Staatsgewalt geht vom …
+**🇸🇦** ماذا تعني "سيادة الشعب"؟ كل سلطة الدولة تنبع من …
 
 | | Deutsch | العربية |
 |---|---|---|
-| ✅ | **Volke aus.** | **الشرطة الفيدرالية.** |
-| ○ | Bundestag aus. | منظمات حقوق الأطفال وبعضها له وضع رسمي. |
-| ○ | preußischen König aus. | وزارة الخارجية. |
-| ○ | Bundesverfassungsgericht aus. | المحاكم الجزائية فقط. |
+| ✅ | **Volke aus.** | **الشعب.** |
+| ○ | Bundestag aus. | البوندستاغ. |
+| ○ | preußischen König aus. | الملك البروسي. |
+| ○ | Bundesverfassungsgericht aus. | المحكمة الدستورية الاتحادية. |
 
-> **📝 الشرح:** تتعدد مؤسسات حماية الطفل في ألمانيا. ثمة مفوّض اتحادي لحقوق الطفل، وخدمات الشباب (Jugendamt) التي تُقدم الدعم وتحمي الأطفال من الإيذاء.
+> **📝 الشرح:** تنص المادة 20 من القانون الأساسي: "كل سلطة الدولة تنبع من الشعب". يمارس الشعب هذه السلطة في الانتخابات والتصويت، ومن خلال البرلمان والحكومة والمحاكم.
 
 ---
 
 ### Question 53
 
-**🇩🇪** Was bedeutet "Rechtsstaat" in Deutschland?
-**🇸🇦** ما واجب الدولة الألمانية تجاه البيئة وفق القانون الأساسي؟
+**🇩🇪** Was bedeutet „Rechtsstaat“ in Deutschland?
+**🇸🇦** ماذا تعني "دولة القانون" (Rechtsstaat) في ألمانيا؟
 
 | | Deutsch | العربية |
 |---|---|---|
-| ○ | Der Staat hat Recht. | لا توجد أي أحكام بيئية في الدستور. |
-| ○ | Es gibt nur rechte Parteien. | الدولة ملزمة بحماية البيئة والحفاظ على الموارد الطبيعية. |
-| ○ | Die Bürgerinnen und Bürger entscheiden über Gesetze. | حماية البيئة مهمة القطاع الخاص وحده. |
-| ✅ | **Der Staat muss die Gesetze einhalten.** | **البيئة مسؤولية الاتحاد الأوروبي فحسب.** |
+| ○ | Der Staat hat Recht. | الدولة دائمًا على حق. |
+| ○ | Es gibt nur rechte Parteien. | توجد أحزاب يمينية فقط. |
+| ○ | Die Bürgerinnen und Bürger entscheiden über Gesetze. | يقرر المواطنون القوانين. |
+| ✅ | **Der Staat muss die Gesetze einhalten.** | **يجب على الدولة أن تلتزم بالقوانين.** |
 
-> **📝 الشرح:** بعد تعديل 1994 أصبحت حماية البيئة هدفًا دستوريًا في المادة 20a من القانون الأساسي. الدولة ملزمة بحماية الأسس الطبيعية للحياة والحيوانات للأجيال القادمة.
+> **📝 الشرح:** في دولة القانون تسري القوانين على الجميع، ومنهم الحكومة والدوائر والشرطة. ومن يرى أن الدولة ظلمته يمكنه اللجوء إلى محكمة مستقلة.
 
 ---
 
@@ -105,15 +105,15 @@
 
 ### Question 57
 
-**🇩🇪** Wer wird meistens zum Präsidenten / zur Präsidentin des Deutschen Bundestages gewählt?
+**🇩🇪** Wer wird meistens zur Präsidentin/zum Präsidenten des Deutschen Bundestages gewählt?
 **🇸🇦** من الذي يُنتخب عادة رئيسًا للبوندستاغ الألماني؟
 
 | | Deutsch | العربية |
 |---|---|---|
-| ○ | der / die älteste Abgeordnete im Parlament | أكبر عضو سنًا في البرلمان |
-| ○ | der Ministerpräsident / die Ministerpräsidentin des größten Bundeslandes | رئيس وزراء أكبر ولاية |
-| ✅ | **ein Abgeordneter / eine Abgeordnete der stärksten Fraktion** | **عضو من أقوى كتلة برلمانية** |
-| ○ | ein ehemaliger Bundeskanzler / eine ehemalige Bundeskanzlerin | مستشار اتحادي سابق |
+| ○ | die/der älteste Abgeordnete im Parlament | أكبر عضو سنًا في البرلمان |
+| ○ | die Ministerpräsidentin/der Ministerpräsident des größten Bundeslandes | رئيس وزراء أكبر ولاية |
+| ○ | eine ehemalige Bundeskanzlerin/ein ehemaliger Bundeskanzler | مستشار اتحادي سابق |
+| ✅ | **eine Abgeordnete/ein Abgeordneter der stärksten Fraktion** | **عضو من أقوى كتلة برلمانية** |
 
 > **📝 الشرح:** بحسب العرف، يكون رئيس البوندستاغ عضوًا من أقوى كتلة برلمانية، وليس بالضرورة أكبر عضو سنًا أو مستشارًا سابقًا.
 
@@ -121,15 +121,15 @@
 
 ### Question 58
 
-**🇩🇪** Wer ernennt in Deutschland die Minister / die Ministerinnen der Bundesregierung?
+**🇩🇪** Wer ernennt in Deutschland die Ministerinnen/die Minister der Bundesregierung?
 **🇸🇦** من الذي يعيّن وزراء الحكومة الاتحادية في ألمانيا؟
 
 | | Deutsch | العربية |
 |---|---|---|
-| ○ | der Präsident / die Präsidentin des Bundesverfassungsgerichtes | رئيس المحكمة الدستورية الاتحادية |
-| ✅ | **der Bundespräsident / die Bundespräsidentin** | **الرئيس الاتحادي** |
-| ○ | der Bundesratspräsident / die Bundesratspräsidentin | رئيس البوندسرات |
-| ○ | der Bundestagspräsident / die Bundestagspräsidentin | رئيس البوندستاغ |
+| ○ | die Präsidentin/der Präsident des Bundesverfassungsgerichtes | رئيس المحكمة الدستورية الاتحادية |
+| ✅ | **die Bundespräsidentin/der Bundespräsident** | **الرئيس الاتحادي** |
+| ○ | die Bundesratspräsidentin/der Bundesratspräsident | رئيس البوندسرات |
+| ○ | die Bundestagspräsidentin/der Bundestagspräsident | رئيس البوندستاغ |
 
 > **📝 الشرح:** يقوم الرئيس الاتحادي رسميًا بتعيين وإقالة الوزراء الاتحاديين بناءً على اقتراح المستشار.
 
@@ -174,7 +174,7 @@
 
 | | Deutsch | العربية |
 |---|---|---|
-| ○ | Der König / die Königin herrscht über das Volk. | يحكم الملك/الملكة الشعب. |
+| ○ | Die Königin/der König herrscht über das Volk. | يحكم الملك/الملكة الشعب. |
 | ○ | Das Bundesverfassungsgericht steht über der Verfassung. | المحكمة الدستورية الاتحادية فوق الدستور. |
 | ○ | Die Interessenverbände üben die Souveränität zusammen mit der Regierung aus. | تمارس جماعات المصالح السيادة مع الحكومة. |
 | ✅ | **Die Staatsgewalt geht vom Volke aus.** | **تنبع سلطة الدولة من الشعب.** |
@@ -190,10 +190,10 @@
 
 | | Deutsch | العربية |
 |---|---|---|
-| ○ | Kommunalwahl. | انتخابات بلدية. |
-| ✅ | **Landtagswahl.** | **انتخابات البرلمان الولائي.** |
-| ○ | Europawahl. | انتخابات أوروبية. |
-| ○ | Bundestagswahl. | انتخابات اتحادية. |
+| ○ | Kommunalwahl | انتخابات بلدية. |
+| ✅ | **Landtagswahl** | **انتخابات البرلمان الولائي.** |
+| ○ | Europawahl | انتخابات أوروبية. |
+| ○ | Bundestagswahl | انتخابات اتحادية. |
 
 > **📝 الشرح:** يُسمى انتخاب البرلمان الولائي (Landtag) بـ Landtagswahl، ويختلف عن الانتخابات البلدية أو الأوروبية أو الاتحادية.
 
@@ -240,7 +240,7 @@
 |---|---|---|
 | ○ | Gesetze zu entwerfen. | صياغة القوانين. |
 | ○ | die Bundesregierung zu kontrollieren. | مراقبة الحكومة الاتحادية. |
-| ○ | den Bundeskanzler / die Bundeskanzlerin zu wählen. | انتخاب المستشار الاتحادي. |
+| ○ | die Bundeskanzlerin/den Bundeskanzler zu wählen. | انتخاب المستشار الاتحادي. |
 | ✅ | **das Bundeskabinett zu bilden.** | **تشكيل مجلس الوزراء الاتحادي.** |
 
 > **📝 الشرح:** تشكيل مجلس الوزراء هو مهمة المستشار، وليس البوندستاغ. يقوم البوندستاغ بصياغة القوانين وانتخاب المستشار ومراقبة الحكومة.
@@ -287,7 +287,7 @@
 | | Deutsch | العربية |
 |---|---|---|
 | ○ | weil es in Deutschland nur staatliche Schulen gibt | لأنه لا توجد سوى مدارس حكومية في ألمانيا |
-| ○ | weil alle Schüler und Schülerinnen einen Schulabschluss haben müssen | لأن جميع الطلاب يجب أن يحصلوا على شهادة مدرسية |
+| ○ | weil alle Schülerinnen und Schüler einen Schulabschluss haben müssen | لأن جميع الطلاب يجب أن يحصلوا على شهادة مدرسية |
 | ○ | weil es in den Bundesländern verschiedene Schulen gibt | لأن هناك مدارس مختلفة في الولايات |
 | ✅ | **weil es nach dem Grundgesetz seine Aufgabe ist** | **لأنها مسؤولية الدولة بموجب القانون الأساسي** |
 
@@ -313,17 +313,17 @@
 
 ### Question 70
 
-**🇩🇪** Der deutsche Bundespräsident Gustav Heinemann gibt Helmut Schmidt 1974 die Ernennungsurkunde zum deutschen Bundeskanzler. Was gehört zu den Aufgaben des deutschen Bundespräsidenten / der deutschen Bundespräsidentin?
+**🇩🇪** Der deutsche Bundespräsident Gustav Heinemann gibt Helmut Schmidt 1974 die Ernennungsurkunde zum deutschen Bundeskanzler. Was gehört zu den Aufgaben der deutschen Bundespräsidentin/des deutschen Bundespräsidenten?
 **🇸🇦** في عام 1974، يقدم الرئيس الألماني غوستاف هاينمان لهيلموت شميت شهادة تعيينه مستشارًا اتحاديًا. ما هي إحدى مهام الرئيس الاتحادي الألماني؟
 
 ![Question 70](../images/70.png)
 
 | | Deutsch | العربية |
 |---|---|---|
-| ○ | Er / Sie führt die Regierungsgeschäfte. | يدير الشؤون الحكومية اليومية. |
-| ○ | Er / Sie kontrolliert die Regierungspartei. | يراقب الحزب الحاكم. |
-| ○ | Er / Sie wählt die Minister / Ministerinnen aus. | يختار الوزراء. |
-| ✅ | **Er / Sie schlägt den Kanzler / die Kanzlerin zur Wahl vor.** | **يقترح المستشار للانتخاب.** |
+| ○ | Sie/Er führt die Regierungsgeschäfte. | يدير الشؤون الحكومية اليومية. |
+| ○ | Sie/Er kontrolliert die Regierungspartei. | يراقب الحزب الحاكم. |
+| ○ | Sie/Er wählt die Ministerinnen/Minister aus. | يختار الوزراء. |
+| ✅ | **Sie/Er schlägt die Kanzlerin/den Kanzler zur Wahl vor.** | **يقترح المستشار للانتخاب.** |
 
 > **📝 الشرح:** يقترح الرئيس الاتحادي مرشحًا لمنصب المستشار لينتخبه البوندستاغ، ويعيّن رسميًا المستشار والوزراء — لكنه لا يدير الحكومة بنفسه.
 
@@ -331,15 +331,15 @@
 
 ### Question 71
 
-**🇩🇪** Wo hält sich der deutsche Bundeskanzler / die deutsche Bundeskanzlerin am häufigsten auf? Am häufigsten ist er / sie …
+**🇩🇪** Wo hält sich die deutsche Bundeskanzlerin/der deutsche Bundeskanzler am häufigsten auf? Am häufigsten ist sie/er …
 **🇸🇦** أين يوجد المستشار الاتحادي الألماني في أغلب الأحيان؟ يكون في الغالب …
 
 | | Deutsch | العربية |
 |---|---|---|
 | ○ | in Bonn, weil sich dort das Bundeskanzleramt und der Bundestag befinden. | في بون، لأن المستشارية والبوندستاغ موجودان هناك. |
-| ✅ | **in Berlin, weil sich dort das Bundeskanzleramt und der Bundestag befinden.** | **في برلين، لأن المستشارية والبوندستاغ موجودان هناك.** |
 | ○ | auf Schloss Meseberg, dem Gästehaus der Bundesregierung, um Staatsgäste zu empfangen. | في قصر ميزيبيرغ، دار ضيافة الحكومة، لاستقبال ضيوف الدولة. |
-| ○ | auf Schloss Bellevue, dem Amtssitz des Bundespräsidenten / der Bundespräsidentin, um Staatsgäste zu empfangen. | في قصر بيلفو، المقر الرسمي للرئيس، لاستقبال ضيوف الدولة. |
+| ○ | auf Schloss Bellevue, dem Amtssitz der Bundespräsidentin/des Bundespräsidenten, um Staatsgäste zu empfangen. | في قصر بيلفو، المقر الرسمي للرئيس، لاستقبال ضيوف الدولة. |
+| ✅ | **in Berlin, weil sich dort das Bundeskanzleramt und der Bundestag befinden.** | **في برلين، لأن المستشارية والبوندستاغ موجودان هناك.** |
 
 > **📝 الشرح:** منذ انتقال الحكومة من بون إلى برلين عام 1999، يتواجد المستشار غالبًا في برلين، حيث تقع المستشارية والبوندستاغ.
 
@@ -347,7 +347,7 @@
 
 ### Question 72
 
-**🇩🇪** Wie heißt der jetzige Bundeskanzler / die jetzige Bundeskanzlerin von Deutschland?
+**🇩🇪** Wie heißt die jetzige Bundeskanzlerin/der jetzige Bundeskanzler von Deutschland?
 **🇸🇦** ما اسم المستشار الاتحادي الألماني الحالي؟
 
 | | Deutsch | العربية |
@@ -491,7 +491,7 @@
 
 ### Question 81
 
-**🇩🇪** Wer wählt den Bundeskanzler / die Bundeskanzlerin in Deutschland?
+**🇩🇪** Wer wählt die Bundeskanzlerin/den Bundeskanzler in Deutschland?
 **🇸🇦** من ينتخب المستشار الاتحادي في ألمانيا؟
 
 | | Deutsch | العربية |
@@ -512,10 +512,10 @@
 
 | | Deutsch | العربية |
 |---|---|---|
-| ○ | der Bundestagspräsident / die Bundestagspräsidentin | رئيس البوندستاغ |
-| ○ | der Bundespräsident / die Bundespräsidentin | الرئيس الاتحادي |
-| ✅ | **der Bundeskanzler / die Bundeskanzlerin** | **المستشار الاتحادي** |
-| ○ | der Bundesratspräsident / die Bundesratspräsidentin | رئيس البوندسرات |
+| ○ | die Bundestagspräsidentin/der Bundestagspräsident | رئيس البوندستاغ |
+| ○ | die Bundespräsidentin/der Bundespräsident | الرئيس الاتحادي |
+| ○ | die Bundesratspräsidentin/der Bundesratspräsident | رئيس البوندسرات |
+| ✅ | **die Bundeskanzlerin/der Bundeskanzler** | **المستشار الاتحادي** |
 
 > **📝 الشرح:** يرأس المستشار الاتحادي مجلس الوزراء الاتحادي ويحدد التوجهات السياسية العامة (Richtlinienkompetenz).
 
@@ -523,7 +523,7 @@
 
 ### Question 83
 
-**🇩🇪** Wer wählt den deutschen Bundeskanzler / die deutsche Bundeskanzlerin?
+**🇩🇪** Wer wählt die deutsche Bundeskanzlerin/den deutschen Bundeskanzler?
 **🇸🇦** من ينتخب المستشار الاتحادي الألماني؟
 
 | | Deutsch | العربية |
@@ -539,7 +539,7 @@
 
 ### Question 84
 
-**🇩🇪** Welche Hauptaufgabe hat der deutsche Bundespräsident / die deutsche Bundespräsidentin? Er / Sie …
+**🇩🇪** Welche Hauptaufgabe hat die deutsche Bundespräsidentin/der deutsche Bundespräsident? Sie/Er …
 **🇸🇦** ما هي المهمة الرئيسية للرئيس الاتحادي الألماني؟ …
 
 | | Deutsch | العربية |
@@ -561,7 +561,7 @@
 | | Deutsch | العربية |
 |---|---|---|
 | ○ | die Abgeordneten des Bundestages | أعضاء البوندستاغ |
-| ○ | die Minister und Ministerinnen der Bundesregierung | وزراء الحكومة الاتحادية |
+| ○ | die Ministerinnen und Minister der Bundesregierung | وزراء الحكومة الاتحادية |
 | ✅ | **die Regierungsvertreter der Bundesländer** | **ممثلو حكومات الولايات** |
 | ○ | die Parteimitglieder | أعضاء الأحزاب |
 
@@ -571,7 +571,7 @@
 
 ### Question 86
 
-**🇩🇪** Wer wählt in Deutschland den Bundespräsidenten / die Bundespräsidentin?
+**🇩🇪** Wer wählt in Deutschland die Bundespräsidentin/den Bundespräsidenten?
 **🇸🇦** من ينتخب الرئيس الاتحادي في ألمانيا؟
 
 | | Deutsch | العربية |
@@ -592,10 +592,10 @@
 
 | | Deutsch | العربية |
 |---|---|---|
-| ○ | der Bundeskanzler / die Bundeskanzlerin | المستشار الاتحادي |
-| ✅ | **der Bundespräsident / die Bundespräsidentin** | **الرئيس الاتحادي** |
-| ○ | der Bundesratspräsident / die Bundesratspräsidentin | رئيس البوندسرات |
-| ○ | der Bundestagspräsident / die Bundestagspräsidentin | رئيس البوندستاغ |
+| ○ | die Bundeskanzlerin/der Bundeskanzler | المستشار الاتحادي |
+| ✅ | **die Bundespräsidentin/der Bundespräsident** | **الرئيس الاتحادي** |
+| ○ | die Bundesratspräsidentin/der Bundesratspräsident | رئيس البوندسرات |
+| ○ | die Bundestagspräsidentin/der Bundestagspräsident | رئيس البوندستاغ |
 
 > **📝 الشرح:** الرئيس الاتحادي هو رئيس دولة ألمانيا، وهو منصب شرفي إلى حد كبير، ويختلف عن المستشار الذي يرأس الحكومة.
 
@@ -609,9 +609,9 @@
 | | Deutsch | العربية |
 |---|---|---|
 | ✅ | **kontrolliert die Regierung.** | **تراقب الحكومة.** |
-| ○ | entscheidet, wer Bundesminister / Bundesministerin wird. | تقرر من يصبح وزيرًا اتحاديًا. |
+| ○ | entscheidet, wer Bundesministerin/Bundesminister wird. | تقرر من يصبح وزيرًا اتحاديًا. |
 | ○ | bestimmt, wer im Bundesrat sitzt. | تحدد من يجلس في البوندسرات. |
-| ○ | schlägt die Regierungschefs / Regierungschefinnen der Länder vor. | تقترح رؤساء حكومات الولايات. |
+| ○ | schlägt die Regierungschefinnen/Regierungschefs der Länder vor. | تقترح رؤساء حكومات الولايات. |
 
 > **📝 الشرح:** الدور الرئيسي للمعارضة البرلمانية هو مراقبة الحكومة وفحص أدائها — فهي لا تعيّن الوزراء ولا تحدد قيادة البوندسرات أو الولايات.
 
@@ -688,10 +688,10 @@
 
 | | Deutsch | العربية |
 |---|---|---|
-| ✅ | **mehr Sitze erhält die Partei im Parlament.** | **سيحصل على مقاعد أكثر في البرلمان.** |
 | ○ | weniger Erststimmen kann sie haben. | سيحصل على أصوات أولى أقل. |
 | ○ | mehr Direktkandidaten der Partei ziehen ins Parlament ein. | سيدخل مرشحوها المباشرون البرلمان بأعداد أكبر. |
 | ○ | größer ist das Risiko, eine Koalition bilden zu müssen. | سيزداد خطر الاضطرار لتشكيل ائتلاف. |
+| ✅ | **mehr Sitze erhält die Partei im Parlament.** | **سيحصل على مقاعد أكثر في البرلمان.** |
 
 > **📝 الشرح:** يحدد الصوت الثاني (Zweitstimme) الحصة الإجمالية لكل حزب من مقاعد البوندستاغ — كلما زادت الأصوات الثانية، زاد إجمالي المقاعد.
 
@@ -763,15 +763,15 @@
 
 ### Question 98
 
-**🇩🇪** Wenn Abgeordnete im Deutschen Bundestag ihre Fraktion wechseln, ...
+**🇩🇪** Wenn Abgeordnete im Deutschen Bundestag ihre Fraktion wechseln, …
 **🇸🇦** عندما يغيّر أعضاء البوندستاغ الألماني كتلتهم البرلمانية، …
 
 | | Deutsch | العربية |
 |---|---|---|
-| ✅ | **kann die Regierung ihre Mehrheit verlieren.** | **يمكن أن تفقد الحكومة أغلبيتها.** |
 | ○ | dürfen sie nicht mehr an den Sitzungen des Parlaments teilnehmen. | لا يمكنهم بعد ذلك حضور جلسات البرلمان. |
-| ○ | muss der Bundespräsident / die Bundespräsidentin zuvor sein / ihr Einverständnis geben. | يجب على الرئيس الاتحادي الموافقة أولاً. |
-| ○ | dürfen die Wähler / Wählerinnen dieser Abgeordneten noch einmal wählen. | يمكن لناخبي هؤلاء الأعضاء التصويت مرة أخرى. |
+| ✅ | **kann die Regierung ihre Mehrheit verlieren.** | **يمكن أن تفقد الحكومة أغلبيتها.** |
+| ○ | muss die Bundespräsidentin/der Bundespräsident zuvor ihr/sein Einverständnis geben. | يجب على الرئيس الاتحادي الموافقة أولاً. |
+| ○ | dürfen die Wählerinnen/Wähler dieser Abgeordneten noch einmal wählen. | يمكن لناخبي هؤلاء الأعضاء التصويت مرة أخرى. |
 
 > **📝 الشرح:** إذا غيّر عدد كافٍ من النواب كتلتهم، يمكن أن يفقد الائتلاف الحاكم أغلبيته البرلمانية، لأن الائتلافات تعتمد على عدد معين من المقاعد.
 
@@ -784,10 +784,10 @@
 
 | | Deutsch | العربية |
 |---|---|---|
-| ✅ | **Arbeitgeber / Arbeitgeberinnen und Arbeitnehmer / Arbeitnehmerinnen** | **أصحاب العمل والموظفون** |
-| ○ | nur Arbeitnehmer / Arbeitnehmerinnen | الموظفون فقط |
+| ✅ | **Arbeitgeberinnen/Arbeitgeber und Arbeitnehmerinnen/Arbeitnehmer** | **أصحاب العمل والموظفون** |
+| ○ | nur Arbeitnehmerinnen/Arbeitnehmer | الموظفون فقط |
 | ○ | alle Staatsangehörigen | جميع المواطنين |
-| ○ | nur Arbeitgeber / Arbeitgeberinnen | أصحاب العمل فقط |
+| ○ | nur Arbeitgeberinnen/Arbeitgeber | أصحاب العمل فقط |
 
 > **📝 الشرح:** تُقسّم اشتراكات التأمين الاجتماعي بين أصحاب العمل والموظفين، حيث يدفع كل طرف نحو النصف.
 
@@ -800,8 +800,8 @@
 
 | | Deutsch | العربية |
 |---|---|---|
-| ○ | die gesetzliche Rentenversicherung | تأمين المعاش القانوني |
 | ✅ | **die Lebensversicherung** | **التأمين على الحياة** |
+| ○ | die gesetzliche Rentenversicherung | تأمين المعاش القانوني |
 | ○ | die Arbeitslosenversicherung | تأمين البطالة |
 | ○ | die Pflegeversicherung | تأمين الرعاية طويلة الأمد |
 

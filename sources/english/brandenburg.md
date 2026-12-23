@@ -11,10 +11,10 @@
 
 | | Deutsch | English |
 |---|---|---|
-| ○ | Bild 1 | Image 1 |
+| ✅ | **Bild 1** | **Image 1** |
 | ○ | Bild 2 | Image 2 |
 | ○ | Bild 3 | Image 3 |
-| ✅ | **Bild 4** | **Image 4** |
+| ○ | Bild 4 | Image 4 |
 
 > **📝 Explanation:** Brandenburg's coat of arms shows a red eagle on a white/silver shield, symbolizing the historic Margraviate of Brandenburg.
 
@@ -29,7 +29,7 @@
 | ○ | Vogtlandkreis | Vogtlandkreis |
 | ○ | Amberg-Sulzbach | Amberg-Sulzbach |
 
-> **📝 Explanation:** Prignitz is located in Brandenburg; the other options are districts in different German states.
+> **📝 Explanation:** Prignitz – Brandenburg. The others are in different states: Rhein-Sieg-Kreis – North Rhine-Westphalia, Vogtlandkreis – Saxony, Amberg-Sulzbach – Bavaria.
 
 ### Question 303 — Landtag Term
 **🇩🇪** Für wie viele Jahre wird der Landtag in Brandenburg gewählt?
@@ -77,9 +77,9 @@
 | | Deutsch | English |
 |---|---|---|
 | ○ | bei den Kirchen | at the churches |
-| ○ | bei der Verbraucherzentrale | at the Consumer Advice Centre |
-| ✅ | **bei der Landeszentrale für politische Bildung** | **at the State Agency for Civic Education** |
 | ○ | beim Ordnungsamt der Gemeinde | at the municipal public order office |
+| ✅ | **bei der Landeszentrale für politische Bildung** | **at the State Agency for Civic Education** |
+| ○ | bei der Verbraucherzentrale | at the Consumer Advice Centre |
 
 > **📝 Explanation:** Civic/political education information in Brandenburg is provided at the State Agency for Civic Education.
 
@@ -94,7 +94,7 @@
 | ○ | Brandenburg. | Brandenburg (city). |
 | ○ | Frankfurt/Oder. | Frankfurt (Oder). |
 
-> **📝 Explanation:** Potsdam. is the state capital of Brandenburg.
+> **📝 Explanation:** Potsdam is the state capital of Brandenburg.
 
 ### Question 308 — Map Location
 **🇩🇪** Welches Bundesland ist Brandenburg?
@@ -104,12 +104,12 @@
 
 | | Deutsch | English |
 |---|---|---|
-| ○ | Bild 1 | Image 1 |
-| ○ | Bild 2 | Image 2 |
-| ○ | Bild 3 | Image 3 |
-| ✅ | **Bild 4** | **Image 4** |
+| ○ | 1 | 1 |
+| ○ | 2 | 2 |
+| ○ | 3 | 3 |
+| ✅ | **4** | **4** |
 
-> **📝 Explanation:** Brandenburg surrounds the city-state of Berlin and lies in northeastern Germany, bordering Poland.
+> **📝 Explanation:** Brandenburg lies in the northeast of Germany and borders Poland.
 
 ### Question 309 — Head of Government
 **🇩🇪** Wie nennt man die Regierungschefin/den Regierungschef in Brandenburg?

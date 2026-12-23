@@ -13,8 +13,8 @@
 | | Deutsch | اردو |
 |---|---|---|
 | ○ | Großbritannien | برطانیہ |
-| ○ | die Bundesrepublik Deutschland | جرمن وفاقی جمہوریہ |
 | ✅ | **die DDR** | **جی ڈی آر** |
+| ○ | die Bundesrepublik Deutschland | جرمن وفاقی جمہوریہ |
 | ○ | die USA | امریکہ |
 
 > **📝 وضاحت:** GDR (مشرقی جرمنی) نے مغرب کی طرف بڑے پیمانے پر ہجرت روکنے کے لیے 1961 میں برلن کی دیوار تعمیر کی۔
@@ -119,7 +119,7 @@
 
 ### Question 158
 
-**🇩🇪** Das „Dritte Reich" war eine …
+**🇩🇪** Das „Dritte Reich“ war eine …
 **🇵🇰** "تیسری رائیخ" کیا تھی؟
 
 | | Deutsch | اردو |
@@ -143,7 +143,7 @@
 | ✅ | **freie Wahlen** | **آزاد انتخابات** |
 | ○ | Pressezensur | پریس سنسرشپ |
 | ○ | willkürliche Verhaftungen | من مانی گرفتاریاں |
-| ○ | Verfolgung der Juden | یہودیوں پر ظلم |
+| ○ | Verfolgung von Juden | یہودیوں پر ظلم |
 
 > **📝 وضاحت:** نازی حکومت کے تحت آزاد انتخابات موجود نہیں تھے — اس کے بجائے سنسرشپ، من مانی گرفتاریاں اور ظلم و ستم عام تھا۔
 
@@ -161,7 +161,7 @@
 | ○ | der Vietnamkrieg | ویتنام جنگ |
 | ○ | der Golfkrieg | خلیجی جنگ |
 
-> **📝 وضاحت:** دوسری عالمی جنگ 1939 سے 1945 تک جاری رہی۔
+> **📝 وضاحت:** دوسری عالمی جنگ یکم ستمبر 1939 کو پولینڈ پر جرمن حملے سے شروع ہوئی اور 1945 میں ختم ہوئی۔ اس میں ساڑھے پانچ کروڑ سے زیادہ لوگ مارے گئے۔ پہلی عالمی جنگ 1914 سے 1918 تک جاری رہی۔
 
 ---
 
@@ -246,15 +246,15 @@
 
 ### Question 166
 
-**🇩🇪** Bei welchen Demonstrationen in Deutschland riefen die Menschen „Wir sind das Volk"?
+**🇩🇪** Bei welchen Demonstrationen in Deutschland riefen die Menschen „Wir sind das Volk“?
 **🇵🇰** جرمنی میں کن مظاہروں میں لوگ "ہم عوام ہیں" کے نعرے لگاتے تھے؟
 
 | | Deutsch | اردو |
 |---|---|---|
-| ✅ | **bei den Montagsdemonstrationen 1989 in der DDR** | **1989 میں GDR میں سوموار کے مظاہروں میں** |
 | ○ | beim Arbeiteraufstand 1953 in der DDR | 1953 کے GDR کارکنوں کی بغاوت میں |
 | ○ | bei den Demonstrationen 1968 in der Bundesrepublik Deutschland | 1968 میں مغربی جرمنی کے مظاہروں میں |
 | ○ | bei den Anti-Atomkraft-Demonstrationen 1985 in der Bundesrepublik Deutschland | 1985 کے مغربی جرمنی کے اینٹی نیوکلیئر مظاہروں میں |
+| ✅ | **bei den Montagsdemonstrationen 1989 in der DDR** | **1989 میں GDR میں سوموار کے مظاہروں میں** |
 
 > **📝 وضاحت:** GDR میں 1989 کے سوموار کے مظاہرے، خصوصاً لائپزگ میں، پُرامن انقلاب کے لیے اہم تھے جس نے دیوار کے گرنے کا سبب بنا۔
 
@@ -262,7 +262,7 @@
 
 ### Question 167
 
-**🇩🇪** Welche Länder wurden nach dem Zweiten Weltkrieg in Deutschland als „Alliierte Besatzungsmächte" bezeichnet?
+**🇩🇪** Welche Länder wurden nach dem Zweiten Weltkrieg in Deutschland als „Alliierte Besatzungsmächte“ bezeichnet?
 **🇵🇰** دوسری عالمی جنگ کے بعد جرمنی میں کن ممالک کو "اتحادی قابض طاقتیں" کہا جاتا تھا؟
 
 | | Deutsch | اردو |
@@ -278,7 +278,7 @@
 
 ### Question 168
 
-**🇩🇪** Welches Land war keine „Alliierte Besatzungsmacht" in Deutschland?
+**🇩🇪** Welches Land war keine „Alliierte Besatzungsmacht“ in Deutschland?
 **🇵🇰** کون سا ملک جرمنی میں "اتحادی قابض طاقت" نہیں تھا؟
 
 | | Deutsch | اردو |
@@ -315,9 +315,9 @@
 
 | | Deutsch | اردو |
 |---|---|---|
+| ✅ | **das Verbot von Parteien** | **سیاسی جماعتوں پر پابندی** |
 | ○ | das Recht zur freien Entfaltung der Persönlichkeit | شخصیت کی آزادانہ نشوونما کا حق |
 | ○ | Pressefreiheit | آزادیٔ صحافت |
-| ✅ | **das Verbot von Parteien** | **سیاسی جماعتوں پر پابندی** |
 | ○ | den Schutz der Menschenwürde | انسانی وقار کا تحفظ |
 
 > **📝 وضاحت:** نازی حکومت نے NSDAP کے سوا تمام سیاسی جماعتوں پر پابندی لگا دی — ذاتی آزادیوں، آزادیٔ صحافت، یا انسانی وقار کے تحفظ کے بالکل برعکس۔
@@ -347,10 +347,10 @@
 
 | | Deutsch | اردو |
 |---|---|---|
-| ○ | amerikanischen Besatzungszone. | امریکی قبضہ زون میں۔ |
-| ○ | französischen Besatzungszone. | فرانسیسی قبضہ زون میں۔ |
-| ○ | britischen Besatzungszone. | برطانوی قبضہ زون میں۔ |
-| ✅ | **sowjetischen Besatzungszone.** | **سوویت قبضہ زون میں۔** |
+| ○ | amerikanischen Besatzungszone | امریکی قبضہ زون میں۔ |
+| ○ | französischen Besatzungszone | فرانسیسی قبضہ زون میں۔ |
+| ○ | britischen Besatzungszone | برطانوی قبضہ زون میں۔ |
+| ✅ | **sowjetischen Besatzungszone** | **سوویت قبضہ زون میں۔** |
 
 > **📝 وضاحت:** GDR (مشرقی جرمنی) 1949 میں سوویت قبضہ زون میں قائم ہوئی۔
 
@@ -440,13 +440,13 @@
 
 ### Question 178
 
-**🇩🇪** Vom Juni 1948 bis zum Mai 1949 wurden die Bürger und Bürgerinnen von West-Berlin durch eine Luftbrücke versorgt. Welcher Umstand war dafür verantwortlich?
+**🇩🇪** Vom Juni 1948 bis zum Mai 1949 wurden die Bürgerinnen und Bürger von West-Berlin durch eine Luftbrücke versorgt. Welcher Umstand war dafür verantwortlich?
 **🇵🇰** جون 1948 سے مئی 1949 تک مغربی برلن کے شہریوں کو ایئر لفٹ کے ذریعے سامان فراہم کیا گیا۔ اس کی وجہ کیا تھی؟
 
 | | Deutsch | اردو |
 |---|---|---|
 | ○ | Für Frankreich war eine Versorgung der West-Berliner Bevölkerung mit dem Flugzeug kostengünstiger. | فرانس کے لیے ہوائی جہاز کے ذریعے سپلائی سستی تھی۔ |
-| ○ | Die amerikanischen Soldaten / Soldatinnen hatten beim Landtransport Angst vor Überfällen. | امریکی فوجی زمینی نقل و حمل کے دوران حملوں سے خوفزدہ تھے۔ |
+| ○ | Die amerikanischen Soldatinnen und Soldaten hatten beim Landtransport Angst vor Überfällen. | امریکی فوجی زمینی نقل و حمل کے دوران حملوں سے خوفزدہ تھے۔ |
 | ○ | Für Großbritannien war die Versorgung über die Luftbrücke schneller. | برطانیہ کے لیے ایئر لفٹ کے ذریعے سپلائی تیز تھی۔ |
 | ✅ | **Die Sowjetunion unterbrach den gesamten Verkehr auf dem Landwege.** | **سوویت یونین نے تمام زمینی نقل و حمل منقطع کر دی۔** |
 
@@ -522,7 +522,7 @@
 
 ### Question 183
 
-**🇩🇪** Wann war in der Bundesrepublik Deutschland das „Wirtschaftswunder"?
+**🇩🇪** Wann war in der Bundesrepublik Deutschland das „Wirtschaftswunder“?
 **🇵🇰** مغربی جرمنی میں "معاشی معجزہ" (Wirtschaftswunder) کب تھا؟
 
 | | Deutsch | اردو |
@@ -554,15 +554,15 @@
 
 ### Question 185
 
-**🇩🇪** Wofür stand der Ausdruck „Eiserner Vorhang"? Für die Abschottung …
+**🇩🇪** Wofür stand der Ausdruck „Eiserner Vorhang“? Für die Abschottung …
 **🇵🇰** "آہنی پردہ" کی اصطلاح کس چیز کی نمائندگی کرتی تھی؟
 
 | | Deutsch | اردو |
 |---|---|---|
-| ✅ | **des Warschauer Pakts gegen den Westen.** | **وارسا معاہدے کو مغرب سے۔** |
-| ○ | Norddeutschlands gegen Süddeutschland. | شمالی جرمنی کو جنوبی جرمنی سے۔ |
-| ○ | Nazi-Deutschlands gegen die Alliierten. | نازی جرمنی کو اتحادیوں سے۔ |
-| ○ | Europas gegen die USA. | یورپ کو امریکہ سے۔ |
+| ✅ | **des Warschauer Pakts gegen den Westen** | **وارسا معاہدے کو مغرب سے۔** |
+| ○ | Norddeutschlands gegen Süddeutschland | شمالی جرمنی کو جنوبی جرمنی سے۔ |
+| ○ | Nazi-Deutschlands gegen die Alliierten | نازی جرمنی کو اتحادیوں سے۔ |
+| ○ | Europas gegen die USA | یورپ کو امریکہ سے۔ |
 
 > **📝 وضاحت:** "آہنی پردہ" سرد جنگ کے دوران سوویت کی قیادت میں وارسا معاہدے کے بلاک اور مغربی یورپ کے درمیان سیاسی اور فوجی رکاوٹ کی علامت تھا۔
 
@@ -595,8 +595,8 @@
 |---|---|---|
 | ○ | Preußen | پرشیا |
 | ○ | Bundesrepublik Deutschland | جرمن وفاقی جمہوریہ |
+| ○ | „Drittes Reich“ | "تیسری رائیخ" |
 | ✅ | **DDR** | **جی ڈی آر** |
-| ○ | „Drittes Reich" | "تیسری رائیخ" |
 
 > **📝 وضاحت:** GDR کے پرچم میں ہتھوڑا، کمپاس، اور گندم کا حلقہ شامل تھا — جو مزدوروں، دانشوروں، اور کسانوں کی علامت تھا — جسے 1959 میں معیاری سیاہ-سرخ-سنہری پرچم میں شامل کیا گیا۔
 
@@ -614,7 +614,7 @@
 | ○ | 1959 | 1959 |
 | ✅ | **1961** | **1961** |
 
-> **📝 وضاحت:** برلن دیوار 1961 میں تعمیر ہوئی۔
+> **📝 وضاحت:** 13 اگست 1961 کی رات جی ڈی آر نے مغربی برلن کی سرحد بند کر دی۔ خاندان اور دوست اچانک ایک دوسرے سے جدا ہو گئے۔ دیوار 28 سال قائم رہی، 9 نومبر 1989 تک۔
 
 ---
 
@@ -732,7 +732,7 @@
 
 ### Question 196
 
-**🇩🇪** Warum nennt man die Zeit im Herbst 1989 in der DDR „Die Wende"? In dieser Zeit veränderte sich die DDR politisch …
+**🇩🇪** Warum nennt man die Zeit im Herbst 1989 in der DDR „Die Wende“? In dieser Zeit veränderte sich die DDR politisch …
 **🇵🇰** GDR میں خزاں 1989 کے دور کو "ڈی وینڈے" (موڑ) کیوں کہا جاتا ہے؟
 
 | | Deutsch | اردو |
@@ -780,7 +780,7 @@
 
 ### Question 199
 
-**🇩🇪** Mit der Abkürzung „Stasi" meinte man in der DDR …
+**🇩🇪** Mit der Abkürzung „Stasi“ meinte man in der DDR …
 **🇵🇰** GDR میں مخفف "سٹازی" سے کیا مراد لیا جاتا تھا؟
 
 | | Deutsch | اردو |

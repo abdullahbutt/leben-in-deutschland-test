@@ -28,7 +28,7 @@
 | ○ | Prignitz | Prignitz |
 | ✅ | **Main-Taunus-Kreis** | **Main-Taunus-Kreis** |
 
-> **📝 Explanation:** Main-Taunus-Kreis is a district located in Hesse, near Frankfurt. Ammerland is in Lower Saxony, Altötting is in Bavaria, and Prignitz is in Brandenburg.
+> **📝 Explanation:** Main-Taunus-Kreis – Hesse. The others are in different states: Ammerland – Lower Saxony, Altötting – Bavaria, Prignitz – Brandenburg.
 
 ### Question 303 — Landtag Term
 **🇩🇪** Für wie viele Jahre wird der Landtag in Hessen gewählt?
@@ -41,7 +41,7 @@
 | ✅ | **5** | **5** |
 | ○ | 6 | 6 |
 
-> **📝 Explanation:** The Hessian Landtag is elected for a term of 5 years, longer than the 4-year term common in most other German states.
+> **📝 Explanation:** The Landtag of Hesse is elected for 5 years. Only in Bremen is the term 4 years.
 
 ### Question 304 — Voting Age
 **🇩🇪** Ab welchem Alter darf man in Hessen bei Kommunalwahlen wählen?
@@ -103,36 +103,36 @@
 
 | | Deutsch | English |
 |---|---|---|
-| ○ | Bild 1 | Image 1 |
-| ○ | Bild 2 | Image 2 |
-| ✅ | **Bild 3** | **Image 3** |
-| ○ | Bild 4 | Image 4 |
+| ○ | 1 | 1 |
+| ○ | 2 | 2 |
+| ✅ | **3** | **3** |
+| ○ | 4 | 4 |
 
-> **📝 Explanation:** Hesse is located in west-central Germany, bordering North Rhine-Westphalia, Rhineland-Palatinate, Bavaria, Thuringia, Lower Saxony, and Baden-Württemberg.
+> **📝 Explanation:** Hesse lies in the centre of Germany. It has no border with another country.
 
 ### Question 309 — Head of Government
-**🇩🇪** Wie nennt man den Regierungschef / die Regierungschefin in Hessen?
+**🇩🇪** Wie nennt man die Regierungschefin/den Regierungschef in Hessen?
 **🇬🇧** What is the head of government in Hesse called?
 
 | | Deutsch | English |
 |---|---|---|
-| ○ | Erster Minister / Erste Ministerin | First Minister |
-| ○ | Premierminister / Premierministerin | Prime Minister |
-| ○ | Bürgermeister / Bürgermeisterin | Mayor |
-| ✅ | **Ministerpräsident / Ministerpräsidentin** | **Minister-President** |
+| ○ | Erste Ministerin/Erster Minister | First Minister |
+| ○ | Premierministerin/Premierminister | Prime Minister |
+| ○ | Bürgermeisterin/Bürgermeister | Mayor |
+| ✅ | **Ministerpräsidentin/Ministerpräsident** | **Minister-President** |
 
-> **📝 Explanation:** As in all German states, the head of government in Hesse holds the title Ministerpräsident/in (Minister-President) — not Prime Minister or Mayor. As of 2025: Boris Rhein (CDU).
+> **📝 Explanation:** The head of government in Hesse holds the title Ministerpräsident/in (Minister-President). Only the three city-states Berlin, Hamburg and Bremen use other titles.
 
 ### Question 310 — Ministries
-**🇩🇪** Welchen Minister / welche Ministerin hat Hessen nicht?
+**🇩🇪** Welche Ministerin/welchen Minister hat Hessen nicht?
 **🇬🇧** Which minister does Hesse NOT have?
 
 | | Deutsch | English |
 |---|---|---|
-| ○ | Justizminister / Justizministerin | Minister of Justice |
-| ✅ | **Außenminister / Außenministerin** | **Minister of Foreign Affairs** |
-| ○ | Finanzminister / Finanzministerin | Minister of Finance |
-| ○ | Innenminister / Innenministerin | Minister of the Interior |
+| ○ | Justizministerin/Justizminister | Minister of Justice |
+| ✅ | **Außenministerin/Außenminister** | **Minister of Foreign Affairs** |
+| ○ | Finanzministerin/Finanzminister | Minister of Finance |
+| ○ | Innenministerin/Innenminister | Minister of the Interior |
 
 > **📝 Explanation:** Foreign affairs are a federal responsibility in Germany, not a state matter — so no German state, including Hesse, has a Minister of Foreign Affairs.
 

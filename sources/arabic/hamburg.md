@@ -4,8 +4,8 @@
 ---
 
 ### Question 301 — Coat of Arms
-**🇩🇪** Welches Wappen gehört zum Bundesland Hamburg?
-**🇸🇦** أي شعار ينتمي إلى ولاية هامبورغ؟
+**🇩🇪** Welches Wappen gehört zur Freien und Hansestadt Hamburg?
+**🇸🇦** أي شعار ينتمي إلى مدينة هامبورغ الحرة والهانزية؟
 
 ![Question 301](../images/301-hamburg.png)
 
@@ -16,7 +16,7 @@
 | ○ | Bild 3 | الصورة 3 |
 | ○ | Bild 4 | الصورة 4 |
 
-> **📝 الشرح:** تُظهر الصورة الصحيحة الشعار الرسمي لولاية هامبورغ.
+> **📝 الشرح:** يُظهر الشعار قلعة بيضاء بثلاثة أبراج وبوابة على خلفية حمراء.
 
 ### Question 302 — District
 **🇩🇪** Welches ist ein Bezirk von Hamburg?
@@ -29,7 +29,7 @@
 | ○ | Pankow | بانكوف |
 | ○ | Mecklenburgische Seenplatte | مقاطعة بحيرات مكلنبورغ |
 
-> **📝 الشرح:** تقع ألتونا في هامبورغ؛ أما الخيارات الأخرى فهي مقاطعات في ولايات ألمانية أخرى.
+> **📝 الشرح:** ألتونا – هامبورغ. أما الخيارات الأخرى فتقع في ولايات أخرى: هيميلينغن – بريمن، بانكوف – برلين، مقاطعة بحيرات مكلنبورغ – مكلنبورغ-فوربومرن.
 
 ### Question 303 — Landtag Term
 **🇩🇪** Für wie viele Jahre wird das Landesparlament in Hamburg gewählt?
@@ -94,7 +94,7 @@
 | ○ | Bayern | بافاريا |
 | ○ | Thüringen | تورينغن |
 
-> **📝 الشرح:** هامبورغ هي إحدى مدن-الدول الثلاث في ألمانيا.
+> **📝 الشرح:** هامبورغ مدينة وولاية في آن واحد. توجد في ألمانيا ثلاث ولايات-مدن (Stadtstaaten): برلين وهامبورغ وبريمن.
 
 ### Question 308 — Map Location
 **🇩🇪** Welches Bundesland ist Hamburg?
@@ -104,12 +104,12 @@
 
 | | Deutsch | العربية |
 |---|---|---|
-| ○ | Bild 1 | الصورة 1 |
-| ○ | Bild 2 | الصورة 2 |
-| ✅ | **Bild 3** | **الصورة 3** |
-| ○ | Bild 4 | الصورة 4 |
+| ○ | 1 | 1 |
+| ○ | 2 | 2 |
+| ✅ | **3** | **3** |
+| ○ | 4 | 4 |
 
-> **📝 الشرح:** توضح الخريطة موقع ولاية هامبورغ داخل ألمانيا.
+> **📝 الشرح:** تقع هامبورغ في شمال ألمانيا على نهر إلبه، بين شليسفيغ-هولشتاين وساكسونيا السفلى.
 
 ### Question 309 — Head of Government
 **🇩🇪** Wie nennt man die Regierungschefin/den Regierungschef des Stadtstaates Hamburg?

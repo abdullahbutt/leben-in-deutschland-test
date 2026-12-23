@@ -177,7 +177,7 @@
 | ○ | Gesetzbuch | Code of Law |
 | ○ | Verfassungsvertrag | Constitutional Treaty |
 
-> **📝 Explanation:** This question is similar to Question 6. The German constitution is called the "Grundgesetz" (Basic Law). It was enacted in 1949 and serves as the supreme law of Germany. All other laws must comply with the Basic Law, and the Federal Constitutional Court (Bundesverfassungsgericht) ensures this.
+> **📝 Explanation:** The German constitution is called the "Grundgesetz" (Basic Law). It was enacted in 1949 and serves as the supreme law of Germany. All other laws must comply with the Basic Law, and the Federal Constitutional Court (Bundesverfassungsgericht) ensures this.
 
 ---
 
@@ -193,13 +193,13 @@
 | ✅ | **Nein, denn die Pressefreiheit ist ein Grundrecht. Sie kann nicht abgeschafft werden.** | **No, because press freedom is a fundamental right. It cannot be abolished.** |
 | ○ | Nein, denn nur der Bundesrat kann die Pressefreiheit abschaffen. | No, because only the Bundesrat can abolish press freedom. |
 
-> **📝 Explanation:** Press freedom is guaranteed by Article 5 of the Basic Law and is protected by the "eternity clause" (Ewigkeitsklausel, Article 79 Paragraph 3). This clause means that certain core principles of the Basic Law — including fundamental rights like press freedom — can never be abolished or changed, not even with a unanimous vote in parliament.
+> **📝 Explanation:** Press freedom is a fundamental right under Article 5 of the Basic Law. The essence of a fundamental right may never be touched (Article 19(2)), and the principles of democracy and human dignity are protected by the "eternity clause" (Ewigkeitsklausel, Article 79(3)): not even a unanimous parliament can remove them. That is why no party can abolish press freedom.
 
 ---
 
 ### Question 13
 
-**🇩🇪 Deutsch:** Im Parlament steht der Begriff "Opposition" für …
+**🇩🇪 Deutsch:** Im Parlament steht der Begriff „Opposition“ für …
 **🇬🇧 English:** In parliament, the term "opposition" refers to …
 
 | | Deutsch | English |
@@ -295,7 +295,7 @@
 
 ### Question 19
 
-**🇩🇪 Deutsch:** Was versteht man unter dem Recht der "Freizügigkeit" in Deutschland?
+**🇩🇪 Deutsch:** Was versteht man unter dem Recht der „Freizügigkeit“ in Deutschland?
 **🇬🇧 English:** What is meant by the right of "freedom of movement" in Germany?
 
 | | Deutsch | English |

@@ -4,8 +4,8 @@
 ---
 
 ### Question 301 — Coat of Arms
-**🇩🇪** Welches Wappen gehört zum Bundesland Hamburg?
-**🇬🇧** Which coat of arms belongs to Hamburg?
+**🇩🇪** Welches Wappen gehört zur Freien und Hansestadt Hamburg?
+**🇬🇧** Which coat of arms belongs to the Free and Hanseatic City of Hamburg?
 
 ![Question 301](../images/301-hamburg.png)
 
@@ -29,7 +29,7 @@
 | ○ | Pankow | Pankow |
 | ○ | Mecklenburgische Seenplatte | Mecklenburg Lake District |
 
-> **📝 Explanation:** Altona is located in Hamburg; the other options are districts in different German states.
+> **📝 Explanation:** Altona – Hamburg. The others are in different states: Hemelingen – Bremen, Pankow – Berlin, Mecklenburg Lake District – Mecklenburg-Vorpommern.
 
 ### Question 303 — Landtag Term
 **🇩🇪** Für wie viele Jahre wird das Landesparlament in Hamburg gewählt?
@@ -94,7 +94,7 @@
 | ○ | Bayern | Bavaria |
 | ○ | Thüringen | Thuringia |
 
-> **📝 Explanation:** Hamburg is one of Germany's three city-states (Stadtstaaten), along with Berlin and Bremen/Hamburg.
+> **📝 Explanation:** Hamburg is both a city and a state. Germany has three city-states (Stadtstaaten): Berlin, Hamburg and Bremen.
 
 ### Question 308 — Map Location
 **🇩🇪** Welches Bundesland ist Hamburg?
@@ -104,12 +104,12 @@
 
 | | Deutsch | English |
 |---|---|---|
-| ○ | Bild 1 | Image 1 |
-| ○ | Bild 2 | Image 2 |
-| ✅ | **Bild 3** | **Image 3** |
-| ○ | Bild 4 | Image 4 |
+| ○ | 1 | 1 |
+| ○ | 2 | 2 |
+| ✅ | **3** | **3** |
+| ○ | 4 | 4 |
 
-> **📝 Explanation:** Hamburg is a city-state in northern Germany, surrounded by the states of Schleswig-Holstein and Lower Saxony.
+> **📝 Explanation:** Hamburg lies in the north of Germany on the river Elbe, between Schleswig-Holstein and Lower Saxony.
 
 ### Question 309 — Head of Government
 **🇩🇪** Wie nennt man die Regierungschefin/den Regierungschef des Stadtstaates Hamburg?

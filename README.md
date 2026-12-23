@@ -24,7 +24,7 @@ Based on the official BAMF catalog (Stand: 07.05.2025).
 
 ### 👉 [**Take the interactive quiz on leben.wordfeather.com**](https://leben.wordfeather.com/) 👈
 
-The website is the recommended way to study — it shows images (coats of arms, maps, flags) properly, tracks your progress, gives instant feedback, and works offline, in all 8 supported languages:
+The website is the recommended way to study — it shows images (coats of arms, maps, flags) properly, tracks your progress, repeats the questions you got wrong, and works offline, in all 8 supported languages:
 
 🇬🇧 English · 🇵🇰 اردو (Urdu) · 🇸🇦 العربية (Arabic) · 🇩🇪 Deutsch (German) · 🇹🇷 Türkçe (Turkish) · 🇷🇺 Русский (Russian) · 🇮🇷 فارسی (Persian) · 🇺🇦 Українська (Ukrainian)
 
@@ -46,7 +46,7 @@ German, Turkish, Russian, Persian, and Ukrainian content is kept as JSON diction
 
 ## 🧱 How It's Built
 
-A dependency-light static site: no framework, no server, no tracking. Content is data, pages are generated, and the whole site works offline.
+A dependency-light static site: no framework, no server, no cookies. Content is data, pages are generated, and the whole site works offline.
 
 ```
 sources/ (markdown) ─┐
@@ -64,17 +64,18 @@ languages.js (registry of languages) ─┘
 | **Content separated from code** | Markdown sources and JSON dictionaries hold the questions; page templates and UI strings live in `build.js` / `strings.js`, and all client CSS/JavaScript lives in `src/` (built to `assets/` with content-hashed URLs, shared code in `src/core.js`). |
 | **Offline-first PWA** | `src/sw.js` is stamped with a content hash on every build, so users always get a consistent, fully cached version. |
 | **Right-to-left support** | Urdu, Arabic and Persian are laid out RTL, with locally served fonts. |
-| **Privacy** | Progress (learned questions, last scores, theme, language) is kept only in the browser's `localStorage`. There is no account and no analytics. |
+| **Privacy** | Progress (learned questions, last scores, theme, language) is kept only in the browser's `localStorage`. There is no account. Page views are counted with Cloudflare Web Analytics, which sets no cookies (see the privacy page). |
 
 **Quality checks** (run before every push)
 
 ```bash
 npm run build            # regenerate everything; only changed pages are rewritten
-node check-quiz-data.js  # question counts, missing translations, broken image references
-node check-languages.js  # every enabled language is complete
+npm test                 # question data (below) + the quiz itself, run in jsdom (tests/)
 ```
 
-**Notes on correctness.** The mock exam follows the real format (33 questions, 30 general + 3 of the chosen state, pass mark 17). State questions share the numbers 301–310 across all 16 states, so progress is stored per state (`<state>-<n>`) to keep states from overwriting each other.
+The build stops if an enabled language is incomplete (`check-languages.js`; `node build.js --report` lists the gaps). `check-quiz-data.js` compares the German wording and option order of all 460 questions with the official catalogue (`sources/official-catalog.json`) and checks every language for missing texts, duplicate options, differing numbers and explanations that only repeat the answer.
+
+**Notes on correctness.** The mock exam follows the real format (33 questions, 30 general + 3 of the chosen state, 60 minutes, pass mark 17); answers can be changed until the end, and an unfinished exam survives a reload. Smart practice repeats mistakes at once and known questions after 1, 3, 7, 21 and 60 days. State questions share the numbers 301–310 across all 16 states, so progress is stored per state (`<state>-<n>`) to keep states from overwriting each other.
 
 > 💡 This site is the static companion of [WordFeather](https://wordfeather.com), a German vocabulary app with a Laravel API, accounts and a CEFR-aware learner model.
 
@@ -91,11 +92,13 @@ npm run build
 
 `build.js` (with its helpers and translation tables in `lib/`) reads `sources/{english,urdu,arabic}` plus the `*-questions.json` / `*-explanations.json` dictionaries and writes the full static site: HTML pages for all 8 languages (192 pages), `quiz-data.json` (all languages, build input only) and `quiz-data/<lang>.json` (what the quiz loads: German plus one language), `search-index.json`, `sitemap.xml`, minified `assets/` (CSS/JS from `src/`, each with a content hash), and a stamped `sw.js` service worker. Bootstrap is self-hosted as a trimmed copy (`src/bootstrap.css`); after using a new Bootstrap class, run `node tools/trim-bootstrap.js` before the build. The flag icons are self-hosted too (`flags/`, `src/flags.css`, from flag-icons, MIT); after adding a language with a new flag, run `node tools/trim-flags.js`. The site shows `images/*.webp` copies of the question images (800px wide, about a quarter of the PNG size, lazy-loaded); after adding or changing an image, run `python tools/make-webp.py` (needs Pillow). The service worker caches the shell on install and a language's pages and quiz data once that language is used. The quiz's interface text for every language is in `locales/quiz.json`. Commit the result and push `html`; GitHub Pages deploys from there.
 
-`check-quiz-data.js` runs a structural/content sanity check afterward (question counts, missing translations, broken image references, etc.) — worth running after any content change:
+Run the checks after any change:
 
 ```bash
-node check-quiz-data.js
+npm test
 ```
+
+When the BAMF publishes a new catalogue, update `sources/official-catalog.json` first; `npm run check` then lists every question that no longer matches.
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for more on the project structure.
 
@@ -112,7 +115,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for more on the project structure.
 
 **Code** (`build.js`, `src/`, `quiz.html`, `sw.js`, HTML/CSS/JS): [MIT License](LICENSE) — free to use, modify, and learn from.
 
-**Content** (question translations, explanations, text in English, Urdu, Arabic, German, Turkish, and Russian): [CC BY-NC 4.0](LICENSE-CONTENT.md) — free for personal and educational use. Commercial use or redistribution for profit is **not permitted** without explicit written permission.
+**Content** (question translations, explanations, text in all 8 languages): [CC BY-NC 4.0](LICENSE-CONTENT.md) — free for personal and educational use. Commercial use or redistribution for profit is **not permitted** without explicit written permission.
 
 > This project is open source for personal and educational use.
 > The translations and explanations represent significant original work.

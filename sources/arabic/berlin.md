@@ -16,7 +16,7 @@
 | ○ | Bild 3 | الصورة 3 |
 | ✅ | **Bild 4** | **الصورة 4** |
 
-> **📝 الشرح:** تُظهر الصورة الصحيحة الشعار الرسمي لولاية برلين.
+> **📝 الشرح:** يُظهر شعار برلين دبًا أسود على خلفية بيضاء، والدب رمز المدينة منذ قرون.
 
 ### Question 302 — District
 **🇩🇪** Welches ist ein Bezirk von Berlin?
@@ -29,7 +29,7 @@
 | ✅ | **Pankow** | **بانكوف** |
 | ○ | Mecklenburgische Seenplatte | مقاطعة بحيرات مكلنبورغ |
 
-> **📝 الشرح:** تقع بانكوف في برلين؛ أما الخيارات الأخرى فهي مقاطعات في ولايات ألمانية أخرى.
+> **📝 الشرح:** بانكوف – برلين. أما الخيارات الأخرى فتقع في ولايات أخرى: ألتونا – هامبورغ، بريغنيتس – براندنبورغ، مقاطعة بحيرات مكلنبورغ – مكلنبورغ-فوربومرن.
 
 ### Question 303 — Landtag Term
 **🇩🇪** Für wie viele Jahre wird das Landesparlament in Berlin gewählt?
@@ -94,7 +94,7 @@
 | ○ | Brandenburg | براندنبورغ |
 | ○ | Hessen | هيسن |
 
-> **📝 الشرح:** برلين هي إحدى مدن-الدول الثلاث في ألمانيا.
+> **📝 الشرح:** برلين مدينة وولاية في آن واحد. توجد في ألمانيا ثلاث ولايات-مدن (Stadtstaaten): برلين وهامبورغ وبريمن.
 
 ### Question 308 — Map Location
 **🇩🇪** Welches Bundesland ist Berlin?
@@ -104,12 +104,12 @@
 
 | | Deutsch | العربية |
 |---|---|---|
-| ○ | Bild 1 | الصورة 1 |
-| ○ | Bild 2 | الصورة 2 |
-| ○ | Bild 3 | الصورة 3 |
-| ✅ | **Bild 4** | **الصورة 4** |
+| ○ | 1 | 1 |
+| ○ | 2 | 2 |
+| ○ | 3 | 3 |
+| ✅ | **4** | **4** |
 
-> **📝 الشرح:** توضح الخريطة موقع ولاية برلين داخل ألمانيا.
+> **📝 الشرح:** تقع برلين في شمال شرق ألمانيا وتحيط بها ولاية براندنبورغ من جميع الجهات.
 
 ### Question 309 — Head of Government
 **🇩🇪** Wie nennt man die Regierungschefin/den Regierungschef des Stadtstaates Berlin?
@@ -117,10 +117,10 @@
 
 | | Deutsch | العربية |
 |---|---|---|
-| ○ | Ministerpräsident/Ministerpräsidentin | رئيس الوزراء الولائي (Ministerpräsident) |
-| ○ | Oberbürgermeister/Oberbürgermeisterin | العمدة الأكبر |
-| ○ | Präsident/Präsidentin des Senats | رئيس مجلس الشيوخ |
-| ✅ | **Regierender Bürgermeister/Regierende Bürgermeisterin** | **رئيس البلدية الحاكم** |
+| ○ | Ministerpräsidentin/Ministerpräsident | رئيس الوزراء الولائي (Ministerpräsident) |
+| ○ | Oberbürgermeisterin/Oberbürgermeister | العمدة الأكبر |
+| ○ | Präsidentin/Präsident des Senates | رئيس مجلس الشيوخ |
+| ✅ | **Regierende Bürgermeisterin/Regierender Bürgermeister** | **رئيس البلدية الحاكم** |
 
 > **📝 الشرح:** يحمل رئيس حكومة برلين لقب رئيس البلدية الحاكم.
 
@@ -130,10 +130,10 @@
 
 | | Deutsch | العربية |
 |---|---|---|
-| ○ | Finanzsenator/Finanzsenatorin | سيناتور المالية |
-| ○ | Innensenator/Innensenatorin | سيناتور الداخلية |
-| ✅ | **Senator/Senatorin für Außenbeziehungen** | **سيناتور الشؤون الخارجية** |
-| ○ | Justizsenator/Justizsenatorin | سيناتور العدل |
+| ○ | Finanzsenatorin/Finanzsenator | سيناتور المالية |
+| ○ | Innensenatorin/Innensenator | سيناتور الداخلية |
+| ✅ | **Senatorin/Senator für Außenbeziehungen** | **سيناتور الشؤون الخارجية** |
+| ○ | Justizsenatorin/Justizsenator | سيناتور العدل |
 
 > **📝 الشرح:** الشؤون الخارجية مسؤولية اتحادية في ألمانيا وليست شأنًا ولائيًا — لذا لا تملك أي ولاية ألمانية هذه الوزارة.
 

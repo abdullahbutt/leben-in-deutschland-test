@@ -29,7 +29,7 @@
 | ○ | Vogtlandkreis | Vogtlandkreis |
 | ○ | Rhein-Sieg-Kreis | Rhein-Sieg-Kreis |
 
-> **📝 Explanation:** Mecklenburg Lake District is located in Mecklenburg-Western Pomerania; the other options are districts in different German states.
+> **📝 Explanation:** Mecklenburg Lake District – Mecklenburg-Vorpommern. The others are in different states: Prignitz – Brandenburg, Vogtlandkreis – Saxony, Rhein-Sieg-Kreis – North Rhine-Westphalia.
 
 ### Question 303 — Landtag Term
 **🇩🇪** Für wie viele Jahre wird der Landtag in Mecklenburg-Vorpommern gewählt?
@@ -94,7 +94,7 @@
 | ○ | Rostock. | Rostock. |
 | ○ | Wismar. | Wismar. |
 
-> **📝 Explanation:** Schwerin. is the state capital of Mecklenburg-Western Pomerania.
+> **📝 Explanation:** Schwerin is the state capital of Mecklenburg-Western Pomerania.
 
 ### Question 308 — Map Location
 **🇩🇪** Welches Bundesland ist Mecklenburg-Vorpommern?
@@ -104,12 +104,12 @@
 
 | | Deutsch | English |
 |---|---|---|
-| ○ | Bild 1 | Image 1 |
-| ○ | Bild 2 | Image 2 |
-| ✅ | **Bild 3** | **Image 3** |
-| ○ | Bild 4 | Image 4 |
+| ○ | 1 | 1 |
+| ○ | 2 | 2 |
+| ✅ | **3** | **3** |
+| ○ | 4 | 4 |
 
-> **📝 Explanation:** Mecklenburg-Western Pomerania lies in northeastern Germany along the Baltic Sea coast, bordering Poland.
+> **📝 Explanation:** Mecklenburg-Vorpommern lies in the northeast of Germany, on the Baltic Sea, and borders Poland.
 
 ### Question 309 — Head of Government
 **🇩🇪** Wie nennt man die Regierungschefin/den Regierungschef in Mecklenburg-Vorpommern?

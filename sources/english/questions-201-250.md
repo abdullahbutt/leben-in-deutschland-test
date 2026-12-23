@@ -23,7 +23,7 @@
 
 ### Question 202
 
-**🇩🇪 Deutsch:** Zu wem gehörte die DDR im „Kalten Krieg"?
+**🇩🇪 Deutsch:** Zu wem gehörte die DDR im „Kalten Krieg“?
 **🇬🇧 English:** Whose side was the GDR on during the "Cold War"?
 
 | | Deutsch | English |
@@ -60,7 +60,7 @@
 
 | | Deutsch | English |
 |---|---|---|
-| ○ | Die Bundesrepublik Deutschland hat die DDR besetzt. | West Germany occupied the GDR. |
+| ○ | Die Bundesrepublik hat die DDR besetzt. | West Germany occupied the GDR. |
 | ✅ | **Die heutigen fünf östlichen Bundesländer sind der Bundesrepublik Deutschland beigetreten.** | **Today's five eastern states joined West Germany.** |
 | ○ | Die westlichen Bundesländer sind der DDR beigetreten. | The western states joined the GDR. |
 | ○ | Die DDR hat die Bundesrepublik Deutschland besetzt. | The GDR occupied West Germany. |
@@ -87,7 +87,7 @@
 
 ### Question 206
 
-**🇩🇪 Deutsch:** Woran erinnern die sogenannten "Stolpersteine" in Deutschland?
+**🇩🇪 Deutsch:** Woran erinnern die sogenannten „Stolpersteine“ in Deutschland?
 **🇬🇧 English:** What do the so-called "Stolpersteine" (stumbling stones) in Germany commemorate?
 
 | | Deutsch | English |
@@ -119,12 +119,12 @@
 
 ### Question 208
 
-**🇩🇪 Deutsch:** Was war die „Stasi"?
+**🇩🇪 Deutsch:** Was war die „Stasi“?
 **🇬🇧 English:** What was the "Stasi"?
 
 | | Deutsch | English |
 |---|---|---|
-| ○ | der Geheimdienst im „Dritten Reich" | the secret service in the "Third Reich" |
+| ○ | der Geheimdienst im „Dritten Reich“ | the secret service in the "Third Reich" |
 | ○ | eine berühmte deutsche Gedenkstätte | a famous German memorial site |
 | ✅ | **der Geheimdienst der DDR** | **the GDR's secret service** |
 | ○ | ein deutscher Sportverein während des Zweiten Weltkrieges | a German sports club during WWII |
@@ -169,7 +169,7 @@
 
 ### Question 211
 
-**🇩🇪 Deutsch:** Welcher Politiker steht für die „Ostverträge"?
+**🇩🇪 Deutsch:** Welcher Politiker steht für die „Ostverträge“?
 **🇬🇧 English:** Which politician is associated with the "Eastern Treaties"?
 
 | | Deutsch | English |
@@ -233,7 +233,7 @@
 
 ### Question 215
 
-**🇩🇪 Deutsch:** Wer wird als „Kanzler der Deutschen Einheit" bezeichnet?
+**🇩🇪 Deutsch:** Wer wird als „Kanzler der Deutschen Einheit“ bezeichnet?
 **🇬🇧 English:** Who is referred to as the "Chancellor of German Unity"?
 
 | | Deutsch | English |
@@ -249,17 +249,17 @@
 
 ### Question 216
 
-**🇩🇪 Deutsch:** Welches Symbol ist im Deutschen Bundestag zu sehen?
-**🇬🇧 English:** Which symbol can be seen in the German Bundestag?
+**🇩🇪 Deutsch:** Welches Symbol ist im Plenarsaal des Deutschen Bundestages zu sehen?
+**🇬🇧 English:** Which symbol can be seen in the plenary chamber of the German Bundestag?
 
 ![Question 216](../images/216.png)
 
 | | Deutsch | English |
 |---|---|---|
-| ✅ | **der Bundesadler.** | **the Federal Eagle.** |
-| ○ | die Fahne der Stadt Berlin. | the flag of the city of Berlin. |
-| ○ | der Reichsadler. | the Imperial Eagle (Reichsadler). |
-| ○ | die Reichskrone. | the Imperial Crown (Reichskrone). |
+| ✅ | **der Bundesadler** | **the Federal Eagle.** |
+| ○ | die Fahne der Stadt Berlin | the flag of the city of Berlin. |
+| ○ | der Reichsadler | the Imperial Eagle (Reichsadler). |
+| ○ | die Reichskrone | the Imperial Crown (Reichskrone). |
 
 > **📝 Explanation:** The Bundesadler (Federal Eagle) is the official emblem of Germany and is prominently displayed in the Bundestag's plenary chamber, distinct from the historical Reichsadler used before 1945.
 
@@ -274,8 +274,8 @@
 |---|---|---|
 | ○ | 1919 bis 1927 | 1919 to 1927 |
 | ○ | 1933 bis 1945 | 1933 to 1945 |
-| ✅ | **1949 bis 1990** | **1949 to 1990** |
 | ○ | 1945 bis 1961 | 1945 to 1961 |
+| ✅ | **1949 bis 1990** | **1949 to 1990** |
 
 > **📝 Explanation:** The GDR existed from 1949 (founding) until 1990 (reunification).
 
@@ -304,10 +304,10 @@
 
 | | Deutsch | English |
 |---|---|---|
-| ○ | 1933. | 1933. |
-| ○ | 1949. | 1949. |
-| ○ | 1971. | 1971. |
-| ✅ | **1990.** | **1990.** |
+| ○ | 1933 | 1933. |
+| ○ | 1949 | 1949. |
+| ○ | 1971 | 1971. |
+| ✅ | **1990** | **1990.** |
 
 > **📝 Explanation:** Germany's current borders have been fixed since reunification in 1990.
 
@@ -415,10 +415,10 @@
 
 | | Deutsch | English |
 |---|---|---|
-| ✅ | **2** | **Image 2** |
-| ○ | 1 | Image 1 |
-| ○ | 4 | Image 4 |
-| ○ | 3 | Image 3 |
+| ○ | Bild 1 | Image 1 |
+| ✅ | **Bild 2** | **Image 2** |
+| ○ | Bild 3 | Image 3 |
+| ○ | Bild 4 | Image 4 |
 
 > **📝 Explanation:** The EU flag is blue with a circle of gold stars, shown as image 2 among the choices.
 
@@ -447,8 +447,8 @@
 |---|---|---|
 | ○ | NATO-Osterweiterung | NATO's eastward enlargement |
 | ○ | EU-Osterweiterung | EU's eastward enlargement |
-| ○ | Europäische Gemeinschaft | European Community |
 | ✅ | **Deutsche Wiedervereinigung** | **German reunification** |
+| ○ | Europäische Gemeinschaft | European Community |
 
 > **📝 Explanation:** This event is called German reunification (Deutsche Wiedervereinigung) — distinct from the EU's later eastward enlargement in 2004.
 
@@ -470,8 +470,8 @@
 
 ### Question 230
 
-**🇩🇪 Deutsch:** Für wie viele Jahre werden die Mitglieder des Europäischen Parlaments gewählt?
-**🇬🇧 English:** For how many years are members of the European Parliament elected?
+**🇩🇪 Deutsch:** Das Europäische Parlament wird regelmäßig gewählt, nämlich alle …
+**🇬🇧 English:** The European Parliament is elected regularly, namely every …
 
 | | Deutsch | English |
 |---|---|---|
@@ -491,9 +491,9 @@
 
 | | Deutsch | English |
 |---|---|---|
-| ○ | Damit sind amerikanische Einwanderer in Europa gemeint. | It refers to American immigrants in Europe. |
+| ○ | Damit sind amerikanische Einwanderinnen und Einwanderer in Europa gemeint. | It refers to American immigrants in Europe. |
 | ○ | Der Begriff meint den Einwanderungsstopp nach Europa. | The term refers to a halt on immigration to Europe. |
-| ○ | Damit sind europäische Auswanderer in den USA gemeint. | It refers to European emigrants in the USA. |
+| ○ | Damit sind europäische Auswanderinnen und Auswanderer in den USA gemeint. | It refers to European emigrants in the USA. |
 | ✅ | **Der Begriff meint den Zusammenschluss europäischer Staaten zur EU.** | **The term refers to the union of European states into the EU.** |
 
 > **📝 Explanation:** European integration refers to the political and economic union of European states into the EU.
@@ -501,17 +501,17 @@
 
 ### Question 232
 
-**🇩🇪 Deutsch:** Was bestimmt der Vertrag von Maastricht?
-**🇬🇧 English:** What does the Maastricht Treaty establish?
+**🇩🇪 Deutsch:** Wer wird bei der Europawahl gewählt?
+**🇬🇧 English:** Who is elected in the European elections?
 
 | | Deutsch | English |
 |---|---|---|
 | ○ | die Europäische Kommission | the European Commission |
 | ○ | die Länder, die in die EU eintreten dürfen | the countries allowed to join the EU |
-| ○ | die europäische Verfassung | the European constitution |
 | ✅ | **die Abgeordneten des Europäischen Parlaments** | **the members of the European Parliament** |
+| ○ | die europäische Verfassung | the European constitution |
 
-> **📝 Explanation:** The Maastricht Treaty (1992) established the European Union itself, including provisions for the European Parliament's members and structure.
+> **📝 Explanation:** In the European elections, EU citizens choose the members of the European Parliament. The European Commission is proposed by the member states and approved by Parliament. The member states decide which countries may join the EU.
 
 ---
 
@@ -532,8 +532,8 @@
 
 ### Question 234
 
-**🇩🇪 Deutsch:** Wo befindet sich das Europäische Parlament hauptsächlich?
-**🇬🇧 English:** Where is the European Parliament mainly located?
+**🇩🇪 Deutsch:** Wo ist ein Sitz des Europäischen Parlaments?
+**🇬🇧 English:** Where does the European Parliament have a seat?
 
 | | Deutsch | English |
 |---|---|---|
@@ -548,8 +548,8 @@
 
 ### Question 235
 
-**🇩🇪 Deutsch:** Der französische Staatspräsident François Mitterrand und der deutsche Bundeskanzler Helmut Kohl gedenken in Verdun gemeinsam der Toten beider Weltkriege. Welches Ziel der Europäischen Union wird bei diesem Treffen deutlich?
-**🇬🇧 English:** French President François Mitterrand and German Chancellor Helmut Kohl jointly commemorate the dead of both World Wars in Verdun. Which goal of the European Union becomes clear at this meeting?
+**🇩🇪 Deutsch:** Der damalige französische Staatspräsident François Mitterrand und der damalige deutsche Bundeskanzler Helmut Kohl gedenken in Verdun gemeinsam der Toten beider Weltkriege. Welches Ziel der Europäischen Union wird bei diesem Treffen deutlich?
+**🇬🇧 English:** The then French President François Mitterrand and the then German Chancellor Helmut Kohl jointly commemorate the dead of both World Wars in Verdun. Which goal of the European Union becomes clear at this meeting?
 
 ![Question 235](../images/235.png)
 
@@ -581,8 +581,8 @@
 
 ### Question 237
 
-**🇩🇪 Deutsch:** Was wurde durch die Römischen Verträge 1957 gegründet?
-**🇬🇧 English:** What was established by the Treaties of Rome in 1957?
+**🇩🇪 Deutsch:** 2007 wurde das 50-jährige Jubiläum der „Römischen Verträge“ gefeiert. Was war der Inhalt der Verträge?
+**🇬🇧 English:** In 2007 the 50th anniversary of the "Treaties of Rome" was celebrated. What was the content of these treaties?
 
 | | Deutsch | English |
 |---|---|---|
@@ -597,8 +597,8 @@
 
 ### Question 238
 
-**🇩🇪 Deutsch:** Wo haben die Organe der Europäischen Union ihren Sitz?
-**🇬🇧 English:** Where are the institutions of the European Union headquartered?
+**🇩🇪 Deutsch:** An welchen Orten arbeitet das Europäische Parlament?
+**🇬🇧 English:** In which places does the European Parliament work?
 
 | | Deutsch | English |
 |---|---|---|
@@ -607,21 +607,21 @@
 | ○ | Rom, Bern und Wien | Rome, Bern, and Vienna |
 | ○ | Bonn, Zürich und Mailand | Bonn, Zurich, and Milan |
 
-> **📝 Explanation:** EU institutions are spread across Strasbourg (Parliament), Luxembourg (Court of Justice), and Brussels (Commission, Council).
+> **📝 Explanation:** The European Parliament works in three places: the large plenary sessions take place in Strasbourg, committees and parliamentary groups meet in Brussels, and part of the administration is based in Luxembourg.
 
 ---
 
 ### Question 239
 
-**🇩🇪 Deutsch:** Wie kam die Europäische Wirtschaftsgemeinschaft (EWG) zustande?
-**🇬🇧 English:** How did the European Economic Community (EEC) come about?
+**🇩🇪 Deutsch:** Durch welche Verträge schloss sich die Bundesrepublik Deutschland mit anderen Staaten zur Europäischen Wirtschaftsgemeinschaft zusammen?
+**🇬🇧 English:** Through which treaties did the Federal Republic of Germany join with other states to form the European Economic Community?
 
 | | Deutsch | English |
 |---|---|---|
-| ○ | durch die „Hamburger Verträge" | through the "Hamburg Treaties" |
-| ✅ | **durch die „Römischen Verträge"** | **through the "Treaties of Rome"** |
-| ○ | durch die „Pariser Verträge" | through the "Treaties of Paris" |
-| ○ | durch die „Londoner Verträge" | through the "London Treaties" |
+| ○ | durch die „Hamburger Verträge“ | through the "Hamburg Treaties" |
+| ✅ | **durch die „Römischen Verträge“** | **through the "Treaties of Rome"** |
+| ○ | durch die „Pariser Verträge“ | through the "Treaties of Paris" |
+| ○ | durch die „Londoner Verträge“ | through the "London Treaties" |
 
 > **📝 Explanation:** The EEC was established through the "Treaties of Rome" in 1957.
 
@@ -629,8 +629,8 @@
 
 ### Question 240
 
-**🇩🇪 Deutsch:** Wann wurde der Euro als Bargeld eingeführt?
-**🇬🇧 English:** When was the Euro introduced as cash currency?
+**🇩🇪 Deutsch:** Seit wann bezahlt man in Deutschland mit dem Euro in bar?
+**🇬🇧 English:** Since when have people in Germany been paying in cash with the euro?
 
 | | Deutsch | English |
 |---|---|---|
@@ -651,8 +651,8 @@
 | | Deutsch | English |
 |---|---|---|
 | ○ | Sie muss an ihre Krankenkasse schreiben. | She must write to her health insurance provider. |
-| ○ | Sie muss nichts tun, denn sie bekommt automatisch Elterngeld. | She doesn't need to do anything, since she receives it automatically. |
 | ✅ | **Sie muss einen Antrag bei der Elterngeldstelle stellen.** | **She must file an application with the parental allowance office.** |
+| ○ | Sie muss nichts tun, denn sie bekommt automatisch Elterngeld. | She doesn't need to do anything, since she receives it automatically. |
 | ○ | Sie muss das Arbeitsamt um Erlaubnis bitten. | She must ask the employment office for permission. |
 
 > **📝 Explanation:** Parental allowance (Elterngeld) is not automatic — a formal application must be filed with the Elterngeldstelle.
@@ -668,7 +668,7 @@
 |---|---|---|
 | ○ | der Staat | the state |
 | ○ | die Bundesländer | the federal states |
-| ✅ | **die Eltern / die Erziehungsberechtigten** | **the parents / legal guardians** |
+| ✅ | **die Eltern/die Erziehungsberechtigten** | **the parents / legal guardians** |
 | ○ | die Schulen | the schools |
 
 > **📝 Explanation:** It is the parents (or legal guardians) who decide whether their child attends kindergarten in Germany — not the state, the federal states, or the schools.
@@ -681,8 +681,8 @@
 
 | | Deutsch | English |
 |---|---|---|
-| ○ | Sie müssen nichts tun. Man darf in Deutschland jederzeit überall demonstrieren. | They don't need to do anything. One may demonstrate anywhere, anytime in Germany. |
 | ✅ | **Sie müssen die Demonstration anmelden.** | **They must register the demonstration.** |
+| ○ | Sie müssen nichts tun. Man darf in Deutschland jederzeit überall demonstrieren. | They don't need to do anything. One may demonstrate anywhere, anytime in Germany. |
 | ○ | Sie können gar nichts tun, denn Demonstrationen sind in Deutschland grundsätzlich verboten. | They can't do anything, because demonstrations are basically banned in Germany. |
 | ○ | Maik und Sybille müssen einen neuen Verein gründen, weil nur Vereine demonstrieren dürfen. | Maik and Sybille must found a new club, because only clubs may demonstrate. |
 
@@ -691,8 +691,8 @@
 
 ### Question 244
 
-**🇩🇪 Deutsch:** Was ist ein anerkannter Schulabschluss in Deutschland, mit dem man studieren kann?
-**🇬🇧 English:** What is a recognized school qualification in Germany that allows one to study?
+**🇩🇪 Deutsch:** Welchen Schulabschluss braucht man normalerweise, um an einer Universität in Deutschland ein Studium zu beginnen?
+**🇬🇧 English:** Which school-leaving qualification do you normally need to begin studying at a university in Germany?
 
 | | Deutsch | English |
 |---|---|---|
@@ -712,10 +712,10 @@
 
 | | Deutsch | English |
 |---|---|---|
-| ○ | Hans (20) und Marie (19) | Hans (20) and Marie (19) |
-| ○ | Tom (20) und Klaus (45) | Tom (20) and Klaus (45) |
-| ○ | Sofie (35) und Lisa (40) | Sofie (35) and Lisa (40) |
-| ✅ | **Anne (13) und Tim (25)** | **Anne (13) and Tim (25)** |
+| ○ | Hans (20 Jahre) und Marie (19 Jahre) | Hans (20) and Marie (19) |
+| ○ | Tom (20 Jahre) und Klaus (45 Jahre) | Tom (20) and Klaus (45) |
+| ○ | Sofie (35 Jahre) und Lisa (40 Jahre) | Sofie (35) and Lisa (40) |
+| ✅ | **Anne (13 Jahre) und Tim (25 Jahre)** | **Anne (13) and Tim (25)** |
 
 > **📝 Explanation:** Anne is only 13, below the legal age of consent and marriage in Germany, so she may not live together as a couple with Tim — unlike the other pairs, who are all adults.
 
@@ -737,24 +737,24 @@
 
 ### Question 247
 
-**🇩🇪 Deutsch:** Wie lange dauert die gesetzliche Mutterschutzfrist nach der Geburt eines Kindes in Deutschland normalerweise?
-**🇬🇧 English:** How long does the statutory maternity protection period after childbirth normally last in Germany?
+**🇩🇪 Deutsch:** Eine Frau ist schwanger. Sie ist kurz vor und nach der Geburt ihres Kindes vom Gesetz besonders beschützt. Wie heißt dieser Schutz?
+**🇬🇧 English:** A woman is pregnant. Shortly before and after the birth of her child she is specially protected by law. What is this protection called?
 
 | | Deutsch | English |
 |---|---|---|
 | ○ | Elternzeit | Parental leave (Elternzeit) |
+| ✅ | **Mutterschutz** | **Maternity protection (Mutterschutz)** |
 | ○ | Geburtsvorbereitung | Birth preparation |
-| ✅ | **Mutterschutz (8 Wochen nach der Geburt)** | **Maternity protection (8 weeks after birth)** |
 | ○ | Wochenbett | Postpartum period (Wochenbett) |
 
-> **📝 Explanation:** Mutterschutz (statutory maternity protection) provides at least 8 weeks off after birth (12 for multiple/premature births) — distinct from Elternzeit (parental leave), which can be much longer.
+> **📝 Explanation:** Mutterschutz (maternity protection) normally lasts from six weeks before to eight weeks after the birth. During this time the woman does not have to work and still receives money. Elternzeit (parental leave) is something else: a longer, voluntary break from work.
 
 ---
 
 ### Question 248
 
-**🇩🇪 Deutsch:** In Deutschland liegt die Erziehung der Kinder in der Verantwortung …
-**🇬🇧 English:** In Germany, raising children is the responsibility of …
+**🇩🇪 Deutsch:** Die Erziehung der Kinder ist in Deutschland vor allem Aufgabe …
+**🇬🇧 English:** In Germany, raising children is above all the task of …
 
 | | Deutsch | English |
 |---|---|---|
@@ -763,7 +763,7 @@
 | ○ | der Großeltern. | the grandparents. |
 | ○ | der Schulen. | the schools. |
 
-> **📝 Explanation:** As with question 242, raising children is primarily the parents' responsibility under German law.
+> **📝 Explanation:** Raising children is primarily the parents' responsibility under German law.
 
 ---
 

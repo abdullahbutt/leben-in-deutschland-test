@@ -23,7 +23,7 @@
 
 ### Question 202
 
-**🇩🇪** Zu wem gehörte die DDR im „Kalten Krieg"?
+**🇩🇪** Zu wem gehörte die DDR im „Kalten Krieg“?
 **🇸🇦** إلى أي جانب انتمت جمهورية ألمانيا الديمقراطية خلال "الحرب الباردة"؟
 
 | | Deutsch | العربية |
@@ -60,7 +60,7 @@
 
 | | Deutsch | العربية |
 |---|---|---|
-| ○ | Die Bundesrepublik Deutschland hat die DDR besetzt. | احتلت ألمانيا الغربية جمهورية ألمانيا الديمقراطية. |
+| ○ | Die Bundesrepublik hat die DDR besetzt. | احتلت ألمانيا الغربية جمهورية ألمانيا الديمقراطية. |
 | ✅ | **Die heutigen fünf östlichen Bundesländer sind der Bundesrepublik Deutschland beigetreten.** | **انضمت الولايات الشرقية الخمس الحالية إلى ألمانيا الغربية.** |
 | ○ | Die westlichen Bundesländer sind der DDR beigetreten. | انضمت الولايات الغربية إلى جمهورية ألمانيا الديمقراطية. |
 | ○ | Die DDR hat die Bundesrepublik Deutschland besetzt. | احتلت جمهورية ألمانيا الديمقراطية ألمانيا الغربية. |
@@ -87,7 +87,7 @@
 
 ### Question 206
 
-**🇩🇪** Woran erinnern die sogenannten "Stolpersteine" in Deutschland?
+**🇩🇪** Woran erinnern die sogenannten „Stolpersteine“ in Deutschland?
 **🇸🇦** بماذا تُذكّر "أحجار العثرة" (Stolpersteine) في ألمانيا؟
 
 | | Deutsch | العربية |
@@ -119,12 +119,12 @@
 
 ### Question 208
 
-**🇩🇪** Was war die „Stasi"?
+**🇩🇪** Was war die „Stasi“?
 **🇸🇦** ما هي "شتازي"؟
 
 | | Deutsch | العربية |
 |---|---|---|
-| ○ | der Geheimdienst im „Dritten Reich" | الاستخبارات في "الرايخ الثالث" |
+| ○ | der Geheimdienst im „Dritten Reich“ | الاستخبارات في "الرايخ الثالث" |
 | ○ | eine berühmte deutsche Gedenkstätte | موقع تذكاري ألماني شهير |
 | ✅ | **der Geheimdienst der DDR** | **استخبارات جمهورية ألمانيا الديمقراطية** |
 | ○ | ein deutscher Sportverein während des Zweiten Weltkrieges | نادٍ رياضي ألماني خلال الحرب العالمية الثانية |
@@ -169,7 +169,7 @@
 
 ### Question 211
 
-**🇩🇪** Welcher Politiker steht für die „Ostverträge"?
+**🇩🇪** Welcher Politiker steht für die „Ostverträge“?
 **🇸🇦** أي سياسي يرتبط بـ"المعاهدات الشرقية"؟
 
 | | Deutsch | العربية |
@@ -233,7 +233,7 @@
 
 ### Question 215
 
-**🇩🇪** Wer wird als „Kanzler der Deutschen Einheit" bezeichnet?
+**🇩🇪** Wer wird als „Kanzler der Deutschen Einheit“ bezeichnet?
 **🇸🇦** من يُلقب بـ"مستشار الوحدة الألمانية"؟
 
 | | Deutsch | العربية |
@@ -249,17 +249,17 @@
 
 ### Question 216
 
-**🇩🇪** Welches Symbol ist im Deutschen Bundestag zu sehen?
-**🇸🇦** أي رمز يمكن رؤيته في البوندستاغ الألماني؟
+**🇩🇪** Welches Symbol ist im Plenarsaal des Deutschen Bundestages zu sehen?
+**🇸🇦** أي رمز يمكن رؤيته في قاعة الجلسات العامة للبوندستاغ الألماني؟
 
 ![Question 216](../images/216.png)
 
 | | Deutsch | العربية |
 |---|---|---|
-| ✅ | **der Bundesadler.** | **النسر الاتحادي.** |
-| ○ | die Fahne der Stadt Berlin. | علم مدينة برلين. |
-| ○ | der Reichsadler. | نسر الرايخ (Reichsadler). |
-| ○ | die Reichskrone. | التاج الإمبراطوري (Reichskrone). |
+| ✅ | **der Bundesadler** | **النسر الاتحادي.** |
+| ○ | die Fahne der Stadt Berlin | علم مدينة برلين. |
+| ○ | der Reichsadler | نسر الرايخ (Reichsadler). |
+| ○ | die Reichskrone | التاج الإمبراطوري (Reichskrone). |
 
 > **📝 الشرح:** النسر الاتحادي (Bundesadler) هو الشعار الرسمي لألمانيا ويُعرض بشكل بارز في قاعة جلسات البوندستاغ، ويختلف عن نسر الرايخ التاريخي المستخدم قبل عام 1945.
 
@@ -274,8 +274,8 @@
 |---|---|---|
 | ○ | 1919 bis 1927 | 1919 إلى 1927 |
 | ○ | 1933 bis 1945 | 1933 إلى 1945 |
-| ✅ | **1949 bis 1990** | **1949 إلى 1990** |
 | ○ | 1945 bis 1961 | 1945 إلى 1961 |
+| ✅ | **1949 bis 1990** | **1949 إلى 1990** |
 
 > **📝 الشرح:** وُجدت جمهورية ألمانيا الديمقراطية من عام 1949 (التأسيس) حتى 1990 (إعادة التوحيد).
 
@@ -304,10 +304,10 @@
 
 | | Deutsch | العربية |
 |---|---|---|
-| ○ | 1933. | 1933. |
-| ○ | 1949. | 1949. |
-| ○ | 1971. | 1971. |
-| ✅ | **1990.** | **1990.** |
+| ○ | 1933 | 1933. |
+| ○ | 1949 | 1949. |
+| ○ | 1971 | 1971. |
+| ✅ | **1990** | **1990.** |
 
 > **📝 الشرح:** أصبحت حدود ألمانيا الحالية ثابتة منذ إعادة التوحيد عام 1990.
 
@@ -415,10 +415,10 @@
 
 | | Deutsch | العربية |
 |---|---|---|
-| ✅ | **2** | **الصورة 2** |
-| ○ | 1 | الصورة 1 |
-| ○ | 4 | الصورة 4 |
-| ○ | 3 | الصورة 3 |
+| ○ | Bild 1 | الصورة 1 |
+| ✅ | **Bild 2** | **الصورة 2** |
+| ○ | Bild 3 | الصورة 3 |
+| ○ | Bild 4 | الصورة 4 |
 
 > **📝 الشرح:** علم الاتحاد الأوروبي أزرق يحتوي على دائرة من النجوم الذهبية، ويظهر كالصورة رقم 2 بين الخيارات.
 
@@ -447,8 +447,8 @@
 |---|---|---|
 | ○ | NATO-Osterweiterung | توسع الناتو شرقًا |
 | ○ | EU-Osterweiterung | توسع الاتحاد الأوروبي شرقًا |
-| ○ | Europäische Gemeinschaft | الجماعة الأوروبية |
 | ✅ | **Deutsche Wiedervereinigung** | **إعادة توحيد ألمانيا** |
+| ○ | Europäische Gemeinschaft | الجماعة الأوروبية |
 
 > **📝 الشرح:** يُسمى هذا الحدث إعادة التوحيد الألماني (Deutsche Wiedervereinigung) — ويختلف عن توسع الاتحاد الأوروبي شرقًا لاحقًا عام 2004.
 
@@ -470,8 +470,8 @@
 
 ### Question 230
 
-**🇩🇪** Für wie viele Jahre werden die Mitglieder des Europäischen Parlaments gewählt?
-**🇸🇦** لكم عدد السنوات يُنتخب أعضاء البرلمان الأوروبي؟
+**🇩🇪** Das Europäische Parlament wird regelmäßig gewählt, nämlich alle …
+**🇸🇦** يُنتخب البرلمان الأوروبي بانتظام، أي كل …
 
 | | Deutsch | العربية |
 |---|---|---|
@@ -491,9 +491,9 @@
 
 | | Deutsch | العربية |
 |---|---|---|
-| ○ | Damit sind amerikanische Einwanderer in Europa gemeint. | يشير إلى المهاجرين الأمريكيين في أوروبا. |
+| ○ | Damit sind amerikanische Einwanderinnen und Einwanderer in Europa gemeint. | يشير إلى المهاجرين الأمريكيين في أوروبا. |
 | ○ | Der Begriff meint den Einwanderungsstopp nach Europa. | يشير المصطلح إلى وقف الهجرة إلى أوروبا. |
-| ○ | Damit sind europäische Auswanderer in den USA gemeint. | يشير إلى المهاجرين الأوروبيين إلى الولايات المتحدة. |
+| ○ | Damit sind europäische Auswanderinnen und Auswanderer in den USA gemeint. | يشير إلى المهاجرين الأوروبيين إلى الولايات المتحدة. |
 | ✅ | **Der Begriff meint den Zusammenschluss europäischer Staaten zur EU.** | **يشير المصطلح إلى اتحاد الدول الأوروبية لتشكيل الاتحاد الأوروبي.** |
 
 > **📝 الشرح:** يشير التكامل الأوروبي إلى الاتحاد السياسي والاقتصادي للدول الأوروبية في الاتحاد الأوروبي.
@@ -501,17 +501,17 @@
 
 ### Question 232
 
-**🇩🇪** Was bestimmt der Vertrag von Maastricht?
-**🇸🇦** ماذا تحدد معاهدة ماستريخت؟
+**🇩🇪** Wer wird bei der Europawahl gewählt?
+**🇸🇦** من يُنتخب في الانتخابات الأوروبية؟
 
 | | Deutsch | العربية |
 |---|---|---|
 | ○ | die Europäische Kommission | المفوضية الأوروبية |
 | ○ | die Länder, die in die EU eintreten dürfen | الدول المسموح لها بالانضمام إلى الاتحاد الأوروبي |
-| ○ | die europäische Verfassung | الدستور الأوروبي |
 | ✅ | **die Abgeordneten des Europäischen Parlaments** | **أعضاء البرلمان الأوروبي** |
+| ○ | die europäische Verfassung | الدستور الأوروبي |
 
-> **📝 الشرح:** أنشأت معاهدة ماستريخت (1992) الاتحاد الأوروبي نفسه، بما في ذلك أحكام تتعلق بأعضاء البرلمان الأوروبي وهيكله.
+> **📝 الشرح:** في الانتخابات الأوروبية ينتخب مواطنو الاتحاد الأوروبي أعضاء البرلمان الأوروبي. أما المفوضية الأوروبية فتقترحها الدول الأعضاء ويوافق عليها البرلمان. والدول الأعضاء هي التي تقرر انضمام دول جديدة.
 
 ---
 
@@ -532,8 +532,8 @@
 
 ### Question 234
 
-**🇩🇪** Wo befindet sich das Europäische Parlament hauptsächlich?
-**🇸🇦** أين يقع البرلمان الأوروبي بشكل رئيسي؟
+**🇩🇪** Wo ist ein Sitz des Europäischen Parlaments?
+**🇸🇦** أين يوجد أحد مقار البرلمان الأوروبي؟
 
 | | Deutsch | العربية |
 |---|---|---|
@@ -548,8 +548,8 @@
 
 ### Question 235
 
-**🇩🇪** Der französische Staatspräsident François Mitterrand und der deutsche Bundeskanzler Helmut Kohl gedenken in Verdun gemeinsam der Toten beider Weltkriege. Welches Ziel der Europäischen Union wird bei diesem Treffen deutlich?
-**🇸🇦** يحيي الرئيس الفرنسي فرانسوا ميتران والمستشار الألماني هيلموت كول معًا ذكرى قتلى الحربين العالميتين في فردان. أي هدف للاتحاد الأوروبي يتضح في هذا اللقاء؟
+**🇩🇪** Der damalige französische Staatspräsident François Mitterrand und der damalige deutsche Bundeskanzler Helmut Kohl gedenken in Verdun gemeinsam der Toten beider Weltkriege. Welches Ziel der Europäischen Union wird bei diesem Treffen deutlich?
+**🇸🇦** الرئيس الفرنسي آنذاك فرانسوا ميتران والمستشار الألماني آنذاك هيلموت كول يحييان معًا في فردان ذكرى قتلى الحربين العالميتين. أي هدف للاتحاد الأوروبي يتضح في هذا اللقاء؟
 
 ![Question 235](../images/235.png)
 
@@ -581,8 +581,8 @@
 
 ### Question 237
 
-**🇩🇪** Was wurde durch die Römischen Verträge 1957 gegründet?
-**🇸🇦** ماذا أُنشئ بموجب معاهدات روما عام 1957؟
+**🇩🇪** 2007 wurde das 50-jährige Jubiläum der „Römischen Verträge“ gefeiert. Was war der Inhalt der Verträge?
+**🇸🇦** في عام 2007 احتُفل بالذكرى الخمسين لـ"معاهدات روما". ماذا كان مضمون هذه المعاهدات؟
 
 | | Deutsch | العربية |
 |---|---|---|
@@ -597,8 +597,8 @@
 
 ### Question 238
 
-**🇩🇪** Wo haben die Organe der Europäischen Union ihren Sitz?
-**🇸🇦** أين يقع مقر مؤسسات الاتحاد الأوروبي؟
+**🇩🇪** An welchen Orten arbeitet das Europäische Parlament?
+**🇸🇦** في أي مدن يعمل البرلمان الأوروبي؟
 
 | | Deutsch | العربية |
 |---|---|---|
@@ -607,21 +607,21 @@
 | ○ | Rom, Bern und Wien | روما وبيرن وفيينا |
 | ○ | Bonn, Zürich und Mailand | بون وزيورخ وميلانو |
 
-> **📝 الشرح:** تنتشر مؤسسات الاتحاد الأوروبي بين ستراسبورغ (البرلمان)، ولوكسمبورغ (محكمة العدل)، وبروكسل (المفوضية والمجلس).
+> **📝 الشرح:** يعمل البرلمان الأوروبي في ثلاثة أماكن: تُعقد الجلسات العامة الكبرى في ستراسبورغ، وتجتمع اللجان والكتل البرلمانية في بروكسل، ويوجد جزء من الإدارة في لوكسمبورغ.
 
 ---
 
 ### Question 239
 
-**🇩🇪** Wie kam die Europäische Wirtschaftsgemeinschaft (EWG) zustande?
-**🇸🇦** كيف تأسست الجماعة الاقتصادية الأوروبية؟
+**🇩🇪** Durch welche Verträge schloss sich die Bundesrepublik Deutschland mit anderen Staaten zur Europäischen Wirtschaftsgemeinschaft zusammen?
+**🇸🇦** من خلال أي معاهدات اتحدت جمهورية ألمانيا الاتحادية مع دول أخرى لتكوين الجماعة الاقتصادية الأوروبية؟
 
 | | Deutsch | العربية |
 |---|---|---|
-| ○ | durch die „Hamburger Verträge" | من خلال "معاهدات هامبورغ" |
-| ✅ | **durch die „Römischen Verträge"** | **من خلال "معاهدات روما"** |
-| ○ | durch die „Pariser Verträge" | من خلال "معاهدات باريس" |
-| ○ | durch die „Londoner Verträge" | من خلال "معاهدات لندن" |
+| ○ | durch die „Hamburger Verträge“ | من خلال "معاهدات هامبورغ" |
+| ✅ | **durch die „Römischen Verträge“** | **من خلال "معاهدات روما"** |
+| ○ | durch die „Pariser Verträge“ | من خلال "معاهدات باريس" |
+| ○ | durch die „Londoner Verträge“ | من خلال "معاهدات لندن" |
 
 > **📝 الشرح:** تأسست الجماعة الاقتصادية الأوروبية من خلال "معاهدات روما" عام 1957.
 
@@ -629,8 +629,8 @@
 
 ### Question 240
 
-**🇩🇪** Wann wurde der Euro als Bargeld eingeführt?
-**🇸🇦** متى تم إدخال اليورو كعملة نقدية؟
+**🇩🇪** Seit wann bezahlt man in Deutschland mit dem Euro in bar?
+**🇸🇦** منذ متى يدفع الناس في ألمانيا نقدًا باليورو؟
 
 | | Deutsch | العربية |
 |---|---|---|
@@ -651,8 +651,8 @@
 | | Deutsch | العربية |
 |---|---|---|
 | ○ | Sie muss an ihre Krankenkasse schreiben. | يجب أن تكتب إلى شركة التأمين الصحي الخاصة بها. |
-| ○ | Sie muss nichts tun, denn sie bekommt automatisch Elterngeld. | لا داعي لفعل شيء، لأنها تحصل عليها تلقائيًا. |
 | ✅ | **Sie muss einen Antrag bei der Elterngeldstelle stellen.** | **يجب أن تقدم طلبًا لدى مكتب إعانة الوالدين.** |
+| ○ | Sie muss nichts tun, denn sie bekommt automatisch Elterngeld. | لا داعي لفعل شيء، لأنها تحصل عليها تلقائيًا. |
 | ○ | Sie muss das Arbeitsamt um Erlaubnis bitten. | يجب أن تطلب الإذن من مكتب العمل. |
 
 > **📝 الشرح:** إعانة الوالدين (Elterngeld) ليست تلقائية — يجب تقديم طلب رسمي إلى مكتب إعانة الوالدين.
@@ -668,7 +668,7 @@
 |---|---|---|
 | ○ | der Staat | الدولة |
 | ○ | die Bundesländer | الولايات |
-| ✅ | **die Eltern / die Erziehungsberechtigten** | **الوالدان / الأوصياء الشرعيون** |
+| ✅ | **die Eltern/die Erziehungsberechtigten** | **الوالدان / الأوصياء الشرعيون** |
 | ○ | die Schulen | المدارس |
 
 > **📝 الشرح:** الوالدان (أو الأوصياء الشرعيون) هما من يقرران ما إذا كان الطفل سيذهب إلى الحضانة في ألمانيا — وليس الدولة أو الولايات أو المدارس.
@@ -681,8 +681,8 @@
 
 | | Deutsch | العربية |
 |---|---|---|
-| ○ | Sie müssen nichts tun. Man darf in Deutschland jederzeit überall demonstrieren. | لا داعي لفعل شيء. يمكن التظاهر في أي مكان وفي أي وقت في ألمانيا. |
 | ✅ | **Sie müssen die Demonstration anmelden.** | **يجب عليهما تسجيل المظاهرة.** |
+| ○ | Sie müssen nichts tun. Man darf in Deutschland jederzeit überall demonstrieren. | لا داعي لفعل شيء. يمكن التظاهر في أي مكان وفي أي وقت في ألمانيا. |
 | ○ | Sie können gar nichts tun, denn Demonstrationen sind in Deutschland grundsätzlich verboten. | لا يمكنهما فعل شيء، لأن المظاهرات ممنوعة أساسًا في ألمانيا. |
 | ○ | Maik und Sybille müssen einen neuen Verein gründen, weil nur Vereine demonstrieren dürfen. | يجب على مايك وسيبيله تأسيس نادٍ جديد، لأن النوادي فقط يمكنها التظاهر. |
 
@@ -691,8 +691,8 @@
 
 ### Question 244
 
-**🇩🇪** Was ist ein anerkannter Schulabschluss in Deutschland, mit dem man studieren kann?
-**🇸🇦** ما هو المؤهل المدرسي المعترف به في ألمانيا الذي يتيح الدراسة الجامعية؟
+**🇩🇪** Welchen Schulabschluss braucht man normalerweise, um an einer Universität in Deutschland ein Studium zu beginnen?
+**🇸🇦** ما الشهادة المدرسية التي يحتاجها المرء عادةً لبدء الدراسة في جامعة في ألمانيا؟
 
 | | Deutsch | العربية |
 |---|---|---|
@@ -712,10 +712,10 @@
 
 | | Deutsch | العربية |
 |---|---|---|
-| ○ | Hans (20) und Marie (19) | هانس (20) وماري (19) |
-| ○ | Tom (20) und Klaus (45) | توم (20) وكلاوس (45) |
-| ○ | Sofie (35) und Lisa (40) | صوفي (35) وليزا (40) |
-| ✅ | **Anne (13) und Tim (25)** | **آن (13) وتيم (25)** |
+| ○ | Hans (20 Jahre) und Marie (19 Jahre) | هانس (20) وماري (19) |
+| ○ | Tom (20 Jahre) und Klaus (45 Jahre) | توم (20) وكلاوس (45) |
+| ○ | Sofie (35 Jahre) und Lisa (40 Jahre) | صوفي (35) وليزا (40) |
+| ✅ | **Anne (13 Jahre) und Tim (25 Jahre)** | **آن (13) وتيم (25)** |
 
 > **📝 الشرح:** آن تبلغ من العمر 13 عامًا فقط، وهي أقل من سن الرضا والزواج القانوني في ألمانيا، لذا لا يجوز لها العيش مع تيم كزوجين — بخلاف الأزواج الآخرين، وجميعهم بالغون.
 
@@ -737,24 +737,24 @@
 
 ### Question 247
 
-**🇩🇪** Wie lange dauert die gesetzliche Mutterschutzfrist nach der Geburt eines Kindes in Deutschland normalerweise?
-**🇸🇦** كم تستمر فترة حماية الأمومة القانونية بعد الولادة عادة في ألمانيا؟
+**🇩🇪** Eine Frau ist schwanger. Sie ist kurz vor und nach der Geburt ihres Kindes vom Gesetz besonders beschützt. Wie heißt dieser Schutz?
+**🇸🇦** امرأة حامل. يحميها القانون حماية خاصة قبل ولادة طفلها وبعدها بفترة قصيرة. ماذا تُسمى هذه الحماية؟
 
 | | Deutsch | العربية |
 |---|---|---|
 | ○ | Elternzeit | إجازة الوالدين (Elternzeit) |
+| ✅ | **Mutterschutz** | **حماية الأمومة (Mutterschutz)** |
 | ○ | Geburtsvorbereitung | التحضير للولادة |
-| ✅ | **Mutterschutz (8 Wochen nach der Geburt)** | **حماية الأمومة (8 أسابيع بعد الولادة)** |
 | ○ | Wochenbett | فترة النفاس |
 
-> **📝 الشرح:** توفر حماية الأمومة (Mutterschutz) إجازة لا تقل عن 8 أسابيع بعد الولادة (12 أسبوعًا للولادات المتعددة/المبكرة) — وتختلف عن إجازة الوالدين (Elternzeit) التي يمكن أن تكون أطول بكثير.
+> **📝 الشرح:** تستمر حماية الأمومة (Mutterschutz) عادةً من ستة أسابيع قبل الولادة إلى ثمانية أسابيع بعدها. في هذه الفترة لا يجب على المرأة أن تعمل وتستمر في الحصول على المال. أما إجازة الوالدين (Elternzeit) فهي شيء آخر: توقف أطول واختياري عن العمل.
 
 ---
 
 ### Question 248
 
-**🇩🇪** In Deutschland liegt die Erziehung der Kinder in der Verantwortung …
-**🇸🇦** في ألمانيا، تقع مسؤولية تربية الأطفال على عاتق …
+**🇩🇪** Die Erziehung der Kinder ist in Deutschland vor allem Aufgabe …
+**🇸🇦** تربية الأطفال في ألمانيا هي في المقام الأول مهمة …
 
 | | Deutsch | العربية |
 |---|---|---|
@@ -763,7 +763,7 @@
 | ○ | der Großeltern. | الأجداد. |
 | ○ | der Schulen. | المدارس. |
 
-> **📝 الشرح:** كما هو الحال في السؤال 242، تُعد تربية الأطفال مسؤولية الوالدين بشكل أساسي بموجب القانون الألماني.
+> **📝 الشرح:** تُعد تربية الأطفال مسؤولية الوالدين بشكل أساسي بموجب القانون الألماني.
 
 ---
 

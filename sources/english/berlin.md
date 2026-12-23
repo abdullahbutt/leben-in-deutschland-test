@@ -29,7 +29,7 @@
 | ✅ | **Pankow** | **Pankow** |
 | ○ | Mecklenburgische Seenplatte | Mecklenburg Lake District |
 
-> **📝 Explanation:** Pankow is located in Berlin; the other options are districts in different German states.
+> **📝 Explanation:** Pankow – Berlin. The others are in different states: Altona – Hamburg, Prignitz – Brandenburg, Mecklenburg Lake District – Mecklenburg-Vorpommern.
 
 ### Question 303 — Landtag Term
 **🇩🇪** Für wie viele Jahre wird das Landesparlament in Berlin gewählt?
@@ -94,7 +94,7 @@
 | ○ | Brandenburg | Brandenburg |
 | ○ | Hessen | Hesse |
 
-> **📝 Explanation:** Berlin is one of Germany's three city-states (Stadtstaaten), along with Berlin and Bremen/Hamburg.
+> **📝 Explanation:** Berlin is both a city and a state. Germany has three city-states (Stadtstaaten): Berlin, Hamburg and Bremen.
 
 ### Question 308 — Map Location
 **🇩🇪** Welches Bundesland ist Berlin?
@@ -104,12 +104,12 @@
 
 | | Deutsch | English |
 |---|---|---|
-| ○ | Bild 1 | Image 1 |
-| ○ | Bild 2 | Image 2 |
-| ○ | Bild 3 | Image 3 |
-| ✅ | **Bild 4** | **Image 4** |
+| ○ | 1 | 1 |
+| ○ | 2 | 2 |
+| ○ | 3 | 3 |
+| ✅ | **4** | **4** |
 
-> **📝 Explanation:** Berlin is a city-state entirely surrounded by the state of Brandenburg in northeastern Germany.
+> **📝 Explanation:** Berlin lies in the northeast of Germany and is completely surrounded by Brandenburg.
 
 ### Question 309 — Head of Government
 **🇩🇪** Wie nennt man die Regierungschefin/den Regierungschef des Stadtstaates Berlin?
@@ -117,10 +117,10 @@
 
 | | Deutsch | English |
 |---|---|---|
-| ○ | Ministerpräsident/Ministerpräsidentin | Minister-President |
-| ○ | Oberbürgermeister/Oberbürgermeisterin | Lord Mayor |
-| ○ | Präsident/Präsidentin des Senats | President of the Senate |
-| ✅ | **Regierender Bürgermeister/Regierende Bürgermeisterin** | **Governing Mayor** |
+| ○ | Ministerpräsidentin/Ministerpräsident | Minister-President |
+| ○ | Oberbürgermeisterin/Oberbürgermeister | Lord Mayor |
+| ○ | Präsidentin/Präsident des Senates | President of the Senate |
+| ✅ | **Regierende Bürgermeisterin/Regierender Bürgermeister** | **Governing Mayor** |
 
 > **📝 Explanation:** The head of government in Berlin holds the title Governing Mayor.
 
@@ -130,10 +130,10 @@
 
 | | Deutsch | English |
 |---|---|---|
-| ○ | Finanzsenator/Finanzsenatorin | Finance Senator |
-| ○ | Innensenator/Innensenatorin | Interior Senator |
-| ✅ | **Senator/Senatorin für Außenbeziehungen** | **Senator for External Affairs** |
-| ○ | Justizsenator/Justizsenatorin | Justice Senator |
+| ○ | Finanzsenatorin/Finanzsenator | Finance Senator |
+| ○ | Innensenatorin/Innensenator | Interior Senator |
+| ✅ | **Senatorin/Senator für Außenbeziehungen** | **Senator for External Affairs** |
+| ○ | Justizsenatorin/Justizsenator | Justice Senator |
 
 > **📝 Explanation:** Foreign affairs are a federal responsibility in Germany, not a state matter — so no German state has this ministry.
 

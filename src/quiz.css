@@ -13,6 +13,7 @@
     --primary-h: #1e40af;
     --primary-solid: #1d4ed8;
     --primary-solid-h: #1e40af;
+    --link: #1d4ed8;
     --success: #047857;
     --error: #dc2626;
     --shadow: 0 1rem 3rem rgba(15,23,42,.09);
@@ -28,6 +29,7 @@
     /* filled buttons carry white text: darker blue than the link colour (>= 4.5:1) */
     --primary-solid: #2563eb;
     --primary-solid-h: #1d4ed8;
+    --link: #60a5fa;
     --success: #059669;
     --error: #ef4444;
     --shadow: 0 1rem 3rem rgba(0,0,0,.45);
@@ -150,23 +152,6 @@ body {
 .mode-icon { font-size: 2rem; flex-shrink: 0; }
 .mode-card h2 { font-size: 1.1rem; font-weight: 700; margin: 0 0 .3rem; }
 .mode-card p  { font-size: .9rem; color: var(--muted); margin: 0; }
-/* Language toggle */
-.lang-toggle {
-    display: flex;
-    gap: .4rem;
-    margin-bottom: 1.5rem;
-    flex-wrap: wrap;
-}
-.lang-toggle button {
-    padding: .35rem .85rem;
-    border-radius: 999px;
-    border: 1px solid var(--border);
-    background: transparent;
-    color: var(--text);
-    font-size: .85rem;
-    cursor: pointer;
-}
-.lang-toggle button.active { background: var(--primary-solid); color: #fff; border-color: var(--primary-solid); }
 /* State selector */
 .state-grid {
     display: grid;
@@ -268,13 +253,6 @@ body {
     margin-bottom: .25rem;
     line-height: 1.6;
 }
-.q-translation.ur-text {
-    font-family: 'Jameel Noori Nastaleeq', serif;
-    font-size: 1.05rem;
-    direction: rtl;
-    text-align: right;
-    line-height: 2;
-}
 /* Answer options */
 .options-grid {
     display: grid;
@@ -323,7 +301,6 @@ body {
 .opt-btn.wrong   .opt-label { background: var(--error);   color: #fff; }
 .opt-btn.selected { border-color: var(--primary); background: color-mix(in srgb, var(--primary) 12%, var(--card)); }
 .opt-btn.selected .opt-label { background: var(--primary-solid); color: #fff; }
-.opt-btn.ur-text { font-family: 'Jameel Noori Nastaleeq', serif; direction: rtl; font-size: 1rem; }
 /* Explanation */
 .explanation-box {
     background: color-mix(in srgb, var(--primary) 7%, var(--card));
@@ -361,6 +338,38 @@ body {
 .btn-next:hover { background: var(--primary-solid-h); }
 .btn-next { display: none; }
 .btn-next.show { display: block; }
+.quiz-actions { display: flex; gap: .6rem; }
+.btn-secondary.btn-prev { width: auto; flex: 0 0 auto; margin-top: 1rem; white-space: nowrap; }
+/* Translation on request (practice) */
+.link-btn { background: none; border: 0; padding: .2rem 0; min-height: 24px; color: var(--link); font-size: .85rem; font-weight: 600; text-decoration: underline; cursor: pointer; }
+.opt-trans { display: block; margin-top: .25rem; color: var(--muted); font-size: .85rem; }
+.q-de:focus { outline: none; }  /* focused by script only, to announce the new question */
+/* Exam: question overview */
+.q-palette { display: flex; flex-wrap: wrap; gap: .35rem; margin-top: 1.25rem; }
+.q-palette[hidden] { display: none; }
+.q-palette button { min-width: 34px; height: 34px; padding: 0 4px; border: 1.5px solid var(--border); border-radius: 8px; background: var(--card); color: var(--muted); font: 600 13px 'Inter', system-ui, sans-serif; cursor: pointer; }
+.q-palette button.answered { background: color-mix(in srgb, var(--primary) 18%, var(--card)); color: var(--text); }
+.q-palette button[aria-current] { border-color: var(--link); box-shadow: 0 0 0 1px var(--link); }
+/* Start screen: progress, unfinished test, load error */
+.progress-panel, .notice { background: var(--card); border: 1px solid var(--border); border-radius: 1rem; padding: 1rem 1.25rem; margin-bottom: 1rem; }
+.progress-panel[hidden], .notice[hidden] { display: none; }
+.progress-panel .progress-bar { margin: .5rem 0; }
+.pp-row { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .35rem .75rem; font-size: .9rem; }
+.pp-row + .pp-row { margin-top: .6rem; }
+.pp-row select { font: inherit; max-width: 100%; padding: .3rem .5rem; border: 1px solid var(--border); border-radius: .5rem; background: var(--card); color: var(--text); }
+.pp-small { font-size: .8rem; color: var(--muted); }
+#progressDue { color: var(--muted); }
+.notice { border-color: var(--primary); }
+.notice p { margin: 0 0 .6rem; }
+.notice-error { border-color: var(--error); }
+.btn-pill-solid { background: var(--primary-solid); border-color: var(--primary-solid); color: #fff; }
+.btn-count { font: 600 12px 'Inter', system-ui, sans-serif; color: var(--success); white-space: nowrap; }
+[data-bs-theme="dark"] .btn-count { color: #34d399; }
+.h-mode { color: var(--muted); font-size: .82rem; }
+/* German text keeps the Latin font in every language; translations inside it use the language's own (--ui-font: quiz.js) */
+.screen [lang="de"] { font-family: 'Inter', system-ui, sans-serif; }
+.opt-btn { font-family: inherit; }
+.opt-trans { font-family: var(--ui-font); }
 /* Results */
 .results-wrap {
     max-width: 680px;
@@ -404,9 +413,7 @@ body {
     color: var(--text);
     line-height: 1.6;
 }
-.review-trans[dir="rtl"] { font-family: 'Jameel Noori Nastaleeq', serif; line-height: 2; font-size: 1.05rem; }
-.review-trans[dir="rtl"][lang="ar"] { font-family: 'Indopak Nastaleeq', serif; }
-.review-trans .rt-label { font-weight: 700; color: var(--muted); font-size: .8rem; display: block; }
+.review-trans[dir="rtl"], .q-translation [dir="rtl"], .opt-trans[dir="rtl"] { line-height: 2; font-size: 1.05rem; } /* font: the body's, set per language by quiz.js */
 .review-trans .rt-expl  { margin-top: .4rem; color: var(--muted); }
 .btn-restart {
     width: 100%;
@@ -464,29 +471,11 @@ body {
 #quizBackHome { margin-bottom: 1rem; }
 #btnNewQuiz { margin-top: .5rem; }
 .q-image { max-width: 100%; height: auto; border-radius: .5rem; margin: .75rem 0; }
-.info-badge {
-    display: inline-block;
-    background: color-mix(in srgb, var(--primary) 12%, transparent);
-    color: var(--primary);
-    border-radius: .4rem;
-    padding: .15rem .6rem;
-    font-size: .78rem;
-    font-weight: 700;
-}
-.image-note {
-    font-size: .8rem;
-    color: var(--muted);
-    font-style: italic;
-    margin-top: 1.5rem;
-    padding: .65rem .9rem;
-    border: 1px solid var(--border);
-    border-radius: .5rem;
-}
 /* Print: light palette, no controls */
 @media print {
     :root, [data-bs-theme="dark"] { --bg: #fff; --text: #000; --muted: #475569; --card: #fff; --border: #e2e8f0; --shadow: none; }
     body { background: #fff; color: #000; }
-    .btn-next, .btn-restart, .btn-secondary, .btn-pill, .timer, .ql-drop, .lang-toggle, .back-link, #btnNext { display: none !important; }
+    .btn-next, .btn-restart, .btn-secondary, .btn-pill, .timer, .ql-drop, .back-link, .q-palette, .btn-prev, .link-btn, #btnNext { display: none !important; }
 }
 
 /* Urdu/Farsi/Arabic UI text in the LTR quiz page: without this the browser reorders numbers and
@@ -494,12 +483,13 @@ body {
    direction from its own first letter; text-align keeps the existing left alignment. */
 .ui-rtl :is(#txt-quizTitle, #txt-quizSub, #txt-mode1title, #txt-mode1sub, #txt-mode2title, #txt-mode2sub,
     #txt-mode3title, #txt-mode3sub, #txt-stateTitle, #txt-stateSub, #txt-genTitle, #txt-genSub,
-    #qProgress, #qNum, #verdictWord, #scoreSub, .review-title, #btnPracticeWeak) {
+    #qProgress, #qNum, #verdictWord, #scoreSub, .review-title, .history-title, #btnPracticeWeak,
+    #btnTranslate, #btnRestart, #txt-smartTitle, #txt-smartSub) {
     unicode-bidi: plaintext;
 }
 .ui-rtl :is(#txt-quizTitle, #txt-quizSub, #txt-mode1title, #txt-mode1sub, #txt-mode2title, #txt-mode2sub,
     #txt-mode3title, #txt-mode3sub, #txt-stateTitle, #txt-stateSub, #txt-genTitle, #txt-genSub,
-    #qNum, .review-title) {
+    #txt-smartTitle, #txt-smartSub, #qNum, .review-title, .history-title) {
     text-align: left;
 }
 

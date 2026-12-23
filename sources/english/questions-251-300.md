@@ -7,8 +7,8 @@
 
 ### Question 251
 
-**🇩🇪 Deutsch:** Wenn ein Mann in Deutschland sein Kind schlägt, …
-**🇬🇧 English:** If a man in Germany hits his child, …
+**🇩🇪 Deutsch:** Wenn man in Deutschland ein Kind schlägt, …
+**🇬🇧 English:** If someone hits a child in Germany, …
 
 | | Deutsch | English |
 |---|---|---|
@@ -23,13 +23,13 @@
 
 ### Question 252
 
-**🇩🇪 Deutsch:** In Deutschland gilt: In einer Ehe …
-**🇬🇧 English:** In Germany: In a marriage …
+**🇩🇪 Deutsch:** In Deutschland …
+**🇬🇧 English:** In Germany …
 
 | | Deutsch | English |
 |---|---|---|
-| ✅ | **darf man zur gleichen Zeit nur mit einem Partner / einer Partnerin verheiratet sein.** | **one may only be married to one partner at a time.** |
-| ○ | kann man mehrere Ehepartner / innen gleichzeitig haben. | one can have multiple spouses at the same time. |
+| ✅ | **darf man zur gleichen Zeit nur mit einer Partnerin/einem Partner verheiratet sein.** | **you may only be married to one partner at a time.** |
+| ○ | kann man mehrere Ehepartnerinnen/Ehepartner gleichzeitig haben. | one can have multiple spouses at the same time. |
 | ○ | darf man nicht wieder heiraten, wenn man einmal verheiratet war. | one may not remarry once previously married. |
 | ○ | darf eine Frau nicht wieder heiraten, wenn ihr Mann gestorben ist. | a woman may not remarry after her husband dies. |
 
@@ -55,8 +55,8 @@
 
 ### Question 254
 
-**🇩🇪 Deutsch:** Was bedeutet, dass man in Deutschland nach einem Jahr Trennung geschieden werden kann?
-**🇬🇧 English:** What does it mean that in Germany one can get divorced after one year of separation?
+**🇩🇪 Deutsch:** In Deutschland dürfen Ehepaare sich scheiden lassen. Meistens müssen sie dazu das „Trennungsjahr“ einhalten. Was bedeutet das?
+**🇬🇧 English:** In Germany, married couples may get divorced. In most cases they must observe the "year of separation" (Trennungsjahr). What does this mean?
 
 | | Deutsch | English |
 |---|---|---|
@@ -71,24 +71,24 @@
 
 ### Question 255
 
-**🇩🇪 Deutsch:** Welche Behörde ist zuständig, wenn Kinder in Deutschland misshandelt werden?
-**🇬🇧 English:** Which authority is responsible when children are abused in Germany?
+**🇩🇪 Deutsch:** Bei Erziehungsproblemen können Eltern in Deutschland Hilfe erhalten vom …
+**🇬🇧 English:** When there are problems with raising children, parents in Germany can get help from the …
 
 | | Deutsch | English |
 |---|---|---|
-| ○ | Ordnungsamt. | Public order office. |
-| ○ | Schulamt. | School authority. |
-| ✅ | **Jugendamt.** | **Youth welfare office.** |
-| ○ | Gesundheitsamt. | Health office. |
+| ○ | Ordnungsamt. | public order office. |
+| ○ | Schulamt. | school authority. |
+| ✅ | **Jugendamt.** | **youth welfare office.** |
+| ○ | Gesundheitsamt. | health office. |
 
-> **📝 Explanation:** The Jugendamt (youth welfare office) is responsible for protecting children from abuse and neglect.
+> **📝 Explanation:** The Jugendamt (youth welfare office) advises parents free of charge and can arrange help, for example parenting counselling or family support. It is there to help first of all. The Schulamt deals with schools, the Gesundheitsamt with health issues.
 
 ---
 
 ### Question 256
 
-**🇩🇪 Deutsch:** Was braucht man in Deutschland, um eine Gaststätte zu eröffnen?
-**🇬🇧 English:** What does one need in Germany to open a restaurant/pub?
+**🇩🇪 Deutsch:** Ein Ehepaar möchte in Deutschland ein Restaurant eröffnen. Was braucht es dazu unbedingt?
+**🇬🇧 English:** A married couple wants to open a restaurant in Germany. What do they absolutely need for this?
 
 | | Deutsch | English |
 |---|---|---|
@@ -103,8 +103,8 @@
 
 ### Question 257
 
-**🇩🇪 Deutsch:** Wo kann man in Deutschland das Abitur nachholen?
-**🇬🇧 English:** Where can one obtain the Abitur later in life in Germany?
+**🇩🇪 Deutsch:** Eine erwachsene Frau möchte in Deutschland das Abitur nachholen. Das kann sie an …
+**🇬🇧 English:** An adult woman wants to obtain the Abitur later in life in Germany. She can do that at …
 
 | | Deutsch | English |
 |---|---|---|
@@ -119,8 +119,8 @@
 
 ### Question 258
 
-**🇩🇪 Deutsch:** Was kann das Jugendamt in Deutschland tun, wenn Eltern ihr Kind vernachlässigen?
-**🇬🇧 English:** What can the youth welfare office do in Germany if parents neglect their child?
+**🇩🇪 Deutsch:** Was darf das Jugendamt in Deutschland?
+**🇬🇧 English:** What is the youth welfare office (Jugendamt) allowed to do in Germany?
 
 | | Deutsch | English |
 |---|---|---|
@@ -151,15 +151,15 @@
 
 ### Question 260
 
-**🇩🇪 Deutsch:** Was ist Schulpflicht in Deutschland?
-**🇬🇧 English:** What is compulsory schooling in Germany?
+**🇩🇪 Deutsch:** In Deutschland hat ein Kind in der Schule …
+**🇬🇧 English:** In Germany, a child at school has …
 
 | | Deutsch | English |
 |---|---|---|
-| ○ | Recht auf unbegrenzte Freizeit. | Right to unlimited free time. |
-| ○ | Wahlfreiheit für alle Fächer. | Free choice for all subjects. |
-| ○ | Anspruch auf Schulgeld. | Entitlement to school fees. |
-| ✅ | **Anwesenheitspflicht.** | **Compulsory attendance.** |
+| ○ | Recht auf unbegrenzte Freizeit. | a right to unlimited free time. |
+| ○ | Wahlfreiheit für alle Fächer. | free choice of all subjects. |
+| ○ | Anspruch auf Schulgeld. | a claim to school money. |
+| ✅ | **Anwesenheitspflicht.** | **a duty to attend.** |
 
 > **📝 Explanation:** Schulpflicht (compulsory schooling) means mandatory attendance — not a right to free time, subject choice, or fee entitlement.
 
@@ -167,24 +167,24 @@
 
 ### Question 261
 
-**🇩🇪 Deutsch:** Wo kann man in Deutschland das Abitur nachholen, wenn man schon eine Ausbildung gemacht hat?
-**🇬🇧 English:** Where can one obtain the Abitur later after already completing vocational training in Germany?
+**🇩🇪 Deutsch:** Ein Mann möchte mit 30 Jahren in Deutschland sein Abitur nachholen. Wo kann er das tun? An …
+**🇬🇧 English:** A man wants to obtain his Abitur in Germany at the age of 30. Where can he do that? At …
 
 | | Deutsch | English |
 |---|---|---|
-| ○ | einer Hochschule | a university |
-| ✅ | **einem Abendgymnasium** | **an evening high school** |
-| ○ | einer Hauptschule | a Hauptschule |
-| ○ | einer Privatuniversität | a private university |
+| ○ | einer Hochschule. | a university |
+| ✅ | **einem Abendgymnasium.** | **an evening high school** |
+| ○ | einer Hauptschule. | a Hauptschule |
+| ○ | einer Privatuniversität. | a private university |
 
-> **📝 Explanation:** As with question 257, an Abendgymnasium allows working adults, including those with prior vocational training, to earn the Abitur.
+> **📝 Explanation:** An Abendgymnasium allows working adults, including those with prior vocational training, to earn the Abitur.
 
 ---
 
 ### Question 262
 
-**🇩🇪 Deutsch:** Was bedeutet das Diskriminierungsverbot in Deutschland?
-**🇬🇧 English:** What does the prohibition of discrimination mean in Germany?
+**🇩🇪 Deutsch:** Was bedeutet in Deutschland der Grundsatz der Gleichbehandlung?
+**🇬🇧 English:** What does the principle of equal treatment mean in Germany?
 
 | | Deutsch | English |
 |---|---|---|
@@ -215,8 +215,8 @@
 
 ### Question 264
 
-**🇩🇪 Deutsch:** An welchem Tag feiern viele Menschen in Deutschland Karneval / Fasching mit Kostümen?
-**🇬🇧 English:** On what day do many people in Germany celebrate Carnival with costumes?
+**🇩🇪 Deutsch:** Zu welchem Fest tragen Menschen in Deutschland bunte Kostüme und Masken?
+**🇬🇧 English:** For which festival do people in Germany wear colourful costumes and masks?
 
 | | Deutsch | English |
 |---|---|---|
@@ -231,31 +231,31 @@
 
 ### Question 265
 
-**🇩🇪 Deutsch:** Wo meldet man ein neugeborenes Kind in Deutschland an?
-**🇬🇧 English:** Where does one register a newborn child in Germany?
+**🇩🇪 Deutsch:** Wohin muss man in Deutschland zuerst gehen, wenn man heiraten möchte?
+**🇬🇧 English:** Where do you have to go first in Germany if you want to get married?
 
 | | Deutsch | English |
 |---|---|---|
-| ○ | zum Einwohnermeldeamt | at the residents' registration office |
-| ○ | zum Ordnungsamt | at the public order office |
-| ○ | zur Agentur für Arbeit | at the employment agency |
-| ✅ | **zum Standesamt** | **at the civil registry office** |
+| ○ | zum Einwohnermeldeamt | to the residents' registration office |
+| ○ | zum Ordnungsamt | to the public order office |
+| ○ | zur Agentur für Arbeit | to the employment agency |
+| ✅ | **zum Standesamt** | **to the civil registry office** |
 
-> **📝 Explanation:** A newborn's birth is registered at the Standesamt (civil registry office), the same office that handles marriages.
+> **📝 Explanation:** Only a marriage concluded at the Standesamt (civil registry office) is legally valid. You register the wedding there and find out which documents you need. A religious ceremony is voluntary and can take place afterwards.
 
 ---
 
 ### Question 266
 
-**🇩🇪 Deutsch:** Ab wann herrscht in Deutschland normalerweise Nachtruhe?
-**🇬🇧 English:** From what time does nighttime quiet hours normally apply in Germany?
+**🇩🇪 Deutsch:** Wann beginnt die gesetzliche Nachtruhe in Deutschland?
+**🇬🇧 English:** When does the statutory night-time quiet period begin in Germany?
 
 | | Deutsch | English |
 |---|---|---|
 | ○ | wenn die Sonne untergeht | when the sun sets |
-| ✅ | **um 22 Uhr** | **at 10 PM** |
 | ○ | wenn die Nachbarn schlafen gehen | when the neighbors go to sleep |
 | ○ | um 0 Uhr, Mitternacht | at midnight |
+| ✅ | **um 22 Uhr** | **at 10 PM** |
 
 > **📝 Explanation:** Nighttime quiet hours (Nachtruhe) typically begin at 10 PM in Germany, a common standard in local noise regulations.
 
@@ -263,8 +263,8 @@
 
 ### Question 267
 
-**🇩🇪 Deutsch:** Die 19-jährige Tochter möchte von zu Hause ausziehen, die Eltern sind dagegen. Was gilt?
-**🇬🇧 English:** The 19-year-old daughter wants to move out, the parents are against it. What applies?
+**🇩🇪 Deutsch:** Eine junge Frau in Deutschland, 22 Jahre alt, lebt mit ihrem Freund zusammen. Die Eltern der Frau finden das nicht gut, weil ihnen der Freund nicht gefällt. Was können die Eltern tun?
+**🇬🇧 English:** A young woman in Germany, 22 years old, lives with her boyfriend. The woman's parents don't approve because they don't like the boyfriend. What can the parents do?
 
 | | Deutsch | English |
 |---|---|---|
@@ -273,21 +273,21 @@
 | ○ | Sie können zur Polizei gehen und die Tochter anzeigen. | They can go to the police and report the daughter. |
 | ○ | Sie suchen einen anderen Mann für die Tochter. | They look for another man for the daughter. |
 
-> **📝 Explanation:** At 19, she is a legal adult and free to make her own decisions, including where to live — parents cannot legally force her to stay.
+> **📝 Explanation:** At 18 you are an adult and decide for yourself where and with whom you live. The daughter is 22, so her parents cannot forbid her anything. They may say what they think, but they have to respect her decision.
 
 ---
 
 ### Question 268
 
-**🇩🇪 Deutsch:** Eine Frau möchte in Deutschland den Führerschein machen, kann aber kein Deutsch. Was gilt?
-**🇬🇧 English:** A woman wants to get a driver's license in Germany but doesn't know German. What applies?
+**🇩🇪 Deutsch:** Eine junge Frau will den Führerschein machen. Sie hat Angst vor der Prüfung, weil ihre Muttersprache nicht Deutsch ist. Was ist richtig?
+**🇬🇧 English:** A young woman wants to get her driving licence. She is afraid of the exam because German is not her native language. What is correct?
 
 | | Deutsch | English |
 |---|---|---|
 | ○ | Sie muss mindestens zehn Jahre in Deutschland leben, bevor sie den Führerschein machen kann. | She must live in Germany at least ten years before getting a license. |
-| ✅ | **Sie kann die Theorie-Prüfung vielleicht in ihrer Muttersprache machen. Es gibt mehr als zehn Sprachen zur Auswahl.** | **She may be able to take the theory exam in her native language. More than ten languages are available.** |
 | ○ | Wenn sie kein Deutsch kann, darf sie keinen Führerschein haben. | If she doesn't know German, she cannot get a license. |
 | ○ | Sie muss den Führerschein in dem Land machen, in dem man ihre Sprache spricht. | She must get the license in a country where her language is spoken. |
+| ✅ | **Sie kann die Theorie-Prüfung vielleicht in ihrer Muttersprache machen. Es gibt mehr als zehn Sprachen zur Auswahl.** | **She may be able to take the theory exam in her native language. More than ten languages are available.** |
 
 > **📝 Explanation:** Germany's driving theory test is available in multiple languages (more than ten), allowing non-German speakers to take it in their native tongue.
 
@@ -301,8 +301,8 @@
 | | Deutsch | English |
 |---|---|---|
 | ○ | monatliches Taschengeld. | monthly pocket money. |
-| ✅ | **einen Kindergartenplatz.** | **a kindergarten place.** |
 | ○ | einen Platz in einem Sportverein. | a place in a sports club. |
+| ✅ | **einen Kindergartenplatz.** | **a kindergarten place.** |
 | ○ | einen Ferienpass. | a vacation pass. |
 
 > **📝 Explanation:** Children in Germany have a legal right to a kindergarten place from age three until they start school.
@@ -311,15 +311,15 @@
 
 ### Question 270
 
-**🇩🇪 Deutsch:** Wofür gibt es in Deutschland die Volkshochschule (VHS)?
-**🇬🇧 English:** What is the Volkshochschule (VHS) for in Germany?
+**🇩🇪 Deutsch:** Die Volkshochschule in Deutschland ist eine Einrichtung …
+**🇬🇧 English:** The Volkshochschule (adult education centre) in Germany is an institution …
 
 | | Deutsch | English |
 |---|---|---|
-| ○ | für den Religionsunterricht. | for religious education. |
+| ○ | für den Religionsunterricht. | for religious instruction. |
 | ○ | nur für Jugendliche. | only for young people. |
 | ✅ | **zur Weiterbildung.** | **for continuing education.** |
-| ○ | nur für Rentner und Rentnerinnen. | only for retirees. |
+| ○ | nur für Rentnerinnen und Rentner. | only for retirees. |
 
 > **📝 Explanation:** The Volkshochschule (VHS) offers affordable adult continuing education courses — languages, integration courses, hobbies — open to all ages.
 
@@ -350,7 +350,7 @@
 |---|---|---|
 | ○ | Mann und Frau sind geschieden und leben mit neuen Partnern zusammen. | A man and woman are divorced and live with new partners. |
 | ○ | Zwei Frauen leben zusammen. | Two women live together. |
-| ○ | Ein allein erziehender Vater lebt mit seinen zwei Kindern zusammen. | A single father lives with his two children. |
+| ○ | Ein alleinerziehender Vater lebt mit seinen zwei Kindern zusammen. | A single father lives with his two children. |
 | ✅ | **Ein Mann ist mit zwei Frauen zur selben Zeit verheiratet.** | **A man is married to two women at the same time.** |
 
 > **📝 Explanation:** Germany practices monogamy — being married to two people at once (polygamy) is not legally allowed, unlike the other listed living arrangements which are all legal.
@@ -364,18 +364,18 @@
 
 | | Deutsch | English |
 |---|---|---|
-| ○ | dem Arzt / der Ärztin. | the doctor. |
-| ○ | dem Gesundheitsamt. | the health office. |
-| ○ | dem Einwohnermeldeamt. | the residents' registration office. |
-| ✅ | **dem Jugendamt.** | **the youth welfare office.** |
+| ○ | zur Ärztin/zum Arzt. | the doctor. |
+| ○ | zum Gesundheitsamt. | the health office. |
+| ○ | zum Einwohnermeldeamt. | the residents' registration office. |
+| ✅ | **zum Jugendamt.** | **the youth welfare office.** |
 
 > **📝 Explanation:** For parenting or child-rearing problems, the Jugendamt (youth welfare office) is the responsible authority in Germany — not a doctor, health office, or residents' office.
 
 
 ### Question 274
 
-**🇩🇪 Deutsch:** Was schützt in Deutschland das „Briefgeheimnis"?
-**🇬🇧 English:** What does the "confidentiality of correspondence" protect in Germany?
+**🇩🇪 Deutsch:** Sie haben in Deutschland absichtlich einen Brief geöffnet, der an eine andere Person adressiert ist. Was haben Sie nicht beachtet?
+**🇬🇧 English:** In Germany you deliberately opened a letter addressed to another person. What did you fail to respect?
 
 | | Deutsch | English |
 |---|---|---|
@@ -396,9 +396,9 @@
 | | Deutsch | English |
 |---|---|---|
 | ○ | die Einwilligung der Eltern | parental consent |
-| ○ | ein Attest eines Arztes / einer Ärztin | a doctor's certificate |
+| ○ | ein Attest einer Ärztin/eines Arztes | a doctor's certificate |
 | ○ | die Einwilligung der Kinder | the children's consent |
-| ✅ | **die Unterstützung eines Anwalts / einer Anwältin** | **support from a lawyer** |
+| ✅ | **die Unterstützung einer Anwältin/eines Anwalts** | **support from a lawyer** |
 
 > **📝 Explanation:** A divorce in Germany requires a lawyer, since only a lawyer can file the divorce petition with the family court.
 
@@ -406,15 +406,15 @@
 
 ### Question 276
 
-**🇩🇪 Deutsch:** Was können Sie tun, wenn Sie in Deutschland von einer Behörde ungerecht behandelt werden?
-**🇬🇧 English:** What can you do in Germany if you are treated unfairly by an authority?
+**🇩🇪 Deutsch:** Was sollten Sie tun, wenn Sie von Ihrer Ansprechpartnerin/Ihrem Ansprechpartner in einer deutschen Behörde schlecht behandelt werden?
+**🇬🇧 English:** What should you do if your contact person at a German authority treats you badly?
 
 | | Deutsch | English |
 |---|---|---|
 | ○ | Ich kann nichts tun. | I can do nothing. |
 | ○ | Ich muss mir diese Behandlung gefallen lassen. | I must accept this treatment. |
 | ○ | Ich drohe der Person. | I threaten the person. |
-| ✅ | **Ich kann mich beim Behördenleiter / bei der Behördenleiterin beschweren.** | **I can complain to the head of the authority.** |
+| ✅ | **Ich kann mich bei der Behördenleiterin/beim Behördenleiter beschweren.** | **I can complain to the head of the authority.** |
 
 > **📝 Explanation:** The proper channel is to lodge a formal complaint with the head of the relevant authority — not to threaten or simply accept unfair treatment.
 
@@ -432,7 +432,7 @@
 | ○ | keine Erfahrungen in diesem Beruf hat. | has no experience in this profession. |
 | ✅ | **Mutter ist.** | **a mother.** |
 
-> **📝 Explanation:** Germany's General Equal Treatment Act (Allgemeines Gleichbehandlungsgesetz, AGG) prohibits discrimination based on gender, ethnicity, religion, disability, age, or sexual identity. Refusing a job applicant because she is a mother is gender discrimination — it is illegal regardless of the employer's reasons. The correct answer is that she is a mother (Option D).
+> **📝 Explanation:** Germany's General Equal Treatment Act (Allgemeines Gleichbehandlungsgesetz, AGG) prohibits discrimination based on gender, ethnicity, religion, disability, age, or sexual identity. Refusing a job applicant because she is a mother is gender discrimination — it is illegal regardless of the employer's reasons.
 
 ---
 
@@ -448,20 +448,20 @@
 | ○ | zu hohe Gehaltsvorstellungen hat. | has salary expectations that are too high. |
 | ○ | kein Englisch spricht. | does not speak English. |
 
-> **📝 Explanation:** Rejecting a qualified applicant solely because they use a wheelchair is disability discrimination under the AGG. Disability is an irrelevant factor for an office-based accounting role. The other options — lack of experience, salary expectations, language skills — could be legitimate hiring criteria. Only using a wheelchair (Option A) constitutes discrimination.
+> **📝 Explanation:** Rejecting a qualified applicant solely because they use a wheelchair is disability discrimination under the AGG. Disability is an irrelevant factor for an office-based accounting role. The other options — lack of experience, salary expectations, language skills — could be legitimate hiring criteria. Only using a wheelchair constitutes discrimination.
 
 ---
 
 ### Question 279
 
-**🇩🇪 Deutsch:** In den meisten Mietshäusern in Deutschland gibt es eine „Hausordnung". Was steht in einer solchen „Hausordnung"? Sie nennt …
+**🇩🇪 Deutsch:** In den meisten Mietshäusern in Deutschland gibt es eine „Hausordnung“. Was steht in einer solchen „Hausordnung“? Sie nennt …
 **🇬🇧 English:** In most rental apartment buildings in Germany there is a "Hausordnung" (house rules). What does such a "Hausordnung" contain? It lists …
 
 | | Deutsch | English |
 |---|---|---|
 | ○ | Regeln für die Benutzung öffentlicher Verkehrsmittel. | rules for using public transport. |
-| ○ | alle Mieter und Mieterinnen im Haus. | all tenants in the building. |
-| ✅ | **Regeln, an die sich alle Bewohner und Bewohnerinnen halten müssen.** | **rules that all residents must follow.** |
+| ○ | alle Mieterinnen und Mieter im Haus. | all tenants in the building. |
+| ✅ | **Regeln, an die sich alle Bewohnerinnen und Bewohner halten müssen.** | **rules that all residents must follow.** |
 | ○ | die Adresse des nächsten Ordnungsamtes. | the address of the nearest public order office. |
 
 > **📝 Explanation:** A Hausordnung is a set of rules that applies to all residents of an apartment building. It typically covers quiet hours (Ruhezeiten), use of shared spaces (stairwell, laundry room, courtyard), rubbish disposal, and general conduct. It is usually attached to the rental contract (Mietvertrag). Violations can lead to warnings (Abmahnung) or, in serious cases, termination of the tenancy.
@@ -502,15 +502,15 @@
 
 ### Question 282
 
-**🇩🇪 Deutsch:** Welches Ehrenamt müssen deutsche Staatsbürger / Staatsbürgerinnen übernehmen, wenn sie dazu aufgefordert werden?
+**🇩🇪 Deutsch:** Welches Ehrenamt müssen deutsche Staatsbürgerinnen und Staatsbürger übernehmen, wenn sie dazu aufgefordert werden?
 **🇬🇧 English:** Which civic duty (honorary office) must German citizens take on if called upon to do so?
 
 | | Deutsch | English |
 |---|---|---|
-| ○ | Vereinstrainer / Vereinstrainerin | Club trainer / sports coach |
+| ○ | Vereinstrainerin/Vereinstrainer | Club trainer / sports coach |
+| ✅ | **Wahlhelferin/Wahlhelfer** | **Election helper / polling station worker** |
 | ○ | Bibliotheksaufsicht | Library supervisor |
-| ✅ | **Wahlhelfer / Wahlhelferin** | **Election helper / polling station worker** |
-| ○ | Lehrer / Lehrerin | Teacher |
+| ○ | Lehrerin/Lehrer | Teacher |
 
 > **📝 Explanation:** In Germany, citizens can be legally required to serve as Wahlhelfer (polling station workers) during elections. This is one of the few civic duties that can be compelled — similar to jury service in other countries. Wahlhelfer help run the polling station, distribute ballots, and count votes. The duty is part of democratic participation. Other roles like coaching, library work, or teaching cannot be legally compelled.
 
@@ -534,14 +534,14 @@
 
 ### Question 284
 
-**🇩🇪 Deutsch:** Was man für die Arbeit können muss, ändert sich in der Zukunft sehr schnell. Was kann man tun?
+**🇩🇪 Deutsch:** Was man für die Arbeit können muss, ändert sich in Zukunft sehr schnell. Was kann man tun?
 **🇬🇧 English:** What one needs to know for work is changing very rapidly in the future. What can one do?
 
 | | Deutsch | English |
 |---|---|---|
 | ○ | Es ist egal, was man lernt. | It does not matter what one learns. |
-| ○ | Kinder lernen in der Schule alles, was im Beruf wichtig ist. Nach der Schule muss man nicht weiter lernen. | Children learn everything needed for work at school. After school, no further learning is necessary. |
 | ✅ | **Erwachsene müssen auch nach der Ausbildung immer weiter lernen.** | **Adults must continue learning throughout their lives, even after completing their training.** |
+| ○ | Kinder lernen in der Schule alles, was im Beruf wichtig ist. Nach der Schule muss man nicht weiter lernen. | Children learn everything needed for work at school. After school, no further learning is necessary. |
 | ○ | Alle müssen früher aufhören zu arbeiten, weil sich alles ändert. | Everyone must retire earlier because everything is changing. |
 
 > **📝 Explanation:** In a rapidly changing economy and job market, lifelong learning (lebenslanges Lernen) is essential. Germany has a strong tradition of continuing education (Weiterbildung) and vocational training. Adults are expected to update their skills throughout their careers through further training, courses, and qualification programmes. This concept is reinforced by Germany's dual education system and extensive adult education institutions (Volkshochschulen).
@@ -555,10 +555,10 @@
 
 | | Deutsch | English |
 |---|---|---|
-| ✅ | **Umsatzsteuer** | **VAT (Umsatzsteuer / value-added tax)** |
 | ○ | Lohnsteuer | Income tax (Lohnsteuer) |
 | ○ | Beiträge zur Arbeitslosenversicherung | Unemployment insurance contributions |
 | ○ | Beiträge zur Renten- und Krankenversicherung | Pension and health insurance contributions |
+| ✅ | **Umsatzsteuer** | **VAT (Umsatzsteuer / value-added tax)** |
 
 > **📝 Explanation:** As a salaried employee in Germany, Ms Frost must pay Lohnsteuer (income tax withheld at source), as well as social insurance contributions: Krankenversicherung (health), Rentenversicherung (pension), Pflegeversicherung (care), and Arbeitslosenversicherung (unemployment). However, she does not pay Umsatzsteuer (VAT / value-added tax) from her salary — VAT is paid by businesses on goods and services, not by employees from their wages.
 
@@ -566,13 +566,13 @@
 
 ### Question 286
 
-**🇩🇪 Deutsch:** Welche Organisation in einer Firma hilft den Arbeitnehmern und Arbeitnehmerinnen bei Problemen mit dem Arbeitgeber / der Arbeitgeberin?
+**🇩🇪 Deutsch:** Welche Organisation in einer Firma hilft den Arbeitnehmerinnen und Arbeitnehmern bei Problemen mit der Arbeitgeberin/dem Arbeitgeber?
 **🇬🇧 English:** Which organisation in a company helps employees with problems involving the employer?
 
 | | Deutsch | English |
 |---|---|---|
 | ✅ | **der Betriebsrat** | **the works council (Betriebsrat)** |
-| ○ | der Betriebsprüfer / die Betriebsprüferin | the company auditor |
+| ○ | die Betriebsprüferin/der Betriebsprüfer | the company auditor |
 | ○ | die Betriebsgruppe | the company group |
 | ○ | das Betriebsmanagement | the company management |
 
@@ -582,7 +582,7 @@
 
 ### Question 287
 
-**🇩🇪 Deutsch:** Sie möchten bei einer Firma in Deutschland Ihr Arbeitsverhältnis beenden. Was müssen Sie beachten?
+**🇩🇪 Deutsch:** Sie möchten bei einer Firma in Deutschland ihr Arbeitsverhältnis beenden. Was müssen Sie beachten?
 **🇬🇧 English:** You want to end your employment at a company in Germany. What must you observe?
 
 | | Deutsch | English |
@@ -623,7 +623,7 @@
 | ✅ | **er eine dunkle Haut hat.** | **he has dark skin.** |
 | ○ | er keine Erfahrungen im Beruf hat. | he has no professional experience. |
 
-> **📝 Explanation:** Refusing to hire someone because of their skin colour is racial discrimination, prohibited under Germany's AGG (General Equal Treatment Act). The colour of skin is entirely irrelevant to the ability to work as a waiter. The other options — insufficient German, high salary expectations, lack of experience — could be legitimate factors in a hiring decision. Only rejecting someone because of their skin colour (Option C) is discrimination.
+> **📝 Explanation:** Refusing to hire someone because of their skin colour is racial discrimination, prohibited under Germany's AGG (General Equal Treatment Act). The colour of skin is entirely irrelevant to the ability to work as a waiter. The other options — insufficient German, high salary expectations, lack of experience — could be legitimate factors in a hiring decision. Only rejecting someone because of their skin colour is discrimination.
 
 ---
 
@@ -645,13 +645,13 @@
 
 ### Question 291
 
-**🇩🇪 Deutsch:** Warum muss man in Deutschland bei der Steuererklärung aufschreiben, ob man zu einer Kirche gehört oder nicht?
-**🇬🇧 English:** Why must you state on your tax return in Germany whether you belong to a church or not?
+**🇩🇪 Deutsch:** Warum muss man in Deutschland bei der Steuererklärung aufschreiben, ob man zu einer Kirche gehört oder nicht? Weil …
+**🇬🇧 English:** Why must you state on your tax return in Germany whether you belong to a church or not? Because …
 
 | | Deutsch | English |
 |---|---|---|
-| ○ | das ist für die Statistik in Deutschland wichtig. | it is important for statistics in Germany. |
-| ✅ | **es gibt eine Kirchensteuer, die an die Einkommen- und Lohnsteuer geknüpft ist.** | **there is a church tax linked to income and wage tax.** |
+| ✅ | **es eine Kirchensteuer gibt, die an die Einkommen- und Lohnsteuer geknüpft ist.** | **there is a church tax linked to income and wage tax.** |
+| ○ | das für die Statistik in Deutschland wichtig ist. | it is important for statistics in Germany. |
 | ○ | man mehr Steuern zahlen muss, wenn man nicht zu einer Kirche gehört. | you must pay more tax if you don't belong to a church. |
 | ○ | die Kirche für die Steuererklärung verantwortlich ist. | the church is responsible for the tax return. |
 
@@ -661,8 +661,8 @@
 
 ### Question 292
 
-**🇩🇪 Deutsch:** Was gilt in Deutschland für die Religionsfreiheit?
-**🇬🇧 English:** What applies to freedom of religion in Germany?
+**🇩🇪 Deutsch:** Die Menschen in Deutschland leben nach dem Grundsatz der religiösen Toleranz. Was bedeutet das?
+**🇬🇧 English:** People in Germany live according to the principle of religious tolerance. What does this mean?
 
 | | Deutsch | English |
 |---|---|---|
@@ -677,15 +677,15 @@
 
 ### Question 293
 
-**🇩🇪 Deutsch:** Was machen viele Menschen in Deutschland an Ostern?
-**🇬🇧 English:** What do many people in Germany do at Easter?
+**🇩🇪 Deutsch:** Was ist in Deutschland ein Brauch zu Ostern?
+**🇬🇧 English:** What is an Easter custom in Germany?
 
 | | Deutsch | English |
 |---|---|---|
-| ○ | Kürbisse vor die Tür stellen | place pumpkins in front of the door |
-| ○ | einen Tannenbaum schmücken | decorate a fir tree |
-| ✅ | **Eier bemalen** | **paint eggs** |
-| ○ | Raketen in die Luft schießen | shoot fireworks into the air |
+| ○ | Kürbisse vor die Tür stellen | putting pumpkins outside the door |
+| ○ | einen Tannenbaum schmücken | decorating a fir tree |
+| ✅ | **Eier bemalen** | **painting eggs** |
+| ○ | Raketen in die Luft schießen | launching rockets into the air |
 
 > **📝 Explanation:** Painting Easter eggs (Eier bemalen) is a traditional German Easter custom.
 
@@ -740,7 +740,7 @@
 
 ### Question 297
 
-**🇩🇪 Deutsch:** Aus welchem Land sind die meisten Migranten / Migrantinnen nach Deutschland gekommen?
+**🇩🇪 Deutsch:** Aus welchem Land sind die meisten Migrantinnen und Migranten nach Deutschland gekommen?
 **🇬🇧 English:** From which country have most migrants to Germany come?
 
 | | Deutsch | English |
@@ -756,7 +756,7 @@
 
 ### Question 298
 
-**🇩🇪 Deutsch:** In der DDR lebten vor allem Migranten aus …
+**🇩🇪 Deutsch:** In der DDR lebten vor allem Migrantinnen und Migranten aus …
 **🇬🇧 English:** In the GDR, migrants mainly came from …
 
 | | Deutsch | English |
@@ -772,15 +772,15 @@
 
 ### Question 299
 
-**🇩🇪 Deutsch:** Wie nannte man ausländische Arbeitskräfte, die ab den 1950er/1960er Jahren nach Deutschland kamen, um zeitweise zu arbeiten?
-**🇬🇧 English:** What were foreign workers called who came to Germany from the 1950s/60s to work temporarily?
+**🇩🇪 Deutsch:** Ausländische Arbeitnehmerinnen und Arbeitnehmer, die in den 50er und 60er Jahren von der Bundesrepublik Deutschland angeworben wurden, nannte man …
+**🇬🇧 English:** Foreign workers who were recruited by the Federal Republic of Germany in the 1950s and 1960s were called …
 
 | | Deutsch | English |
 |---|---|---|
-| ○ | Schwarzarbeiter / innen. | Undeclared workers. |
-| ✅ | **Gastarbeiter / innen.** | **Guest workers.** |
-| ○ | Zeitarbeiter / innen. | Temp agency workers. |
-| ○ | Schichtarbeiter / innen. | Shift workers. |
+| ○ | Schwarzarbeiterinnen/Schwarzarbeiter. | undeclared workers. |
+| ✅ | **Gastarbeiterinnen/Gastarbeiter.** | **guest workers.** |
+| ○ | Zeitarbeiterinnen/Zeitarbeiter. | temporary agency workers. |
+| ○ | Schichtarbeiterinnen/Schichtarbeiter. | shift workers. |
 
 > **📝 Explanation:** "Gastarbeiter" (guest workers) was the term for foreign laborers recruited to work temporarily in Germany starting in the 1950s/60s.
 
@@ -788,8 +788,8 @@
 
 ### Question 300
 
-**🇩🇪 Deutsch:** Aus welchem Land kamen die ersten Gastarbeiter / Gastarbeiterinnen nach Deutschland?
-**🇬🇧 English:** From which country did the first guest workers come to Germany?
+**🇩🇪 Deutsch:** Aus welchem Land kamen die ersten Gastarbeiterinnen und Gastarbeiter in die Bundesrepublik Deutschland?
+**🇬🇧 English:** From which country did the first guest workers come to the Federal Republic of Germany?
 
 | | Deutsch | English |
 |---|---|---|

@@ -23,7 +23,7 @@
 
 ### Question 52
 
-**🇩🇪 Deutsch:** Was bedeutet "Volkssouveränität"? Alle Staatsgewalt geht vom …
+**🇩🇪 Deutsch:** Was bedeutet „Volkssouveränität“? Alle Staatsgewalt geht vom …
 **🇬🇧 English:** What does "popular sovereignty" mean? All state authority emanates from the …
 
 | | Deutsch | English |
@@ -39,7 +39,7 @@
 
 ### Question 53
 
-**🇩🇪 Deutsch:** Was bedeutet "Rechtsstaat" in Deutschland?
+**🇩🇪 Deutsch:** Was bedeutet „Rechtsstaat“ in Deutschland?
 **🇬🇧 English:** What does "Rechtsstaat" (rule of law) mean in Germany?
 
 | | Deutsch | English |
@@ -105,15 +105,15 @@
 
 ### Question 57
 
-**🇩🇪 Deutsch:** Wer wird meistens zum Präsidenten / zur Präsidentin des Deutschen Bundestages gewählt?
+**🇩🇪 Deutsch:** Wer wird meistens zur Präsidentin/zum Präsidenten des Deutschen Bundestages gewählt?
 **🇬🇧 English:** Who is usually elected President of the German Bundestag?
 
 | | Deutsch | English |
 |---|---|---|
-| ○ | der / die älteste Abgeordnete im Parlament | the oldest member of parliament |
-| ○ | der Ministerpräsident / die Ministerpräsidentin des größten Bundeslandes | the Minister-President of the largest federal state |
-| ✅ | **ein Abgeordneter / eine Abgeordnete der stärksten Fraktion** | **a member of the strongest parliamentary group** |
-| ○ | ein ehemaliger Bundeskanzler / eine ehemalige Bundeskanzlerin | a former Federal Chancellor |
+| ○ | die/der älteste Abgeordnete im Parlament | the oldest member of parliament |
+| ○ | die Ministerpräsidentin/der Ministerpräsident des größten Bundeslandes | the Minister-President of the largest federal state |
+| ○ | eine ehemalige Bundeskanzlerin/ein ehemaliger Bundeskanzler | a former Federal Chancellor |
+| ✅ | **eine Abgeordnete/ein Abgeordneter der stärksten Fraktion** | **a member of the strongest parliamentary group** |
 
 > **📝 Explanation:** By convention, the President of the Bundestag is a member of the strongest parliamentary group (Fraktion), not necessarily the oldest MP or a former Chancellor.
 
@@ -121,15 +121,15 @@
 
 ### Question 58
 
-**🇩🇪 Deutsch:** Wer ernennt in Deutschland die Minister / die Ministerinnen der Bundesregierung?
+**🇩🇪 Deutsch:** Wer ernennt in Deutschland die Ministerinnen/die Minister der Bundesregierung?
 **🇬🇧 English:** Who appoints the ministers of the federal government in Germany?
 
 | | Deutsch | English |
 |---|---|---|
-| ○ | der Präsident / die Präsidentin des Bundesverfassungsgerichtes | the President of the Federal Constitutional Court |
-| ✅ | **der Bundespräsident / die Bundespräsidentin** | **the Federal President** |
-| ○ | der Bundesratspräsident / die Bundesratspräsidentin | the President of the Bundesrat |
-| ○ | der Bundestagspräsident / die Bundestagspräsidentin | the President of the Bundestag |
+| ○ | die Präsidentin/der Präsident des Bundesverfassungsgerichtes | the President of the Federal Constitutional Court |
+| ✅ | **die Bundespräsidentin/der Bundespräsident** | **the Federal President** |
+| ○ | die Bundesratspräsidentin/der Bundesratspräsident | the President of the Bundesrat |
+| ○ | die Bundestagspräsidentin/der Bundestagspräsident | the President of the Bundestag |
 
 > **📝 Explanation:** The Federal President formally appoints and dismisses federal ministers, on the proposal of the Chancellor.
 
@@ -174,7 +174,7 @@
 
 | | Deutsch | English |
 |---|---|---|
-| ○ | Der König / die Königin herrscht über das Volk. | The king/queen rules over the people. |
+| ○ | Die Königin/der König herrscht über das Volk. | The king/queen rules over the people. |
 | ○ | Das Bundesverfassungsgericht steht über der Verfassung. | The Federal Constitutional Court stands above the constitution. |
 | ○ | Die Interessenverbände üben die Souveränität zusammen mit der Regierung aus. | Interest groups exercise sovereignty together with the government. |
 | ✅ | **Die Staatsgewalt geht vom Volke aus.** | **State power originates from the people.** |
@@ -190,10 +190,10 @@
 
 | | Deutsch | English |
 |---|---|---|
-| ○ | Kommunalwahl. | Municipal election. |
-| ✅ | **Landtagswahl.** | **State parliament election.** |
-| ○ | Europawahl. | European election. |
-| ○ | Bundestagswahl. | Federal election. |
+| ○ | Kommunalwahl | Municipal election. |
+| ✅ | **Landtagswahl** | **State parliament election.** |
+| ○ | Europawahl | European election. |
+| ○ | Bundestagswahl | Federal election. |
 
 > **📝 Explanation:** Electing a state parliament (Landtag) is called a Landtagswahl, distinct from municipal, European, or federal elections.
 
@@ -240,7 +240,7 @@
 |---|---|---|
 | ○ | Gesetze zu entwerfen. | draft laws. |
 | ○ | die Bundesregierung zu kontrollieren. | control the federal government. |
-| ○ | den Bundeskanzler / die Bundeskanzlerin zu wählen. | elect the Federal Chancellor. |
+| ○ | die Bundeskanzlerin/den Bundeskanzler zu wählen. | elect the Federal Chancellor. |
 | ✅ | **das Bundeskabinett zu bilden.** | **form the federal cabinet.** |
 
 > **📝 Explanation:** Forming the cabinet is the Chancellor's job, not the Bundestag's. The Bundestag drafts laws, elects the Chancellor, and controls the government.
@@ -287,7 +287,7 @@
 | | Deutsch | English |
 |---|---|---|
 | ○ | weil es in Deutschland nur staatliche Schulen gibt | because there are only state schools in Germany |
-| ○ | weil alle Schüler und Schülerinnen einen Schulabschluss haben müssen | because all students must have a school qualification |
+| ○ | weil alle Schülerinnen und Schüler einen Schulabschluss haben müssen | because all students must have a school qualification |
 | ○ | weil es in den Bundesländern verschiedene Schulen gibt | because there are different schools in the federal states |
 | ✅ | **weil es nach dem Grundgesetz seine Aufgabe ist** | **because it is the state's responsibility under the Basic Law** |
 
@@ -313,17 +313,17 @@
 
 ### Question 70
 
-**🇩🇪 Deutsch:** Der deutsche Bundespräsident Gustav Heinemann gibt Helmut Schmidt 1974 die Ernennungsurkunde zum deutschen Bundeskanzler. Was gehört zu den Aufgaben des deutschen Bundespräsidenten / der deutschen Bundespräsidentin?
+**🇩🇪 Deutsch:** Der deutsche Bundespräsident Gustav Heinemann gibt Helmut Schmidt 1974 die Ernennungsurkunde zum deutschen Bundeskanzler. Was gehört zu den Aufgaben der deutschen Bundespräsidentin/des deutschen Bundespräsidenten?
 **🇬🇧 English:** In 1974, German President Gustav Heinemann hands Helmut Schmidt his certificate of appointment as Federal Chancellor. What is one of the duties of the German Federal President?
 
 ![Question 70](../images/70.png)
 
 | | Deutsch | English |
 |---|---|---|
-| ○ | Er / Sie führt die Regierungsgeschäfte. | He/she runs the day-to-day business of government. |
-| ○ | Er / Sie kontrolliert die Regierungspartei. | He/she controls the governing party. |
-| ○ | Er / Sie wählt die Minister / Ministerinnen aus. | He/she selects the ministers. |
-| ✅ | **Er / Sie schlägt den Kanzler / die Kanzlerin zur Wahl vor.** | **He/she proposes the Chancellor for election.** |
+| ○ | Sie/Er führt die Regierungsgeschäfte. | He/she runs the day-to-day business of government. |
+| ○ | Sie/Er kontrolliert die Regierungspartei. | He/she controls the governing party. |
+| ○ | Sie/Er wählt die Ministerinnen/Minister aus. | He/she selects the ministers. |
+| ✅ | **Sie/Er schlägt die Kanzlerin/den Kanzler zur Wahl vor.** | **He/she proposes the Chancellor for election.** |
 
 > **📝 Explanation:** The Federal President proposes a candidate for Chancellor to the Bundestag for election, and formally appoints the Chancellor and ministers — but does not run the government or select ministers personally.
 
@@ -331,15 +331,15 @@
 
 ### Question 71
 
-**🇩🇪 Deutsch:** Wo hält sich der deutsche Bundeskanzler / die deutsche Bundeskanzlerin am häufigsten auf? Am häufigsten ist er / sie …
+**🇩🇪 Deutsch:** Wo hält sich die deutsche Bundeskanzlerin/der deutsche Bundeskanzler am häufigsten auf? Am häufigsten ist sie/er …
 **🇬🇧 English:** Where is the German Federal Chancellor most often located? He/she is most often …
 
 | | Deutsch | English |
 |---|---|---|
 | ○ | in Bonn, weil sich dort das Bundeskanzleramt und der Bundestag befinden. | in Bonn, because the Chancellery and Bundestag are located there. |
-| ✅ | **in Berlin, weil sich dort das Bundeskanzleramt und der Bundestag befinden.** | **in Berlin, because the Chancellery and Bundestag are located there.** |
 | ○ | auf Schloss Meseberg, dem Gästehaus der Bundesregierung, um Staatsgäste zu empfangen. | at Schloss Meseberg, the government's guest house, to receive state guests. |
-| ○ | auf Schloss Bellevue, dem Amtssitz des Bundespräsidenten / der Bundespräsidentin, um Staatsgäste zu empfangen. | at Schloss Bellevue, the President's official residence, to receive state guests. |
+| ○ | auf Schloss Bellevue, dem Amtssitz der Bundespräsidentin/des Bundespräsidenten, um Staatsgäste zu empfangen. | at Schloss Bellevue, the President's official residence, to receive state guests. |
+| ✅ | **in Berlin, weil sich dort das Bundeskanzleramt und der Bundestag befinden.** | **in Berlin, because the Chancellery and Bundestag are located there.** |
 
 > **📝 Explanation:** Since the government moved from Bonn to Berlin in 1999, the Chancellor is most often in Berlin, home to both the Chancellery and the Bundestag.
 
@@ -347,7 +347,7 @@
 
 ### Question 72
 
-**🇩🇪 Deutsch:** Wie heißt der jetzige Bundeskanzler / die jetzige Bundeskanzlerin von Deutschland?
+**🇩🇪 Deutsch:** Wie heißt die jetzige Bundeskanzlerin/der jetzige Bundeskanzler von Deutschland?
 **🇬🇧 English:** What is the name of the current Federal Chancellor of Germany?
 
 | | Deutsch | English |
@@ -491,7 +491,7 @@
 
 ### Question 81
 
-**🇩🇪 Deutsch:** Wer wählt den Bundeskanzler / die Bundeskanzlerin in Deutschland?
+**🇩🇪 Deutsch:** Wer wählt die Bundeskanzlerin/den Bundeskanzler in Deutschland?
 **🇬🇧 English:** Who elects the Federal Chancellor in Germany?
 
 | | Deutsch | English |
@@ -512,10 +512,10 @@
 
 | | Deutsch | English |
 |---|---|---|
-| ○ | der Bundestagspräsident / die Bundestagspräsidentin | the President of the Bundestag |
-| ○ | der Bundespräsident / die Bundespräsidentin | the Federal President |
-| ✅ | **der Bundeskanzler / die Bundeskanzlerin** | **the Federal Chancellor** |
-| ○ | der Bundesratspräsident / die Bundesratspräsidentin | the President of the Bundesrat |
+| ○ | die Bundestagspräsidentin/der Bundestagspräsident | the President of the Bundestag |
+| ○ | die Bundespräsidentin/der Bundespräsident | the Federal President |
+| ○ | die Bundesratspräsidentin/der Bundesratspräsident | the President of the Bundesrat |
+| ✅ | **die Bundeskanzlerin/der Bundeskanzler** | **the Federal Chancellor** |
 
 > **📝 Explanation:** The Federal Chancellor leads the federal cabinet and determines the general policy guidelines (Richtlinienkompetenz).
 
@@ -523,7 +523,7 @@
 
 ### Question 83
 
-**🇩🇪 Deutsch:** Wer wählt den deutschen Bundeskanzler / die deutsche Bundeskanzlerin?
+**🇩🇪 Deutsch:** Wer wählt die deutsche Bundeskanzlerin/den deutschen Bundeskanzler?
 **🇬🇧 English:** Who elects the German Federal Chancellor?
 
 | | Deutsch | English |
@@ -539,7 +539,7 @@
 
 ### Question 84
 
-**🇩🇪 Deutsch:** Welche Hauptaufgabe hat der deutsche Bundespräsident / die deutsche Bundespräsidentin? Er / Sie …
+**🇩🇪 Deutsch:** Welche Hauptaufgabe hat die deutsche Bundespräsidentin/der deutsche Bundespräsident? Sie/Er …
 **🇬🇧 English:** What is the main task of the German Federal President? He/she …
 
 | | Deutsch | English |
@@ -561,7 +561,7 @@
 | | Deutsch | English |
 |---|---|---|
 | ○ | die Abgeordneten des Bundestages | the members of the Bundestag |
-| ○ | die Minister und Ministerinnen der Bundesregierung | the ministers of the federal government |
+| ○ | die Ministerinnen und Minister der Bundesregierung | the ministers of the federal government |
 | ✅ | **die Regierungsvertreter der Bundesländer** | **government representatives of the federal states** |
 | ○ | die Parteimitglieder | party members |
 
@@ -571,7 +571,7 @@
 
 ### Question 86
 
-**🇩🇪 Deutsch:** Wer wählt in Deutschland den Bundespräsidenten / die Bundespräsidentin?
+**🇩🇪 Deutsch:** Wer wählt in Deutschland die Bundespräsidentin/den Bundespräsidenten?
 **🇬🇧 English:** Who elects the Federal President in Germany?
 
 | | Deutsch | English |
@@ -592,10 +592,10 @@
 
 | | Deutsch | English |
 |---|---|---|
-| ○ | der Bundeskanzler / die Bundeskanzlerin | the Federal Chancellor |
-| ✅ | **der Bundespräsident / die Bundespräsidentin** | **the Federal President** |
-| ○ | der Bundesratspräsident / die Bundesratspräsidentin | the President of the Bundesrat |
-| ○ | der Bundestagspräsident / die Bundestagspräsidentin | the President of the Bundestag |
+| ○ | die Bundeskanzlerin/der Bundeskanzler | the Federal Chancellor |
+| ✅ | **die Bundespräsidentin/der Bundespräsident** | **the Federal President** |
+| ○ | die Bundesratspräsidentin/der Bundesratspräsident | the President of the Bundesrat |
+| ○ | die Bundestagspräsidentin/der Bundestagspräsident | the President of the Bundestag |
 
 > **📝 Explanation:** The Federal President is Germany's head of state, a largely ceremonial role, distinct from the Chancellor who heads the government.
 
@@ -609,9 +609,9 @@
 | | Deutsch | English |
 |---|---|---|
 | ✅ | **kontrolliert die Regierung.** | **controls the government.** |
-| ○ | entscheidet, wer Bundesminister / Bundesministerin wird. | decides who becomes a federal minister. |
+| ○ | entscheidet, wer Bundesministerin/Bundesminister wird. | decides who becomes a federal minister. |
 | ○ | bestimmt, wer im Bundesrat sitzt. | determines who sits in the Bundesrat. |
-| ○ | schlägt die Regierungschefs / Regierungschefinnen der Länder vor. | proposes the heads of government of the states. |
+| ○ | schlägt die Regierungschefinnen/Regierungschefs der Länder vor. | proposes the heads of government of the states. |
 
 > **📝 Explanation:** The parliamentary opposition's key role is to control and scrutinize the government — it does not appoint ministers or determine Bundesrat/state leadership.
 
@@ -688,10 +688,10 @@
 
 | | Deutsch | English |
 |---|---|---|
-| ✅ | **mehr Sitze erhält die Partei im Parlament.** | **more seats the party gets in parliament.** |
 | ○ | weniger Erststimmen kann sie haben. | fewer first votes it can have. |
 | ○ | mehr Direktkandidaten der Partei ziehen ins Parlament ein. | more of the party's direct candidates enter parliament. |
 | ○ | größer ist das Risiko, eine Koalition bilden zu müssen. | greater the risk of having to form a coalition. |
+| ✅ | **mehr Sitze erhält die Partei im Parlament.** | **more seats the party gets in parliament.** |
 
 > **📝 Explanation:** The Zweitstimme (second vote) determines each party's overall share of Bundestag seats — the more second votes, the more total seats.
 
@@ -763,15 +763,15 @@
 
 ### Question 98
 
-**🇩🇪 Deutsch:** Wenn Abgeordnete im Deutschen Bundestag ihre Fraktion wechseln, ...
+**🇩🇪 Deutsch:** Wenn Abgeordnete im Deutschen Bundestag ihre Fraktion wechseln, …
 **🇬🇧 English:** When members of the German Bundestag switch parliamentary groups, ...
 
 | | Deutsch | English |
 |---|---|---|
-| ✅ | **kann die Regierung ihre Mehrheit verlieren.** | **the government can lose its majority.** |
 | ○ | dürfen sie nicht mehr an den Sitzungen des Parlaments teilnehmen. | they may no longer attend parliamentary sessions. |
-| ○ | muss der Bundespräsident / die Bundespräsidentin zuvor sein / ihr Einverständnis geben. | the Federal President must first give consent. |
-| ○ | dürfen die Wähler / Wählerinnen dieser Abgeordneten noch einmal wählen. | voters of these members may vote again. |
+| ✅ | **kann die Regierung ihre Mehrheit verlieren.** | **the government can lose its majority.** |
+| ○ | muss die Bundespräsidentin/der Bundespräsident zuvor ihr/sein Einverständnis geben. | the Federal President must first give consent. |
+| ○ | dürfen die Wählerinnen/Wähler dieser Abgeordneten noch einmal wählen. | voters of these members may vote again. |
 
 > **📝 Explanation:** If enough MPs switch groups, the governing coalition can lose its parliamentary majority, since coalitions rely on a specific seat count.
 
@@ -784,10 +784,10 @@
 
 | | Deutsch | English |
 |---|---|---|
-| ✅ | **Arbeitgeber / Arbeitgeberinnen und Arbeitnehmer / Arbeitnehmerinnen** | **employers and employees** |
-| ○ | nur Arbeitnehmer / Arbeitnehmerinnen | only employees |
+| ✅ | **Arbeitgeberinnen/Arbeitgeber und Arbeitnehmerinnen/Arbeitnehmer** | **employers and employees** |
+| ○ | nur Arbeitnehmerinnen/Arbeitnehmer | only employees |
 | ○ | alle Staatsangehörigen | all citizens |
-| ○ | nur Arbeitgeber / Arbeitgeberinnen | only employers |
+| ○ | nur Arbeitgeberinnen/Arbeitgeber | only employers |
 
 > **📝 Explanation:** Social insurance contributions are shared between employers and employees, each paying roughly half.
 
@@ -800,8 +800,8 @@
 
 | | Deutsch | English |
 |---|---|---|
-| ○ | die gesetzliche Rentenversicherung | statutory pension insurance |
 | ✅ | **die Lebensversicherung** | **life insurance** |
+| ○ | die gesetzliche Rentenversicherung | statutory pension insurance |
 | ○ | die Arbeitslosenversicherung | unemployment insurance |
 | ○ | die Pflegeversicherung | long-term care insurance |
 

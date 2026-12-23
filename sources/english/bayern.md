@@ -29,7 +29,7 @@
 | ○ | Nordfriesland | North Frisia |
 | ✅ | **Altötting** | **Altötting** |
 
-> **📝 Explanation:** Altötting is located in Bavaria (Bayern); the other options are districts in different German states.
+> **📝 Explanation:** Altötting – Bavaria. The others are in different states: Prignitz – Brandenburg, Rhein-Sieg-Kreis – North Rhine-Westphalia, North Frisia – Schleswig-Holstein.
 
 ### Question 303 — Landtag Term
 **🇩🇪** Für wie viele Jahre wird der Landtag in Bayern gewählt?
@@ -94,7 +94,7 @@
 | ○ | Nürnberg. | Nuremberg. |
 | ✅ | **München.** | **Munich.** |
 
-> **📝 Explanation:** Munich. is the state capital of Bavaria (Bayern).
+> **📝 Explanation:** Munich is the state capital of Bavaria (Bayern).
 
 ### Question 308 — Map Location
 **🇩🇪** Welches Bundesland ist Bayern?
@@ -104,12 +104,12 @@
 
 | | Deutsch | English |
 |---|---|---|
-| ○ | Bild 1 | Image 1 |
-| ○ | Bild 2 | Image 2 |
-| ○ | Bild 3 | Image 3 |
-| ✅ | **Bild 4** | **Image 4** |
+| ○ | 1 | 1 |
+| ○ | 2 | 2 |
+| ○ | 3 | 3 |
+| ✅ | **4** | **4** |
 
-> **📝 Explanation:** Bavaria is Germany's largest state by area, located in the southeast, bordering Austria and the Czech Republic as well as several other German states.
+> **📝 Explanation:** Bavaria lies in the southeast of Germany and borders Austria and the Czech Republic.
 
 ### Question 309 — Head of Government
 **🇩🇪** Wie nennt man die Regierungschefin/den Regierungschef in Bayern?

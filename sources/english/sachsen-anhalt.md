@@ -29,7 +29,7 @@
 | ○ | Uckermark | Uckermark |
 | ✅ | **Börde** | **Börde** |
 
-> **📝 Explanation:** Börde is located in Saxony-Anhalt; the other options are districts in different German states.
+> **📝 Explanation:** Börde – Saxony-Anhalt. The others are in different states: Ammerland – Lower Saxony, Altötting – Bavaria, Uckermark – Brandenburg.
 
 ### Question 303 — Landtag Term
 **🇩🇪** Für wie viele Jahre wird der Landtag in Sachsen-Anhalt gewählt?
@@ -94,7 +94,7 @@
 | ✅ | **Magdeburg.** | **Magdeburg.** |
 | ○ | Wittenberg. | Wittenberg. |
 
-> **📝 Explanation:** Magdeburg. is the state capital of Saxony-Anhalt.
+> **📝 Explanation:** Magdeburg is the state capital of Saxony-Anhalt.
 
 ### Question 308 — Map Location
 **🇩🇪** Welches Bundesland ist Sachsen-Anhalt?
@@ -104,12 +104,12 @@
 
 | | Deutsch | English |
 |---|---|---|
-| ○ | Bild 1 | Image 1 |
-| ○ | Bild 2 | Image 2 |
-| ✅ | **Bild 3** | **Image 3** |
-| ○ | Bild 4 | Image 4 |
+| ○ | 1 | 1 |
+| ○ | 2 | 2 |
+| ✅ | **3** | **3** |
+| ○ | 4 | 4 |
 
-> **📝 Explanation:** Saxony-Anhalt lies in central-eastern Germany, home to landmarks such as the Wittenberg Castle Church associated with Martin Luther.
+> **📝 Explanation:** Saxony-Anhalt lies in the east of Germany. It has no border with another country.
 
 ### Question 309 — Head of Government
 **🇩🇪** Wie nennt man die Regierungschefin/den Regierungschef in Sachsen-Anhalt?

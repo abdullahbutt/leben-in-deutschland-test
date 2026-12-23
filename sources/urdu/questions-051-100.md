@@ -23,7 +23,7 @@
 
 ### Question 52
 
-**🇩🇪** Was bedeutet "Volkssouveränität"? Alle Staatsgewalt geht vom …
+**🇩🇪** Was bedeutet „Volkssouveränität“? Alle Staatsgewalt geht vom …
 **🇵🇰** "عوامی حاکمیت" کا کیا مطلب ہے؟ تمام ریاستی طاقت … سے آتی ہے
 
 | | Deutsch | اردو |
@@ -39,7 +39,7 @@
 
 ### Question 53
 
-**🇩🇪** Was bedeutet "Rechtsstaat" in Deutschland?
+**🇩🇪** Was bedeutet „Rechtsstaat“ in Deutschland?
 **🇵🇰** جرمنی میں "Rechtsstaat" (قانونی ریاست) کا کیا مطلب ہے؟
 
 | | Deutsch | اردو |
@@ -105,15 +105,15 @@
 
 ### Question 57
 
-**🇩🇪** Wer wird meistens zum Präsidenten / zur Präsidentin des Deutschen Bundestages gewählt?
+**🇩🇪** Wer wird meistens zur Präsidentin/zum Präsidenten des Deutschen Bundestages gewählt?
 **🇵🇰** عام طور پر جرمن بنڈس ٹاگ کا صدر کون منتخب ہوتا ہے؟
 
 | | Deutsch | اردو |
 |---|---|---|
-| ○ | der / die älteste Abgeordnete im Parlament | پارلیمان کا سب سے بزرگ رکن |
-| ○ | der Ministerpräsident / die Ministerpräsidentin des größten Bundeslandes | سب سے بڑی ریاست کا وزیراعلیٰ |
-| ✅ | **ein Abgeordneter / eine Abgeordnete der stärksten Fraktion** | **سب سے مضبوط پارلیمانی گروپ کا رکن** |
-| ○ | ein ehemaliger Bundeskanzler / eine ehemalige Bundeskanzlerin | سابقہ وفاقی چانسلر |
+| ○ | die/der älteste Abgeordnete im Parlament | پارلیمان کا سب سے بزرگ رکن |
+| ○ | die Ministerpräsidentin/der Ministerpräsident des größten Bundeslandes | سب سے بڑی ریاست کا وزیراعلیٰ |
+| ○ | eine ehemalige Bundeskanzlerin/ein ehemaliger Bundeskanzler | سابقہ وفاقی چانسلر |
+| ✅ | **eine Abgeordnete/ein Abgeordneter der stärksten Fraktion** | **سب سے مضبوط پارلیمانی گروپ کا رکن** |
 
 > **📝 وضاحت:** روایتی طور پر بنڈس ٹاگ کا صدر سب سے مضبوط پارلیمانی گروپ (فراکسیون) کا رکن ہوتا ہے، ضروری نہیں کہ سب سے بزرگ رکن یا سابقہ چانسلر ہو۔
 
@@ -121,15 +121,15 @@
 
 ### Question 58
 
-**🇩🇪** Wer ernennt in Deutschland die Minister / die Ministerinnen der Bundesregierung?
+**🇩🇪** Wer ernennt in Deutschland die Ministerinnen/die Minister der Bundesregierung?
 **🇵🇰** جرمنی میں وفاقی حکومت کے وزراء کا تقرر کون کرتا ہے؟
 
 | | Deutsch | اردو |
 |---|---|---|
-| ○ | der Präsident / die Präsidentin des Bundesverfassungsgerichtes | وفاقی آئینی عدالت کا صدر |
-| ✅ | **der Bundespräsident / die Bundespräsidentin** | **وفاقی صدر** |
-| ○ | der Bundesratspräsident / die Bundesratspräsidentin | بنڈس رات کا صدر |
-| ○ | der Bundestagspräsident / die Bundestagspräsidentin | بنڈس ٹاگ کا صدر |
+| ○ | die Präsidentin/der Präsident des Bundesverfassungsgerichtes | وفاقی آئینی عدالت کا صدر |
+| ✅ | **die Bundespräsidentin/der Bundespräsident** | **وفاقی صدر** |
+| ○ | die Bundesratspräsidentin/der Bundesratspräsident | بنڈس رات کا صدر |
+| ○ | die Bundestagspräsidentin/der Bundestagspräsident | بنڈس ٹاگ کا صدر |
 
 > **📝 وضاحت:** وفاقی صدر چانسلر کی تجویز پر وفاقی وزراء کا رسمی طور پر تقرر اور برطرفی کرتا ہے۔
 
@@ -174,7 +174,7 @@
 
 | | Deutsch | اردو |
 |---|---|---|
-| ○ | Der König / die Königin herrscht über das Volk. | بادشاہ عوام پر حکومت کرتا ہے۔ |
+| ○ | Die Königin/der König herrscht über das Volk. | بادشاہ عوام پر حکومت کرتا ہے۔ |
 | ○ | Das Bundesverfassungsgericht steht über der Verfassung. | وفاقی آئینی عدالت آئین سے بالاتر ہے۔ |
 | ○ | Die Interessenverbände üben die Souveränität zusammen mit der Regierung aus. | مفاداتی گروہ حکومت کے ساتھ خودمختاری کا استعمال کرتے ہیں۔ |
 | ✅ | **Die Staatsgewalt geht vom Volke aus.** | **ریاستی طاقت عوام سے نکلتی ہے۔** |
@@ -190,10 +190,10 @@
 
 | | Deutsch | اردو |
 |---|---|---|
-| ○ | Kommunalwahl. | بلدیاتی انتخاب۔ |
-| ✅ | **Landtagswahl.** | **ریاستی پارلیمانی انتخاب۔** |
-| ○ | Europawahl. | یورپی انتخاب۔ |
-| ○ | Bundestagswahl. | وفاقی انتخاب۔ |
+| ○ | Kommunalwahl | بلدیاتی انتخاب۔ |
+| ✅ | **Landtagswahl** | **ریاستی پارلیمانی انتخاب۔** |
+| ○ | Europawahl | یورپی انتخاب۔ |
+| ○ | Bundestagswahl | وفاقی انتخاب۔ |
 
 > **📝 وضاحت:** ریاستی پارلیمان (لینڈٹاگ) کے انتخاب کو لینڈٹاگ ووال کہا جاتا ہے، جو بلدیاتی، یورپی یا وفاقی انتخابات سے مختلف ہے۔
 
@@ -240,7 +240,7 @@
 |---|---|---|
 | ○ | Gesetze zu entwerfen. | قوانین کا مسودہ تیار کرنا۔ |
 | ○ | die Bundesregierung zu kontrollieren. | وفاقی حکومت کی نگرانی کرنا۔ |
-| ○ | den Bundeskanzler / die Bundeskanzlerin zu wählen. | وفاقی چانسلر کا انتخاب کرنا۔ |
+| ○ | die Bundeskanzlerin/den Bundeskanzler zu wählen. | وفاقی چانسلر کا انتخاب کرنا۔ |
 | ✅ | **das Bundeskabinett zu bilden.** | **وفاقی کابینہ تشکیل دینا۔** |
 
 > **📝 وضاحت:** کابینہ تشکیل دینا چانسلر کا کام ہے، بنڈس ٹاگ کا نہیں۔ بنڈس ٹاگ قوانین بناتا ہے، چانسلر کا انتخاب کرتا ہے، اور حکومت کی نگرانی کرتا ہے۔
@@ -287,7 +287,7 @@
 | | Deutsch | اردو |
 |---|---|---|
 | ○ | weil es in Deutschland nur staatliche Schulen gibt | کیونکہ جرمنی میں صرف سرکاری اسکول ہیں |
-| ○ | weil alle Schüler und Schülerinnen einen Schulabschluss haben müssen | کیونکہ تمام طلبہ کو تعلیمی سند حاصل کرنی ہوتی ہے |
+| ○ | weil alle Schülerinnen und Schüler einen Schulabschluss haben müssen | کیونکہ تمام طلبہ کو تعلیمی سند حاصل کرنی ہوتی ہے |
 | ○ | weil es in den Bundesländern verschiedene Schulen gibt | کیونکہ ریاستوں میں مختلف اسکول ہیں |
 | ✅ | **weil es nach dem Grundgesetz seine Aufgabe ist** | **کیونکہ بنیادی قانون کے تحت یہ ریاست کی ذمہ داری ہے** |
 
@@ -313,17 +313,17 @@
 
 ### Question 70
 
-**🇩🇪** Der deutsche Bundespräsident Gustav Heinemann gibt Helmut Schmidt 1974 die Ernennungsurkunde zum deutschen Bundeskanzler. Was gehört zu den Aufgaben des deutschen Bundespräsidenten / der deutschen Bundespräsidentin?
+**🇩🇪** Der deutsche Bundespräsident Gustav Heinemann gibt Helmut Schmidt 1974 die Ernennungsurkunde zum deutschen Bundeskanzler. Was gehört zu den Aufgaben der deutschen Bundespräsidentin/des deutschen Bundespräsidenten?
 **🇵🇰** 1974 میں جرمن صدر گستاو ہائنے مان ہیلمُٹ شمٹ کو وفاقی چانسلر کے تقرر کا سرٹیفکیٹ دیتے ہیں۔ جرمن وفاقی صدر کے فرائض میں سے ایک کیا ہے؟
 
 ![Question 70](../images/70.png)
 
 | | Deutsch | اردو |
 |---|---|---|
-| ○ | Er / Sie führt die Regierungsgeschäfte. | وہ حکومتی امور چلاتا ہے۔ |
-| ○ | Er / Sie kontrolliert die Regierungspartei. | وہ حکمران جماعت کو کنٹرول کرتا ہے۔ |
-| ○ | Er / Sie wählt die Minister / Ministerinnen aus. | وہ وزراء کا انتخاب کرتا ہے۔ |
-| ✅ | **Er / Sie schlägt den Kanzler / die Kanzlerin zur Wahl vor.** | **وہ چانسلر کو انتخاب کے لیے تجویز کرتا ہے۔** |
+| ○ | Sie/Er führt die Regierungsgeschäfte. | وہ حکومتی امور چلاتا ہے۔ |
+| ○ | Sie/Er kontrolliert die Regierungspartei. | وہ حکمران جماعت کو کنٹرول کرتا ہے۔ |
+| ○ | Sie/Er wählt die Ministerinnen/Minister aus. | وہ وزراء کا انتخاب کرتا ہے۔ |
+| ✅ | **Sie/Er schlägt die Kanzlerin/den Kanzler zur Wahl vor.** | **وہ چانسلر کو انتخاب کے لیے تجویز کرتا ہے۔** |
 
 > **📝 وضاحت:** وفاقی صدر چانسلر کے لیے ایک امیدوار تجویز کرتا ہے جسے بنڈس ٹاگ منتخب کرتی ہے، اور رسمی طور پر چانسلر و وزراء کا تقرر کرتا ہے — لیکن حکومت نہیں چلاتا۔
 
@@ -331,15 +331,15 @@
 
 ### Question 71
 
-**🇩🇪** Wo hält sich der deutsche Bundeskanzler / die deutsche Bundeskanzlerin am häufigsten auf? Am häufigsten ist er / sie …
+**🇩🇪** Wo hält sich die deutsche Bundeskanzlerin/der deutsche Bundeskanzler am häufigsten auf? Am häufigsten ist sie/er …
 **🇵🇰** جرمن وفاقی چانسلر عام طور پر کہاں رہتا ہے؟ وہ عام طور پر …
 
 | | Deutsch | اردو |
 |---|---|---|
 | ○ | in Bonn, weil sich dort das Bundeskanzleramt und der Bundestag befinden. | بون میں، کیونکہ وہاں چانسلری اور بنڈس ٹاگ واقع ہیں۔ |
-| ✅ | **in Berlin, weil sich dort das Bundeskanzleramt und der Bundestag befinden.** | **برلن میں، کیونکہ وہاں چانسلری اور بنڈس ٹاگ واقع ہیں۔** |
 | ○ | auf Schloss Meseberg, dem Gästehaus der Bundesregierung, um Staatsgäste zu empfangen. | شلوس میزے برگ میں، وفاقی حکومت کے مہمان خانے میں، ریاستی مہمانوں کے استقبال کے لیے۔ |
-| ○ | auf Schloss Bellevue, dem Amtssitz des Bundespräsidenten / der Bundespräsidentin, um Staatsgäste zu empfangen. | شلوس بیلوے میں، صدر کی سرکاری رہائش گاہ میں، ریاستی مہمانوں کے استقبال کے لیے۔ |
+| ○ | auf Schloss Bellevue, dem Amtssitz der Bundespräsidentin/des Bundespräsidenten, um Staatsgäste zu empfangen. | شلوس بیلوے میں، صدر کی سرکاری رہائش گاہ میں، ریاستی مہمانوں کے استقبال کے لیے۔ |
+| ✅ | **in Berlin, weil sich dort das Bundeskanzleramt und der Bundestag befinden.** | **برلن میں، کیونکہ وہاں چانسلری اور بنڈس ٹاگ واقع ہیں۔** |
 
 > **📝 وضاحت:** 1999 میں حکومت کے بون سے برلن منتقل ہونے کے بعد سے، چانسلر زیادہ تر برلن میں ہوتا ہے، جہاں چانسلری اور بنڈس ٹاگ دونوں واقع ہیں۔
 
@@ -347,7 +347,7 @@
 
 ### Question 72
 
-**🇩🇪** Wie heißt der jetzige Bundeskanzler / die jetzige Bundeskanzlerin von Deutschland?
+**🇩🇪** Wie heißt die jetzige Bundeskanzlerin/der jetzige Bundeskanzler von Deutschland?
 **🇵🇰** جرمنی کے موجودہ وفاقی چانسلر کا نام کیا ہے؟
 
 | | Deutsch | اردو |
@@ -491,7 +491,7 @@
 
 ### Question 81
 
-**🇩🇪** Wer wählt den Bundeskanzler / die Bundeskanzlerin in Deutschland?
+**🇩🇪** Wer wählt die Bundeskanzlerin/den Bundeskanzler in Deutschland?
 **🇵🇰** جرمنی میں وفاقی چانسلر کا انتخاب کون کرتا ہے؟
 
 | | Deutsch | اردو |
@@ -512,10 +512,10 @@
 
 | | Deutsch | اردو |
 |---|---|---|
-| ○ | der Bundestagspräsident / die Bundestagspräsidentin | بنڈس ٹاگ کا صدر |
-| ○ | der Bundespräsident / die Bundespräsidentin | وفاقی صدر |
-| ✅ | **der Bundeskanzler / die Bundeskanzlerin** | **وفاقی چانسلر** |
-| ○ | der Bundesratspräsident / die Bundesratspräsidentin | بنڈس رات کا صدر |
+| ○ | die Bundestagspräsidentin/der Bundestagspräsident | بنڈس ٹاگ کا صدر |
+| ○ | die Bundespräsidentin/der Bundespräsident | وفاقی صدر |
+| ○ | die Bundesratspräsidentin/der Bundesratspräsident | بنڈس رات کا صدر |
+| ✅ | **die Bundeskanzlerin/der Bundeskanzler** | **وفاقی چانسلر** |
 
 > **📝 وضاحت:** وفاقی چانسلر وفاقی کابینہ کی سربراہی کرتا ہے اور عمومی پالیسی رہنما اصول (Richtlinienkompetenz) طے کرتا ہے۔
 
@@ -523,7 +523,7 @@
 
 ### Question 83
 
-**🇩🇪** Wer wählt den deutschen Bundeskanzler / die deutsche Bundeskanzlerin?
+**🇩🇪** Wer wählt die deutsche Bundeskanzlerin/den deutschen Bundeskanzler?
 **🇵🇰** جرمن وفاقی چانسلر کا انتخاب کون کرتا ہے؟
 
 | | Deutsch | اردو |
@@ -539,7 +539,7 @@
 
 ### Question 84
 
-**🇩🇪** Welche Hauptaufgabe hat der deutsche Bundespräsident / die deutsche Bundespräsidentin? Er / Sie …
+**🇩🇪** Welche Hauptaufgabe hat die deutsche Bundespräsidentin/der deutsche Bundespräsident? Sie/Er …
 **🇵🇰** جرمن وفاقی صدر کا بنیادی فرض کیا ہے؟ وہ …
 
 | | Deutsch | اردو |
@@ -561,7 +561,7 @@
 | | Deutsch | اردو |
 |---|---|---|
 | ○ | die Abgeordneten des Bundestages | بنڈس ٹاگ کے اراکین |
-| ○ | die Minister und Ministerinnen der Bundesregierung | وفاقی حکومت کے وزراء |
+| ○ | die Ministerinnen und Minister der Bundesregierung | وفاقی حکومت کے وزراء |
 | ✅ | **die Regierungsvertreter der Bundesländer** | **وفاقی ریاستوں کے حکومتی نمائندے** |
 | ○ | die Parteimitglieder | جماعتی ارکان |
 
@@ -571,7 +571,7 @@
 
 ### Question 86
 
-**🇩🇪** Wer wählt in Deutschland den Bundespräsidenten / die Bundespräsidentin?
+**🇩🇪** Wer wählt in Deutschland die Bundespräsidentin/den Bundespräsidenten?
 **🇵🇰** جرمنی میں وفاقی صدر کا انتخاب کون کرتا ہے؟
 
 | | Deutsch | اردو |
@@ -592,10 +592,10 @@
 
 | | Deutsch | اردو |
 |---|---|---|
-| ○ | der Bundeskanzler / die Bundeskanzlerin | وفاقی چانسلر |
-| ✅ | **der Bundespräsident / die Bundespräsidentin** | **وفاقی صدر** |
-| ○ | der Bundesratspräsident / die Bundesratspräsidentin | بنڈس رات کا صدر |
-| ○ | der Bundestagspräsident / die Bundestagspräsidentin | بنڈس ٹاگ کا صدر |
+| ○ | die Bundeskanzlerin/der Bundeskanzler | وفاقی چانسلر |
+| ✅ | **die Bundespräsidentin/der Bundespräsident** | **وفاقی صدر** |
+| ○ | die Bundesratspräsidentin/der Bundesratspräsident | بنڈس رات کا صدر |
+| ○ | die Bundestagspräsidentin/der Bundestagspräsident | بنڈس ٹاگ کا صدر |
 
 > **📝 وضاحت:** وفاقی صدر جرمنی کا سربراہِ مملکت ہے، ایک بڑی حد تک تقریباتی عہدہ، جو حکومت کے سربراہ چانسلر سے مختلف ہے۔
 
@@ -609,9 +609,9 @@
 | | Deutsch | اردو |
 |---|---|---|
 | ✅ | **kontrolliert die Regierung.** | **حکومت کی نگرانی کرتی ہے۔** |
-| ○ | entscheidet, wer Bundesminister / Bundesministerin wird. | فیصلہ کرتی ہے کہ کون وفاقی وزیر بنے گا۔ |
+| ○ | entscheidet, wer Bundesministerin/Bundesminister wird. | فیصلہ کرتی ہے کہ کون وفاقی وزیر بنے گا۔ |
 | ○ | bestimmt, wer im Bundesrat sitzt. | طے کرتی ہے کہ بنڈس رات میں کون بیٹھے گا۔ |
-| ○ | schlägt die Regierungschefs / Regierungschefinnen der Länder vor. | ریاستوں کے سربراہانِ حکومت کو تجویز کرتی ہے۔ |
+| ○ | schlägt die Regierungschefinnen/Regierungschefs der Länder vor. | ریاستوں کے سربراہانِ حکومت کو تجویز کرتی ہے۔ |
 
 > **📝 وضاحت:** پارلیمانی اپوزیشن کا کلیدی کردار حکومت کی نگرانی اور جانچ پڑتال کرنا ہے — یہ وزراء کا تقرر یا بنڈس رات/ریاستی قیادت طے نہیں کرتی۔
 
@@ -688,10 +688,10 @@
 
 | | Deutsch | اردو |
 |---|---|---|
-| ✅ | **mehr Sitze erhält die Partei im Parlament.** | **زیادہ اسے پارلیمان میں نشستیں ملیں گی۔** |
 | ○ | weniger Erststimmen kann sie haben. | کم اسے پہلی ووٹیں مل سکتی ہیں۔ |
 | ○ | mehr Direktkandidaten der Partei ziehen ins Parlament ein. | زیادہ اس کے براہ راست امیدوار پارلیمان میں داخل ہوں گے۔ |
 | ○ | größer ist das Risiko, eine Koalition bilden zu müssen. | اتحادی حکومت بنانے کا خطرہ اتنا ہی بڑھے گا۔ |
+| ✅ | **mehr Sitze erhält die Partei im Parlament.** | **زیادہ اسے پارلیمان میں نشستیں ملیں گی۔** |
 
 > **📝 وضاحت:** دوسری ووٹ (Zweitstimme) ہر جماعت کے بنڈس ٹاگ میں مجموعی نشستوں کا تناسب طے کرتی ہے — جتنی زیادہ دوسری ووٹیں، اتنی زیادہ کل نشستیں۔
 
@@ -763,15 +763,15 @@
 
 ### Question 98
 
-**🇩🇪** Wenn Abgeordnete im Deutschen Bundestag ihre Fraktion wechseln, ...
+**🇩🇪** Wenn Abgeordnete im Deutschen Bundestag ihre Fraktion wechseln, …
 **🇵🇰** جب جرمن بنڈس ٹاگ کے اراکین اپنا پارلیمانی گروپ تبدیل کرتے ہیں، …
 
 | | Deutsch | اردو |
 |---|---|---|
-| ✅ | **kann die Regierung ihre Mehrheit verlieren.** | **حکومت اپنی اکثریت کھو سکتی ہے۔** |
 | ○ | dürfen sie nicht mehr an den Sitzungen des Parlaments teilnehmen. | وہ مزید پارلیمانی اجلاسوں میں شریک نہیں ہو سکتے۔ |
-| ○ | muss der Bundespräsident / die Bundespräsidentin zuvor sein / ihr Einverständnis geben. | وفاقی صدر کو پہلے اجازت دینی ہوگی۔ |
-| ○ | dürfen die Wähler / Wählerinnen dieser Abgeordneten noch einmal wählen. | ان اراکین کے ووٹرز دوبارہ ووٹ دے سکتے ہیں۔ |
+| ✅ | **kann die Regierung ihre Mehrheit verlieren.** | **حکومت اپنی اکثریت کھو سکتی ہے۔** |
+| ○ | muss die Bundespräsidentin/der Bundespräsident zuvor ihr/sein Einverständnis geben. | وفاقی صدر کو پہلے اجازت دینی ہوگی۔ |
+| ○ | dürfen die Wählerinnen/Wähler dieser Abgeordneten noch einmal wählen. | ان اراکین کے ووٹرز دوبارہ ووٹ دے سکتے ہیں۔ |
 
 > **📝 وضاحت:** اگر کافی تعداد میں اراکین اپنا گروپ تبدیل کر لیں، تو حکمران اتحاد اپنی پارلیمانی اکثریت کھو سکتا ہے، چونکہ اتحاد ایک مخصوص نشستوں کی تعداد پر انحصار کرتے ہیں۔
 
@@ -784,10 +784,10 @@
 
 | | Deutsch | اردو |
 |---|---|---|
-| ✅ | **Arbeitgeber / Arbeitgeberinnen und Arbeitnehmer / Arbeitnehmerinnen** | **آجر اور ملازمین** |
-| ○ | nur Arbeitnehmer / Arbeitnehmerinnen | صرف ملازمین |
+| ✅ | **Arbeitgeberinnen/Arbeitgeber und Arbeitnehmerinnen/Arbeitnehmer** | **آجر اور ملازمین** |
+| ○ | nur Arbeitnehmerinnen/Arbeitnehmer | صرف ملازمین |
 | ○ | alle Staatsangehörigen | تمام شہری |
-| ○ | nur Arbeitgeber / Arbeitgeberinnen | صرف آجر |
+| ○ | nur Arbeitgeberinnen/Arbeitgeber | صرف آجر |
 
 > **📝 وضاحت:** سماجی بیمہ کی ادائیگیاں آجر اور ملازمین کے درمیان تقسیم ہوتی ہیں، ہر ایک تقریباً نصف ادا کرتا ہے۔
 
@@ -800,8 +800,8 @@
 
 | | Deutsch | اردو |
 |---|---|---|
-| ○ | die gesetzliche Rentenversicherung | قانونی پنشن بیمہ |
 | ✅ | **die Lebensversicherung** | **لائف انشورنس** |
+| ○ | die gesetzliche Rentenversicherung | قانونی پنشن بیمہ |
 | ○ | die Arbeitslosenversicherung | بے روزگاری بیمہ |
 | ○ | die Pflegeversicherung | طویل مدتی نگہداشت بیمہ |
 

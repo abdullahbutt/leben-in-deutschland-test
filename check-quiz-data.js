@@ -6,8 +6,9 @@
  * (or wire it into build.js / CI) to catch silent data corruption before
  * it ships — e.g. a generator falling back to synthetic placeholders,
  * a translation field going missing, an image path pointing at a file
- * that was never committed, or the total question count drifting from
- * the official 460 (300 general + 16 states x 10).
+ * that was never committed, German wording that no longer matches the
+ * official catalogue (sources/official-catalog.json), or the total question
+ * count drifting from the official 460 (300 general + 16 states x 10).
  *
  * Exit code 0 = all checks passed. Exit code 1 = at least one failure,
  * with every failure printed (not just the first) so you can fix them
@@ -27,8 +28,11 @@ const IMAGES_DIR = path.join(path.dirname(QUIZ_DATA_PATH), 'images');
 const EXPECTED_GENERAL_COUNT = 300;
 const EXPECTED_STATE_COUNT = 16;
 const EXPECTED_QUESTIONS_PER_STATE = 10;
-const LANG_FIELDS = ['de', 'en', 'ur', 'ar']; // add 'tr', 'ru' etc. here as they're added to the schema
-const REQUIRED_QUESTION_FIELDS = ['id', 'options', 'correct', 'exp_en', 'exp_ur', 'exp_ar'];
+const LANG_FIELDS = Object.values(require('./languages.js').LANGS).filter(L => L.enabled).map(L => L.code);
+const EXP_FIELDS = LANG_FIELDS.map(L => 'exp_' + L);
+const REQUIRED_QUESTION_FIELDS = ['id', 'options', 'correct', ...EXP_FIELDS];
+// German wording and option order of the official BAMF catalogue (update it with every new edition)
+const CATALOG = require('./sources/official-catalog.json');
 
 let errors = [];
 let warnings = [];
@@ -38,6 +42,37 @@ function fail(msg) {
 }
 function warn(msg) {
   warnings.push(msg);
+}
+
+// The explanation is hardly longer than the answer it contains
+function isPlaceholder(q, field) {
+  const answer = q.options && q.options[q.correct] && q.options[q.correct][field.slice(4)];
+  return !!answer && q[field].includes(answer) && q[field].length - answer.length < 28;
+}
+
+// Decades ("40er Jahre" / "1940s") and clock times ("22 Uhr" / "10 PM") are written differently per language
+const OTHER_NUMBER_FORMAT = [183, 266];
+
+// A year or amount in the German text must be the same in every translation of an option.
+function checkNumbers(q, context) {
+  if (OTHER_NUMBER_FORMAT.includes(q.id)) return;
+  const latin = s => String(s)
+    .replace(/[\u0660-\u0669]/g, d => d.charCodeAt(0) - 0x660)
+    .replace(/[\u06F0-\u06F9]/g, d => d.charCodeAt(0) - 0x6F0);
+  const numbers = s => (latin(s).match(/\d{2,}/g) || []).sort().join(' ');
+  for (const L of LANG_FIELDS) {
+    (q.options || []).forEach((o, i) => {
+      if (numbers(o.de) !== numbers(o[L])) fail(`${context}: option[${i}] numbers differ, de "${o.de}" / ${L} "${o[L]}"`);
+    });
+  }
+}
+
+function checkOfficial(q, official, context) {
+  if (!official) { fail(`${context}: not in sources/official-catalog.json`); return; }
+  if (q.de !== official.de) fail(`${context}: German question differs from the catalogue: "${official.de}"`);
+  official.options.forEach((text, i) => {
+    if (!q.options[i] || q.options[i].de !== text) fail(`${context}: option[${i}] differs from the catalogue: "${text}"`);
+  });
 }
 
 function checkQuestion(q, context) {
@@ -80,11 +115,17 @@ function checkQuestion(q, context) {
 
   // Explanations non-empty (already covered by REQUIRED_QUESTION_FIELDS presence,
   // but double-check they're not just whitespace)
-  for (const field of ['exp_en', 'exp_ur', 'exp_ar']) {
-    if (typeof q[field] === 'string' && q[field].trim() === '') {
-      fail(`${context}: "${field}" is present but empty`);
-    }
+  for (const field of EXP_FIELDS) {
+    if (typeof q[field] !== 'string') continue;
+    if (q[field].trim() === '') fail(`${context}: "${field}" is present but empty`);
+    // "The correct answer is X" explains nothing (state questions such as the flag colours can be that short)
+    else if (typeof q.id === 'number' && isPlaceholder(q, field)) fail(`${context}: "${field}" only repeats the answer`);
   }
+  for (const field of LANG_FIELDS) {
+    const texts = (q.options || []).map(o => String(o[field]).trim().toLowerCase());
+    if (new Set(texts).size !== texts.length) fail(`${context}: two options read the same in "${field}"`);
+  }
+  checkNumbers(q, context);
 
   // Image path, if present, must point at a file that actually exists on disk
   if (q.image) {
@@ -136,6 +177,7 @@ function main() {
       if (seenIds.has(q.id)) fail(`Duplicate general question id ${q.id}`);
       seenIds.add(q.id);
       checkQuestion(q, `general[${i}]`);
+      checkOfficial(q, CATALOG.general[i], `general[${i}]`);
     }
   }
 
@@ -161,9 +203,10 @@ function main() {
       // question sets with no real per-state detail)
       s.questions.forEach((q, i) => {
         checkQuestion(q, `states.${slug}[${i}] (id=${q.id})`);
+        checkOfficial(q, (CATALOG.states[slug] || {})[String(q.id).split('-').pop()], `states.${slug} (id=${q.id})`);
       });
       // Name fields for every language must exist too
-      for (const field of ['name_de', 'name_en', 'name_ur', 'name_ar']) {
+      for (const field of LANG_FIELDS.map(L => 'name_' + L)) {
         if (!s[field] || typeof s[field] !== 'string' || s[field].trim() === '') {
           fail(`states.${slug}: missing/empty "${field}"`);
         }

@@ -7,8 +7,8 @@
 
 ### Question 251
 
-**🇩🇪** Wenn ein Mann in Deutschland sein Kind schlägt, …
-**🇵🇰** اگر جرمنی میں کوئی شخص اپنے بچے کو مارے تو …
+**🇩🇪** Wenn man in Deutschland ein Kind schlägt, …
+**🇵🇰** اگر جرمنی میں کوئی کسی بچے کو مارے تو …
 
 | | Deutsch | اردو |
 |---|---|---|
@@ -23,13 +23,13 @@
 
 ### Question 252
 
-**🇩🇪** In Deutschland gilt: In einer Ehe …
-**🇵🇰** جرمنی میں: شادی میں …
+**🇩🇪** In Deutschland …
+**🇵🇰** جرمنی میں …
 
 | | Deutsch | اردو |
 |---|---|---|
-| ✅ | **darf man zur gleichen Zeit nur mit einem Partner / einer Partnerin verheiratet sein.** | **ایک وقت میں صرف ایک شریکِ حیات سے شادی کی جا سکتی ہے۔** |
-| ○ | kann man mehrere Ehepartner / innen gleichzeitig haben. | ایک وقت میں کئی شریکِ حیات رکھے جا سکتے ہیں۔ |
+| ✅ | **darf man zur gleichen Zeit nur mit einer Partnerin/einem Partner verheiratet sein.** | **ایک وقت میں صرف ایک شریکِ حیات سے شادی کی جا سکتی ہے۔** |
+| ○ | kann man mehrere Ehepartnerinnen/Ehepartner gleichzeitig haben. | ایک وقت میں کئی شریکِ حیات رکھے جا سکتے ہیں۔ |
 | ○ | darf man nicht wieder heiraten, wenn man einmal verheiratet war. | ایک بار شادی کر لینے کے بعد دوبارہ شادی نہیں کی جا سکتی۔ |
 | ○ | darf eine Frau nicht wieder heiraten, wenn ihr Mann gestorben ist. | شوہر کی وفات کے بعد عورت دوبارہ شادی نہیں کر سکتی۔ |
 
@@ -55,8 +55,8 @@
 
 ### Question 254
 
-**🇩🇪** Was bedeutet, dass man in Deutschland nach einem Jahr Trennung geschieden werden kann?
-**🇵🇰** جرمنی میں ایک سال کی علیحدگی کے بعد طلاق ہو سکنے کا کیا مطلب ہے؟
+**🇩🇪** In Deutschland dürfen Ehepaare sich scheiden lassen. Meistens müssen sie dazu das „Trennungsjahr“ einhalten. Was bedeutet das?
+**🇵🇰** جرمنی میں شادی شدہ جوڑے طلاق لے سکتے ہیں۔ اس کے لیے اکثر انہیں "علیحدگی کا سال" (Trennungsjahr) پورا کرنا ہوتا ہے۔ اس کا کیا مطلب ہے؟
 
 | | Deutsch | اردو |
 |---|---|---|
@@ -71,24 +71,24 @@
 
 ### Question 255
 
-**🇩🇪** Welche Behörde ist zuständig, wenn Kinder in Deutschland misshandelt werden?
-**🇵🇰** جرمنی میں بچوں کے ساتھ بدسلوکی کی صورت میں کون سا ادارہ ذمہ دار ہے؟
+**🇩🇪** Bei Erziehungsproblemen können Eltern in Deutschland Hilfe erhalten vom …
+**🇵🇰** بچوں کی پرورش میں مشکلات کی صورت میں جرمنی میں والدین کو کہاں سے مدد مل سکتی ہے؟
 
 | | Deutsch | اردو |
 |---|---|---|
-| ○ | Ordnungsamt. | نظم و ضبط کا دفتر۔ |
-| ○ | Schulamt. | اسکول اتھارٹی۔ |
-| ✅ | **Jugendamt.** | **یوتھ ویلفیئر آفس۔** |
-| ○ | Gesundheitsamt. | صحت کا دفتر۔ |
+| ○ | Ordnungsamt. | نظم و ضبط کے دفتر (Ordnungsamt) سے۔ |
+| ○ | Schulamt. | اسکول اتھارٹی (Schulamt) سے۔ |
+| ✅ | **Jugendamt.** | **یوتھ ویلفیئر آفس (Jugendamt) سے۔** |
+| ○ | Gesundheitsamt. | صحت کے دفتر (Gesundheitsamt) سے۔ |
 
-> **📝 وضاحت:** یوتھ ویلفیئر آفس (Jugendamt) بچوں کو بدسلوکی اور نظراندازی سے تحفظ فراہم کرنے کا ذمہ دار ہے۔
+> **📝 وضاحت:** یوتھ ویلفیئر آفس (Jugendamt) والدین کو مفت مشورہ دیتا ہے اور مدد کا انتظام کرتا ہے، مثلاً تربیتی مشاورت یا خاندانی معاونت۔ اس کا پہلا کام مدد کرنا ہے۔ Schulamt اسکولوں کے معاملات اور Gesundheitsamt صحت کے معاملات دیکھتا ہے۔
 
 ---
 
 ### Question 256
 
-**🇩🇪** Was braucht man in Deutschland, um eine Gaststätte zu eröffnen?
-**🇵🇰** جرمنی میں ریستوران کھولنے کے لیے کیا درکار ہوتا ہے؟
+**🇩🇪** Ein Ehepaar möchte in Deutschland ein Restaurant eröffnen. Was braucht es dazu unbedingt?
+**🇵🇰** ایک شادی شدہ جوڑا جرمنی میں ریستوران کھولنا چاہتا ہے۔ اس کے لیے انہیں لازمی طور پر کیا چاہیے؟
 
 | | Deutsch | اردو |
 |---|---|---|
@@ -103,8 +103,8 @@
 
 ### Question 257
 
-**🇩🇪** Wo kann man in Deutschland das Abitur nachholen?
-**🇵🇰** جرمنی میں بعد میں ابیتور کہاں مکمل کیا جا سکتا ہے؟
+**🇩🇪** Eine erwachsene Frau möchte in Deutschland das Abitur nachholen. Das kann sie an …
+**🇵🇰** ایک بالغ عورت جرمنی میں بعد میں ابیتور (Abitur) مکمل کرنا چاہتی ہے۔ وہ یہ کہاں کر سکتی ہے؟
 
 | | Deutsch | اردو |
 |---|---|---|
@@ -119,8 +119,8 @@
 
 ### Question 258
 
-**🇩🇪** Was kann das Jugendamt in Deutschland tun, wenn Eltern ihr Kind vernachlässigen?
-**🇵🇰** اگر والدین اپنے بچے کو نظرانداز کریں تو جرمنی میں یوتھ ویلفیئر آفس کیا کر سکتا ہے؟
+**🇩🇪** Was darf das Jugendamt in Deutschland?
+**🇵🇰** جرمنی میں یوتھ ویلفیئر آفس (Jugendamt) کو کیا کرنے کی اجازت ہے؟
 
 | | Deutsch | اردو |
 |---|---|---|
@@ -151,15 +151,15 @@
 
 ### Question 260
 
-**🇩🇪** Was ist Schulpflicht in Deutschland?
-**🇵🇰** جرمنی میں لازمی تعلیم کیا ہے؟
+**🇩🇪** In Deutschland hat ein Kind in der Schule …
+**🇵🇰** جرمنی میں اسکول میں بچے کے لیے کیا لاگو ہوتا ہے؟
 
 | | Deutsch | اردو |
 |---|---|---|
 | ○ | Recht auf unbegrenzte Freizeit. | لامحدود فارغ وقت کا حق۔ |
 | ○ | Wahlfreiheit für alle Fächer. | تمام مضامین میں انتخاب کی آزادی۔ |
-| ○ | Anspruch auf Schulgeld. | اسکول فیس کا استحقاق۔ |
-| ✅ | **Anwesenheitspflicht.** | **حاضری لازمی ہونا۔** |
+| ○ | Anspruch auf Schulgeld. | اسکول کی رقم کا حق۔ |
+| ✅ | **Anwesenheitspflicht.** | **حاضری کی لازمی پابندی۔** |
 
 > **📝 وضاحت:** شول پفلِخٹ (لازمی تعلیم) کا مطلب لازمی حاضری ہے — فارغ وقت کا حق، مضامین کا انتخاب، یا فیس کا استحقاق نہیں۔
 
@@ -167,24 +167,24 @@
 
 ### Question 261
 
-**🇩🇪** Wo kann man in Deutschland das Abitur nachholen, wenn man schon eine Ausbildung gemacht hat?
-**🇵🇰** پیشہ ورانہ تربیت مکمل کرنے کے بعد ابیتور کہاں مکمل کیا جا سکتا ہے؟
+**🇩🇪** Ein Mann möchte mit 30 Jahren in Deutschland sein Abitur nachholen. Wo kann er das tun? An …
+**🇵🇰** ایک آدمی 30 سال کی عمر میں جرمنی میں اپنا ابیتور (Abitur) مکمل کرنا چاہتا ہے۔ وہ یہ کہاں کر سکتا ہے؟
 
 | | Deutsch | اردو |
 |---|---|---|
-| ○ | einer Hochschule | یونیورسٹی میں |
-| ✅ | **einem Abendgymnasium** | **شام کے ہائی اسکول میں** |
-| ○ | einer Hauptschule | ہاؤپٹ شُولے میں |
-| ○ | einer Privatuniversität | نجی یونیورسٹی میں |
+| ○ | einer Hochschule. | یونیورسٹی میں |
+| ✅ | **einem Abendgymnasium.** | **شام کے ہائی اسکول میں** |
+| ○ | einer Hauptschule. | ہاؤپٹ شُولے میں |
+| ○ | einer Privatuniversität. | نجی یونیورسٹی میں |
 
-> **📝 وضاحت:** جیسا کہ سوال 257 میں بتایا گیا، ایوینٹ جمنازیم کام کرنے والے بالغوں کو، بشمول پیشہ ورانہ تربیت رکھنے والوں کو، ابیتور حاصل کرنے کی سہولت دیتا ہے۔
+> **📝 وضاحت:** ایوینٹ جمنازیم کام کرنے والے بالغوں کو، بشمول پیشہ ورانہ تربیت رکھنے والوں کو، ابیتور حاصل کرنے کی سہولت دیتا ہے۔
 
 ---
 
 ### Question 262
 
-**🇩🇪** Was bedeutet das Diskriminierungsverbot in Deutschland?
-**🇵🇰** جرمنی میں امتیازی سلوک کی ممانعت کا کیا مطلب ہے؟
+**🇩🇪** Was bedeutet in Deutschland der Grundsatz der Gleichbehandlung?
+**🇵🇰** جرمنی میں مساوی سلوک کے اصول کا کیا مطلب ہے؟
 
 | | Deutsch | اردو |
 |---|---|---|
@@ -215,8 +215,8 @@
 
 ### Question 264
 
-**🇩🇪** An welchem Tag feiern viele Menschen in Deutschland Karneval / Fasching mit Kostümen?
-**🇵🇰** جرمنی میں بہت سے لوگ کارنیوال/فاشنگ کو ملبوسات کے ساتھ کس دن مناتے ہیں؟
+**🇩🇪** Zu welchem Fest tragen Menschen in Deutschland bunte Kostüme und Masken?
+**🇵🇰** جرمنی میں لوگ کس تہوار پر رنگ برنگے ملبوسات اور ماسک پہنتے ہیں؟
 
 | | Deutsch | اردو |
 |---|---|---|
@@ -231,31 +231,31 @@
 
 ### Question 265
 
-**🇩🇪** Wo meldet man ein neugeborenes Kind in Deutschland an?
-**🇵🇰** جرمنی میں نومولود بچے کی رجسٹریشن کہاں کرائی جاتی ہے؟
+**🇩🇪** Wohin muss man in Deutschland zuerst gehen, wenn man heiraten möchte?
+**🇵🇰** جرمنی میں شادی کرنے کے لیے سب سے پہلے کہاں جانا پڑتا ہے؟
 
 | | Deutsch | اردو |
 |---|---|---|
-| ○ | zum Einwohnermeldeamt | رہائشیوں کے رجسٹریشن دفتر میں |
-| ○ | zum Ordnungsamt | نظم و ضبط کے دفتر میں |
-| ○ | zur Agentur für Arbeit | روزگار ایجنسی میں |
-| ✅ | **zum Standesamt** | **سول رجسٹری آفس میں** |
+| ○ | zum Einwohnermeldeamt | رہائشیوں کے رجسٹریشن دفتر |
+| ○ | zum Ordnungsamt | نظم و ضبط کے دفتر |
+| ○ | zur Agentur für Arbeit | روزگار ایجنسی |
+| ✅ | **zum Standesamt** | **سول رجسٹری آفس (Standesamt)** |
 
-> **📝 وضاحت:** نومولود بچے کی پیدائش سول رجسٹری آفس (Standesamt) میں رجسٹر ہوتی ہے، وہی دفتر جو شادیوں کے معاملات دیکھتا ہے۔
+> **📝 وضاحت:** قانونی طور پر صرف وہی شادی درست ہے جو سول رجسٹری آفس (Standesamt) میں ہو۔ وہیں شادی کا اندراج ہوتا ہے اور معلوم ہوتا ہے کہ کون سے کاغذات درکار ہیں۔ مذہبی تقریب اختیاری ہے اور بعد میں ہو سکتی ہے۔
 
 ---
 
 ### Question 266
 
-**🇩🇪** Ab wann herrscht in Deutschland normalerweise Nachtruhe?
-**🇵🇰** جرمنی میں عام طور پر رات کی خاموشی کب سے شروع ہوتی ہے؟
+**🇩🇪** Wann beginnt die gesetzliche Nachtruhe in Deutschland?
+**🇵🇰** جرمنی میں رات کی قانونی خاموشی کا وقت کب شروع ہوتا ہے؟
 
 | | Deutsch | اردو |
 |---|---|---|
 | ○ | wenn die Sonne untergeht | جب سورج غروب ہو |
-| ✅ | **um 22 Uhr** | **رات 10 بجے** |
 | ○ | wenn die Nachbarn schlafen gehen | جب پڑوسی سونے جائیں |
 | ○ | um 0 Uhr, Mitternacht | آدھی رات کو |
+| ✅ | **um 22 Uhr** | **رات 10 بجے** |
 
 > **📝 وضاحت:** جرمنی میں رات کی خاموشی (Nachtruhe) عام طور پر رات 10 بجے شروع ہوتی ہے، جو مقامی شور کے ضوابط کا ایک عام معیار ہے۔
 
@@ -263,8 +263,8 @@
 
 ### Question 267
 
-**🇩🇪** Die 19-jährige Tochter möchte von zu Hause ausziehen, die Eltern sind dagegen. Was gilt?
-**🇵🇰** 19 سالہ بیٹی گھر سے نکلنا چاہتی ہے، والدین اس کے خلاف ہیں۔ کیا لاگو ہوتا ہے؟
+**🇩🇪** Eine junge Frau in Deutschland, 22 Jahre alt, lebt mit ihrem Freund zusammen. Die Eltern der Frau finden das nicht gut, weil ihnen der Freund nicht gefällt. Was können die Eltern tun?
+**🇵🇰** جرمنی میں 22 سال کی ایک نوجوان عورت اپنے دوست کے ساتھ رہتی ہے۔ عورت کے والدین کو یہ اچھا نہیں لگتا کیونکہ انہیں اس کا دوست پسند نہیں۔ والدین کیا کر سکتے ہیں؟
 
 | | Deutsch | اردو |
 |---|---|---|
@@ -273,21 +273,21 @@
 | ○ | Sie können zur Polizei gehen und die Tochter anzeigen. | وہ پولیس جا کر بیٹی کی رپورٹ درج کرا سکتے ہیں۔ |
 | ○ | Sie suchen einen anderen Mann für die Tochter. | وہ بیٹی کے لیے کوئی دوسرا آدمی تلاش کرتے ہیں۔ |
 
-> **📝 وضاحت:** 19 سال کی عمر میں وہ قانونی طور پر بالغ ہے اور اپنے فیصلے خود کرنے کی آزاد ہے، بشمول کہاں رہنا ہے — والدین قانونی طور پر اسے رہنے پر مجبور نہیں کر سکتے۔
+> **📝 وضاحت:** 18 سال کی عمر میں انسان بالغ ہوتا ہے اور خود فیصلہ کرتا ہے کہ کہاں اور کس کے ساتھ رہے۔ بیٹی 22 سال کی ہے، اس لیے والدین اسے منع نہیں کر سکتے۔ وہ اپنی رائے دے سکتے ہیں، مگر اس کے فیصلے کا احترام کرنا ہوگا۔
 
 ---
 
 ### Question 268
 
-**🇩🇪** Eine Frau möchte in Deutschland den Führerschein machen, kann aber kein Deutsch. Was gilt?
-**🇵🇰** ایک عورت جرمنی میں ڈرائیونگ لائسنس بنوانا چاہتی ہے لیکن جرمن نہیں جانتی۔ کیا لاگو ہوتا ہے؟
+**🇩🇪** Eine junge Frau will den Führerschein machen. Sie hat Angst vor der Prüfung, weil ihre Muttersprache nicht Deutsch ist. Was ist richtig?
+**🇵🇰** ایک نوجوان عورت ڈرائیونگ لائسنس بنوانا چاہتی ہے۔ وہ امتحان سے ڈرتی ہے کیونکہ اس کی مادری زبان جرمن نہیں ہے۔ کیا درست ہے؟
 
 | | Deutsch | اردو |
 |---|---|---|
 | ○ | Sie muss mindestens zehn Jahre in Deutschland leben, bevor sie den Führerschein machen kann. | لائسنس بنوانے سے پہلے اسے کم از کم دس سال جرمنی میں رہنا ہوگا۔ |
-| ✅ | **Sie kann die Theorie-Prüfung vielleicht in ihrer Muttersprache machen. Es gibt mehr als zehn Sprachen zur Auswahl.** | **وہ شاید اپنی مادری زبان میں تھیوری امتحان دے سکتی ہے۔ دس سے زیادہ زبانیں دستیاب ہیں۔** |
 | ○ | Wenn sie kein Deutsch kann, darf sie keinen Führerschein haben. | اگر وہ جرمن نہیں جانتی تو اسے لائسنس نہیں مل سکتا۔ |
 | ○ | Sie muss den Führerschein in dem Land machen, in dem man ihre Sprache spricht. | اسے لائسنس اس ملک میں بنوانا ہوگا جہاں اس کی زبان بولی جاتی ہو۔ |
+| ✅ | **Sie kann die Theorie-Prüfung vielleicht in ihrer Muttersprache machen. Es gibt mehr als zehn Sprachen zur Auswahl.** | **وہ شاید اپنی مادری زبان میں تھیوری امتحان دے سکتی ہے۔ دس سے زیادہ زبانیں دستیاب ہیں۔** |
 
 > **📝 وضاحت:** جرمنی کا ڈرائیونگ تھیوری امتحان کئی زبانوں (دس سے زیادہ) میں دستیاب ہے، جو غیر جرمن بولنے والوں کو ان کی مادری زبان میں امتحان دینے کی اجازت دیتا ہے۔
 
@@ -301,8 +301,8 @@
 | | Deutsch | اردو |
 |---|---|---|
 | ○ | monatliches Taschengeld. | ماہانہ جیب خرچ۔ |
-| ✅ | **einen Kindergartenplatz.** | **کنڈرگارٹن میں جگہ۔** |
 | ○ | einen Platz in einem Sportverein. | کھیلوں کے کلب میں جگہ۔ |
+| ✅ | **einen Kindergartenplatz.** | **کنڈرگارٹن میں جگہ۔** |
 | ○ | einen Ferienpass. | تعطیلات کا پاس۔ |
 
 > **📝 وضاحت:** جرمنی میں بچوں کو تین سال کی عمر سے اسکول شروع ہونے تک کنڈرگارٹن میں جگہ کا قانونی حق حاصل ہے۔
@@ -311,15 +311,15 @@
 
 ### Question 270
 
-**🇩🇪** Wofür gibt es in Deutschland die Volkshochschule (VHS)?
-**🇵🇰** جرمنی میں فولکس ہوخ شُولے (VHS) کس مقصد کے لیے ہے؟
+**🇩🇪** Die Volkshochschule in Deutschland ist eine Einrichtung …
+**🇵🇰** جرمنی میں فولکس ہوخ شُولے (Volkshochschule) ایک ایسا ادارہ ہے جو …
 
 | | Deutsch | اردو |
 |---|---|---|
-| ○ | für den Religionsunterricht. | مذہبی تعلیم کے لیے۔ |
-| ○ | nur für Jugendliche. | صرف نوجوانوں کے لیے۔ |
-| ✅ | **zur Weiterbildung.** | **مزید تعلیم کے لیے۔** |
-| ○ | nur für Rentner und Rentnerinnen. | صرف پنشنرز کے لیے۔ |
+| ○ | für den Religionsunterricht. | مذہبی تعلیم کے لیے ہے۔ |
+| ○ | nur für Jugendliche. | صرف نوجوانوں کے لیے ہے۔ |
+| ✅ | **zur Weiterbildung.** | **مزید تعلیم کے لیے ہے۔** |
+| ○ | nur für Rentnerinnen und Rentner. | صرف پنشنرز کے لیے ہے۔ |
 
 > **📝 وضاحت:** فولکس ہوخ شُولے (VHS) بالغوں کے لیے سستے مزید تعلیم کے کورسز پیش کرتی ہے — زبانیں، انضمام کے کورسز، شوق — جو تمام عمروں کے لیے کھلے ہیں۔
 
@@ -350,7 +350,7 @@
 |---|---|---|
 | ○ | Mann und Frau sind geschieden und leben mit neuen Partnern zusammen. | مرد اور عورت طلاق یافتہ ہیں اور نئے شریکِ حیات کے ساتھ رہتے ہیں۔ |
 | ○ | Zwei Frauen leben zusammen. | دو عورتیں اکٹھی رہتی ہیں۔ |
-| ○ | Ein allein erziehender Vater lebt mit seinen zwei Kindern zusammen. | ایک اکیلا والد اپنے دو بچوں کے ساتھ رہتا ہے۔ |
+| ○ | Ein alleinerziehender Vater lebt mit seinen zwei Kindern zusammen. | ایک اکیلا والد اپنے دو بچوں کے ساتھ رہتا ہے۔ |
 | ✅ | **Ein Mann ist mit zwei Frauen zur selben Zeit verheiratet.** | **ایک مرد بیک وقت دو عورتوں سے شادی شدہ ہے۔** |
 
 > **📝 وضاحت:** جرمنی میں یک زوجگی رائج ہے — بیک وقت دو افراد سے شادی (تعدد ازواج) قانونی طور پر جائز نہیں، جبکہ دیگر مذکور طرزِ زندگی سب قانونی ہیں۔
@@ -364,18 +364,18 @@
 
 | | Deutsch | اردو |
 |---|---|---|
-| ○ | dem Arzt / der Ärztin. | ڈاکٹر کے پاس۔ |
-| ○ | dem Gesundheitsamt. | صحت کے دفتر۔ |
-| ○ | dem Einwohnermeldeamt. | رہائشیوں کے رجسٹریشن دفتر۔ |
-| ✅ | **dem Jugendamt.** | **یوتھ ویلفیئر آفس۔** |
+| ○ | zur Ärztin/zum Arzt. | ڈاکٹر کے پاس۔ |
+| ○ | zum Gesundheitsamt. | صحت کے دفتر میں۔ |
+| ○ | zum Einwohnermeldeamt. | رہائشیوں کے رجسٹریشن دفتر میں۔ |
+| ✅ | **zum Jugendamt.** | **یوتھ ویلفیئر آفس میں۔** |
 
 > **📝 وضاحت:** پرورش یا بچوں کی تربیت کے مسائل کے لیے، یوتھ ویلفیئر آفس (Jugendamt) جرمنی میں ذمہ دار ادارہ ہے — ڈاکٹر، صحت کے دفتر، یا رہائشیوں کے دفتر کی بجائے۔
 
 
 ### Question 274
 
-**🇩🇪** Was schützt in Deutschland das „Briefgeheimnis"?
-**🇵🇰** جرمنی میں "خط و کتابت کی رازداری" کس چیز کا تحفظ کرتی ہے؟
+**🇩🇪** Sie haben in Deutschland absichtlich einen Brief geöffnet, der an eine andere Person adressiert ist. Was haben Sie nicht beachtet?
+**🇵🇰** آپ نے جرمنی میں جان بوجھ کر ایسا خط کھولا جو کسی اور کے نام تھا۔ آپ نے کس چیز کا خیال نہیں رکھا؟
 
 | | Deutsch | اردو |
 |---|---|---|
@@ -396,9 +396,9 @@
 | | Deutsch | اردو |
 |---|---|---|
 | ○ | die Einwilligung der Eltern | والدین کی رضامندی |
-| ○ | ein Attest eines Arztes / einer Ärztin | ڈاکٹر کا سرٹیفکیٹ |
+| ○ | ein Attest einer Ärztin/eines Arztes | ڈاکٹر کا سرٹیفکیٹ |
 | ○ | die Einwilligung der Kinder | بچوں کی رضامندی |
-| ✅ | **die Unterstützung eines Anwalts / einer Anwältin** | **وکیل کی معاونت** |
+| ✅ | **die Unterstützung einer Anwältin/eines Anwalts** | **وکیل کی معاونت** |
 
 > **📝 وضاحت:** جرمنی میں طلاق کے لیے وکیل درکار ہے، کیونکہ صرف وکیل ہی خاندانی عدالت میں طلاق کی درخواست دائر کر سکتا ہے۔
 
@@ -406,15 +406,15 @@
 
 ### Question 276
 
-**🇩🇪** Was können Sie tun, wenn Sie in Deutschland von einer Behörde ungerecht behandelt werden?
-**🇵🇰** اگر جرمنی میں کسی ادارے کی طرف سے آپ کے ساتھ ناانصافی ہو تو آپ کیا کر سکتے ہیں؟
+**🇩🇪** Was sollten Sie tun, wenn Sie von Ihrer Ansprechpartnerin/Ihrem Ansprechpartner in einer deutschen Behörde schlecht behandelt werden?
+**🇵🇰** اگر کسی جرمن سرکاری دفتر میں آپ سے متعلقہ اہلکار برا سلوک کرے تو آپ کو کیا کرنا چاہیے؟
 
 | | Deutsch | اردو |
 |---|---|---|
 | ○ | Ich kann nichts tun. | میں کچھ نہیں کر سکتا۔ |
 | ○ | Ich muss mir diese Behandlung gefallen lassen. | مجھے یہ سلوک برداشت کرنا ہوگا۔ |
 | ○ | Ich drohe der Person. | میں اس شخص کو دھمکی دیتا ہوں۔ |
-| ✅ | **Ich kann mich beim Behördenleiter / bei der Behördenleiterin beschweren.** | **میں ادارے کے سربراہ سے شکایت کر سکتا ہوں۔** |
+| ✅ | **Ich kann mich bei der Behördenleiterin/beim Behördenleiter beschweren.** | **میں ادارے کے سربراہ سے شکایت کر سکتا ہوں۔** |
 
 > **📝 وضاحت:** مناسب طریقہ یہ ہے کہ متعلقہ ادارے کے سربراہ کے پاس باضابطہ شکایت درج کرائی جائے — دھمکی دینا یا محض ناانصافی کو برداشت کرنا نہیں۔
 
@@ -454,14 +454,14 @@
 
 ### Question 279
 
-**🇩🇪** In den meisten Mietshäusern in Deutschland gibt es eine „Hausordnung". Was steht in einer solchen „Hausordnung"? Sie nennt …
+**🇩🇪** In den meisten Mietshäusern in Deutschland gibt es eine „Hausordnung“. Was steht in einer solchen „Hausordnung“? Sie nennt …
 **🇵🇰** جرمنی میں زیادہ تر کرایہ کی عمارتوں میں "Hausordnung" (گھر کے قوانین) ہوتے ہیں۔ ایسی "Hausordnung" میں کیا ہوتا ہے؟ اس میں درج ہیں …
 
 | | Deutsch | اردو |
 |---|---|---|
 | ○ | Regeln für die Benutzung öffentlicher Verkehrsmittel. | عوامی ٹرانسپورٹ استعمال کرنے کے قوانین۔ |
-| ○ | alle Mieter und Mieterinnen im Haus. | عمارت کے تمام کرایہ داروں کے نام۔ |
-| ✅ | **Regeln, an die sich alle Bewohner und Bewohnerinnen halten müssen.** | **وہ قوانین جن کی تمام رہائشیوں کو پابندی کرنی ہوگی۔** |
+| ○ | alle Mieterinnen und Mieter im Haus. | عمارت کے تمام کرایہ داروں کے نام۔ |
+| ✅ | **Regeln, an die sich alle Bewohnerinnen und Bewohner halten müssen.** | **وہ قوانین جن کی تمام رہائشیوں کو پابندی کرنی ہوگی۔** |
 | ○ | die Adresse des nächsten Ordnungsamtes. | قریبی آرڈر آفس کا پتہ۔ |
 
 > **📝 وضاحت:** Hausordnung کرایہ کی عمارت میں تمام رہائشیوں کے لیے قوانین کا مجموعہ ہے۔ اس میں خاموشی کے اوقات، مشترکہ جگہوں کا استعمال، کچرا ٹھکانے لگانا اور عمومی طرزِ عمل شامل ہے۔ یہ عام طور پر کرایہ نامے سے منسلک ہوتی ہے۔
@@ -502,15 +502,15 @@
 
 ### Question 282
 
-**🇩🇪** Welches Ehrenamt müssen deutsche Staatsbürger / Staatsbürgerinnen übernehmen, wenn sie dazu aufgefordert werden?
+**🇩🇪** Welches Ehrenamt müssen deutsche Staatsbürgerinnen und Staatsbürger übernehmen, wenn sie dazu aufgefordert werden?
 **🇵🇰** جرمن شہریوں کو طلب کیے جانے پر کون سا اعزازی فریضہ ادا کرنا ضروری ہے؟
 
 | | Deutsch | اردو |
 |---|---|---|
-| ○ | Vereinstrainer / Vereinstrainerin | کلب کوچ |
+| ○ | Vereinstrainerin/Vereinstrainer | کلب کوچ |
+| ✅ | **Wahlhelferin/Wahlhelfer** | **انتخابی معاون (پولنگ اسٹیشن ورکر)** |
 | ○ | Bibliotheksaufsicht | لائبریری نگران |
-| ✅ | **Wahlhelfer / Wahlhelferin** | **انتخابی معاون (پولنگ اسٹیشن ورکر)** |
-| ○ | Lehrer / Lehrerin | استاد |
+| ○ | Lehrerin/Lehrer | استاد |
 
 > **📝 وضاحت:** جرمنی میں شہریوں کو قانونی طور پر انتخابی معاون (Wahlhelfer) کے طور پر خدمات انجام دینے کا پابند کیا جا سکتا ہے۔ یہ جمہوری شرکت کا حصہ ہے۔ Wahlhelfer پولنگ اسٹیشن چلانے، ووٹ تقسیم کرنے اور گنتی میں مدد کرتے ہیں۔
 
@@ -534,14 +534,14 @@
 
 ### Question 284
 
-**🇩🇪** Was man für die Arbeit können muss, ändert sich in der Zukunft sehr schnell. Was kann man tun?
+**🇩🇪** Was man für die Arbeit können muss, ändert sich in Zukunft sehr schnell. Was kann man tun?
 **🇵🇰** کام کے لیے جو مہارتیں درکار ہیں وہ مستقبل میں بہت تیزی سے بدل رہی ہیں۔ کیا کیا جا سکتا ہے؟
 
 | | Deutsch | اردو |
 |---|---|---|
 | ○ | Es ist egal, was man lernt. | کوئی فرق نہیں پڑتا کیا سیکھتے ہیں۔ |
-| ○ | Kinder lernen in der Schule alles, was im Beruf wichtig ist. Nach der Schule muss man nicht weiter lernen. | بچے اسکول میں پیشے کی تمام ضروری باتیں سیکھ لیتے ہیں۔ اسکول کے بعد مزید سیکھنے کی ضرورت نہیں۔ |
 | ✅ | **Erwachsene müssen auch nach der Ausbildung immer weiter lernen.** | **بالغوں کو تربیت مکمل ہونے کے بعد بھی مسلسل سیکھتے رہنا چاہیے۔** |
+| ○ | Kinder lernen in der Schule alles, was im Beruf wichtig ist. Nach der Schule muss man nicht weiter lernen. | بچے اسکول میں پیشے کی تمام ضروری باتیں سیکھ لیتے ہیں۔ اسکول کے بعد مزید سیکھنے کی ضرورت نہیں۔ |
 | ○ | Alle müssen früher aufhören zu arbeiten, weil sich alles ändert. | سب کو جلد کام چھوڑنا ہوگا کیونکہ سب کچھ بدل رہا ہے۔ |
 
 > **📝 وضاحت:** تیزی سے بدلتی معیشت میں عمر بھر سیکھنا (lebenslanges Lernen) ضروری ہے۔ جرمنی میں مسلسل تعلیم (Weiterbildung) کی مضبوط روایت ہے۔ بالغوں سے توقع کی جاتی ہے کہ وہ Volkshochschulen جیسے اداروں کے ذریعے اپنی مہارتیں اپ ڈیٹ کریں۔
@@ -555,10 +555,10 @@
 
 | | Deutsch | اردو |
 |---|---|---|
-| ✅ | **Umsatzsteuer** | **سیلز ٹیکس (Umsatzsteuer / VAT)** |
 | ○ | Lohnsteuer | آمدنی ٹیکس (Lohnsteuer) |
 | ○ | Beiträge zur Arbeitslosenversicherung | بے روزگاری انشورنس کا حصہ |
 | ○ | Beiträge zur Renten- und Krankenversicherung | پنشن اور صحت انشورنس کا حصہ |
+| ✅ | **Umsatzsteuer** | **سیلز ٹیکس (Umsatzsteuer / VAT)** |
 
 > **📝 وضاحت:** مستقل ملازم کو Lohnsteuer (آمدنی ٹیکس) اور سماجی انشورنس (صحت، پنشن، دیکھ بھال، بے روزگاری) ادا کرنی ہوتی ہے۔ لیکن Umsatzsteuer (VAT) تنخواہ سے ادا نہیں ہوتی — یہ کاروباری اداروں پر اشیاء اور خدمات پر لاگو ہوتی ہے۔
 
@@ -566,13 +566,13 @@
 
 ### Question 286
 
-**🇩🇪** Welche Organisation in einer Firma hilft den Arbeitnehmern und Arbeitnehmerinnen bei Problemen mit dem Arbeitgeber / der Arbeitgeberin?
+**🇩🇪** Welche Organisation in einer Firma hilft den Arbeitnehmerinnen und Arbeitnehmern bei Problemen mit der Arbeitgeberin/dem Arbeitgeber?
 **🇵🇰** کمپنی میں کون سی تنظیم آجر کے ساتھ مسائل میں ملازمین کی مدد کرتی ہے؟
 
 | | Deutsch | اردو |
 |---|---|---|
 | ✅ | **der Betriebsrat** | **ورکس کونسل (Betriebsrat)** |
-| ○ | der Betriebsprüfer / die Betriebsprüferin | کمپنی آڈیٹر |
+| ○ | die Betriebsprüferin/der Betriebsprüfer | کمپنی آڈیٹر |
 | ○ | die Betriebsgruppe | کمپنی گروپ |
 | ○ | das Betriebsmanagement | کمپنی مینجمنٹ |
 
@@ -582,7 +582,7 @@
 
 ### Question 287
 
-**🇩🇪** Sie möchten bei einer Firma in Deutschland Ihr Arbeitsverhältnis beenden. Was müssen Sie beachten?
+**🇩🇪** Sie möchten bei einer Firma in Deutschland ihr Arbeitsverhältnis beenden. Was müssen Sie beachten?
 **🇵🇰** آپ جرمنی میں کسی کمپنی سے اپنی ملازمت ختم کرنا چاہتے ہیں۔ آپ کو کیا خیال رکھنا ہوگا؟
 
 | | Deutsch | اردو |
@@ -645,13 +645,13 @@
 
 ### Question 291
 
-**🇩🇪** Warum muss man in Deutschland bei der Steuererklärung aufschreiben, ob man zu einer Kirche gehört oder nicht?
-**🇵🇰** جرمنی میں ٹیکس ریٹرن پر یہ کیوں لکھنا ضروری ہے کہ آپ کسی چرچ سے تعلق رکھتے ہیں یا نہیں؟
+**🇩🇪** Warum muss man in Deutschland bei der Steuererklärung aufschreiben, ob man zu einer Kirche gehört oder nicht? Weil …
+**🇵🇰** جرمنی میں ٹیکس ریٹرن پر یہ کیوں لکھنا ضروری ہے کہ آپ کسی چرچ سے تعلق رکھتے ہیں یا نہیں؟ کیونکہ …
 
 | | Deutsch | اردو |
 |---|---|---|
-| ○ | das ist für die Statistik in Deutschland wichtig. | یہ جرمنی میں اعداد و شمار کے لیے اہم ہے۔ |
-| ✅ | **es gibt eine Kirchensteuer, die an die Einkommen- und Lohnsteuer geknüpft ist.** | **چرچ ٹیکس ہے جو انکم اور ویج ٹیکس سے منسلک ہے۔** |
+| ✅ | **es eine Kirchensteuer gibt, die an die Einkommen- und Lohnsteuer geknüpft ist.** | **چرچ ٹیکس ہے جو انکم اور ویج ٹیکس سے منسلک ہے۔** |
+| ○ | das für die Statistik in Deutschland wichtig ist. | یہ جرمنی میں اعداد و شمار کے لیے اہم ہے۔ |
 | ○ | man mehr Steuern zahlen muss, wenn man nicht zu einer Kirche gehört. | اگر آپ کسی چرچ سے تعلق نہیں رکھتے تو زیادہ ٹیکس دینا پڑتا ہے۔ |
 | ○ | die Kirche für die Steuererklärung verantwortlich ist. | چرچ ٹیکس ریٹرن کا ذمہ دار ہے۔ |
 
@@ -661,8 +661,8 @@
 
 ### Question 292
 
-**🇩🇪** Was gilt in Deutschland für die Religionsfreiheit?
-**🇵🇰** جرمنی میں مذہبی آزادی کے حوالے سے کیا اصول لاگو ہوتا ہے؟
+**🇩🇪** Die Menschen in Deutschland leben nach dem Grundsatz der religiösen Toleranz. Was bedeutet das?
+**🇵🇰** جرمنی میں لوگ مذہبی رواداری کے اصول کے مطابق زندگی گزارتے ہیں۔ اس کا کیا مطلب ہے؟
 
 | | Deutsch | اردو |
 |---|---|---|
@@ -677,15 +677,15 @@
 
 ### Question 293
 
-**🇩🇪** Was machen viele Menschen in Deutschland an Ostern?
-**🇵🇰** جرمنی میں بہت سے لوگ ایسٹر پر کیا کرتے ہیں؟
+**🇩🇪** Was ist in Deutschland ein Brauch zu Ostern?
+**🇵🇰** جرمنی میں ایسٹر کا ایک رواج کیا ہے؟
 
 | | Deutsch | اردو |
 |---|---|---|
-| ○ | Kürbisse vor die Tür stellen | دروازے کے سامنے کدو رکھتے ہیں |
-| ○ | einen Tannenbaum schmücken | کرسمس ٹری سجاتے ہیں |
-| ✅ | **Eier bemalen** | **انڈے رنگتے ہیں** |
-| ○ | Raketen in die Luft schießen | فضا میں راکٹ چھوڑتے ہیں |
+| ○ | Kürbisse vor die Tür stellen | دروازے کے سامنے کدو رکھنا |
+| ○ | einen Tannenbaum schmücken | کرسمس ٹری سجانا |
+| ✅ | **Eier bemalen** | **انڈے رنگنا** |
+| ○ | Raketen in die Luft schießen | فضا میں راکٹ چھوڑنا |
 
 > **📝 وضاحت:** ایسٹر کے انڈے رنگنا (Eier bemalen) ایک روایتی جرمن ایسٹر رواج ہے۔
 
@@ -740,7 +740,7 @@
 
 ### Question 297
 
-**🇩🇪** Aus welchem Land sind die meisten Migranten / Migrantinnen nach Deutschland gekommen?
+**🇩🇪** Aus welchem Land sind die meisten Migrantinnen und Migranten nach Deutschland gekommen?
 **🇵🇰** زیادہ تر تارکینِ وطن جرمنی میں کس ملک سے آئے ہیں؟
 
 | | Deutsch | اردو |
@@ -756,7 +756,7 @@
 
 ### Question 298
 
-**🇩🇪** In der DDR lebten vor allem Migranten aus …
+**🇩🇪** In der DDR lebten vor allem Migrantinnen und Migranten aus …
 **🇵🇰** GDR میں تارکینِ وطن بنیادی طور پر کن ممالک سے آتے تھے؟
 
 | | Deutsch | اردو |
@@ -772,15 +772,15 @@
 
 ### Question 299
 
-**🇩🇪** Wie nannte man ausländische Arbeitskräfte, die ab den 1950er/1960er Jahren nach Deutschland kamen, um zeitweise zu arbeiten?
-**🇵🇰** غیر ملکی کارکنوں کو کیا کہا جاتا تھا جو 1950/60 کی دہائی سے جرمنی میں عارضی طور پر کام کرنے آئے؟
+**🇩🇪** Ausländische Arbeitnehmerinnen und Arbeitnehmer, die in den 50er und 60er Jahren von der Bundesrepublik Deutschland angeworben wurden, nannte man …
+**🇵🇰** 1950 اور 1960 کی دہائیوں میں وفاقی جمہوریہ جرمنی نے جن غیر ملکی کارکنوں کو بھرتی کیا، انہیں کیا کہا جاتا تھا؟
 
 | | Deutsch | اردو |
 |---|---|---|
-| ○ | Schwarzarbeiter / innen. | غیر قانونی کارکن۔ |
-| ✅ | **Gastarbeiter / innen.** | **مہمان کارکن۔** |
-| ○ | Zeitarbeiter / innen. | عارضی ایجنسی کارکن۔ |
-| ○ | Schichtarbeiter / innen. | شفٹ کارکن۔ |
+| ○ | Schwarzarbeiterinnen/Schwarzarbeiter. | غیر قانونی کارکن۔ |
+| ✅ | **Gastarbeiterinnen/Gastarbeiter.** | **مہمان کارکن۔** |
+| ○ | Zeitarbeiterinnen/Zeitarbeiter. | عارضی ایجنسی کارکن۔ |
+| ○ | Schichtarbeiterinnen/Schichtarbeiter. | شفٹ کارکن۔ |
 
 > **📝 وضاحت:** "گیسٹ آربائیٹر" (مہمان کارکن) وہ اصطلاح تھی جو 1950/60 کی دہائی سے جرمنی میں عارضی کام کے لیے بھرتی کیے گئے غیر ملکی مزدوروں کے لیے استعمال ہوتی تھی۔
 
@@ -788,8 +788,8 @@
 
 ### Question 300
 
-**🇩🇪** Aus welchem Land kamen die ersten Gastarbeiter / Gastarbeiterinnen nach Deutschland?
-**🇵🇰** پہلے مہمان کارکن جرمنی میں کس ملک سے آئے؟
+**🇩🇪** Aus welchem Land kamen die ersten Gastarbeiterinnen und Gastarbeiter in die Bundesrepublik Deutschland?
+**🇵🇰** وفاقی جمہوریہ جرمنی میں پہلے مہمان کارکن کس ملک سے آئے؟
 
 | | Deutsch | اردو |
 |---|---|---|

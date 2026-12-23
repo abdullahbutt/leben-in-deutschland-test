@@ -29,7 +29,7 @@
 | ○ | Nordfriesland | North Frisia |
 | ○ | Vogtlandkreis | Vogtlandkreis |
 
-> **📝 Explanation:** Ammerland is located in Lower Saxony; the other options are districts in different German states.
+> **📝 Explanation:** Ammerland – Lower Saxony. The others are in different states: Rhein-Sieg-Kreis – North Rhine-Westphalia, North Frisia – Schleswig-Holstein, Vogtlandkreis – Saxony.
 
 ### Question 303 — Landtag Term
 **🇩🇪** Für wie viele Jahre wird der Landtag in Niedersachsen gewählt?
@@ -66,7 +66,7 @@
 | ○ | weiß-blau | white-blue |
 | ✅ | **schwarz-rot-gold** | **black-red-gold** |
 | ○ | schwarz-gelb | black-yellow |
-| ○ | grün-weiß-rot | green-white-red |
+| ○ | blau-weiß-rot | blue-white-red |
 
 > **📝 Explanation:** The state flag of Lower Saxony is black-red-gold.
 
@@ -94,7 +94,7 @@
 | ○ | Wolfsburg. | Wolfsburg. |
 | ○ | Osnabrück. | Osnabrück. |
 
-> **📝 Explanation:** Hanover. is the state capital of Lower Saxony.
+> **📝 Explanation:** Hanover is the state capital of Lower Saxony.
 
 ### Question 308 — Map Location
 **🇩🇪** Welches Bundesland ist Niedersachsen?
@@ -104,12 +104,12 @@
 
 | | Deutsch | English |
 |---|---|---|
-| ✅ | **Bild 1** | **Image 1** |
-| ○ | Bild 2 | Image 2 |
-| ○ | Bild 3 | Image 3 |
-| ○ | Bild 4 | Image 4 |
+| ✅ | **1** | **1** |
+| ○ | 2 | 2 |
+| ○ | 3 | 3 |
+| ○ | 4 | 4 |
 
-> **📝 Explanation:** Lower Saxony lies in northwestern Germany, bordering the Netherlands as well as several other German states.
+> **📝 Explanation:** Lower Saxony lies in the northwest of Germany, on the North Sea, and borders the Netherlands.
 
 ### Question 309 — Head of Government
 **🇩🇪** Wie nennt man die Regierungschefin/den Regierungschef in Niedersachsen?

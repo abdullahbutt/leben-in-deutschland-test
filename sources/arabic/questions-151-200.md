@@ -13,8 +13,8 @@
 | | Deutsch | العربية |
 |---|---|---|
 | ○ | Großbritannien | بريطانيا |
-| ○ | die Bundesrepublik Deutschland | جمهورية ألمانيا الاتحادية |
 | ✅ | **die DDR** | **جمهورية ألمانيا الديمقراطية** |
+| ○ | die Bundesrepublik Deutschland | جمهورية ألمانيا الاتحادية |
 | ○ | die USA | الولايات المتحدة |
 
 > **📝 الشرح:** بنت جمهورية ألمانيا الديمقراطية (ألمانيا الشرقية) جدار برلين عام 1961 لوقف الهجرة الجماعية إلى الغرب.
@@ -119,7 +119,7 @@
 
 ### Question 158
 
-**🇩🇪** Das „Dritte Reich" war eine …
+**🇩🇪** Das „Dritte Reich“ war eine …
 **🇸🇦** "الرايخ الثالث" كان …
 
 | | Deutsch | العربية |
@@ -143,7 +143,7 @@
 | ✅ | **freie Wahlen** | **انتخابات حرة** |
 | ○ | Pressezensur | رقابة صحفية |
 | ○ | willkürliche Verhaftungen | اعتقالات تعسفية |
-| ○ | Verfolgung der Juden | اضطهاد اليهود |
+| ○ | Verfolgung von Juden | اضطهاد اليهود |
 
 > **📝 الشرح:** لم تكن الانتخابات الحرة موجودة في ظل الحكم النازي — بل كانت الرقابة والاعتقالات التعسفية والاضطهاد منتشرة بدلاً من ذلك.
 
@@ -161,7 +161,7 @@
 | ○ | der Vietnamkrieg | حرب فيتنام |
 | ○ | der Golfkrieg | حرب الخليج |
 
-> **📝 الشرح:** استمرت الحرب العالمية الثانية من 1939 إلى 1945.
+> **📝 الشرح:** بدأت الحرب العالمية الثانية في 1 سبتمبر 1939 بالهجوم الألماني على بولندا وانتهت عام 1945، ومات فيها أكثر من 55 مليون إنسان. أما الحرب العالمية الأولى فاستمرت من 1914 إلى 1918.
 
 ---
 
@@ -246,15 +246,15 @@
 
 ### Question 166
 
-**🇩🇪** Bei welchen Demonstrationen in Deutschland riefen die Menschen „Wir sind das Volk"?
+**🇩🇪** Bei welchen Demonstrationen in Deutschland riefen die Menschen „Wir sind das Volk“?
 **🇸🇦** في أي مظاهرات في ألمانيا هتف الناس "نحن الشعب"؟
 
 | | Deutsch | العربية |
 |---|---|---|
-| ✅ | **bei den Montagsdemonstrationen 1989 in der DDR** | **في مظاهرات الاثنين عام 1989 في جمهورية ألمانيا الديمقراطية** |
 | ○ | beim Arbeiteraufstand 1953 in der DDR | في انتفاضة العمال عام 1953 في جمهورية ألمانيا الديمقراطية |
 | ○ | bei den Demonstrationen 1968 in der Bundesrepublik Deutschland | في مظاهرات 1968 في ألمانيا الغربية |
 | ○ | bei den Anti-Atomkraft-Demonstrationen 1985 in der Bundesrepublik Deutschland | في مظاهرات مناهضة الطاقة النووية عام 1985 في ألمانيا الغربية |
+| ✅ | **bei den Montagsdemonstrationen 1989 in der DDR** | **في مظاهرات الاثنين عام 1989 في جمهورية ألمانيا الديمقراطية** |
 
 > **📝 الشرح:** كانت مظاهرات الاثنين عام 1989 في جمهورية ألمانيا الديمقراطية، وخاصة في لايبزيغ، أساسية للثورة السلمية التي أدت إلى سقوط الجدار.
 
@@ -262,7 +262,7 @@
 
 ### Question 167
 
-**🇩🇪** Welche Länder wurden nach dem Zweiten Weltkrieg in Deutschland als „Alliierte Besatzungsmächte" bezeichnet?
+**🇩🇪** Welche Länder wurden nach dem Zweiten Weltkrieg in Deutschland als „Alliierte Besatzungsmächte“ bezeichnet?
 **🇸🇦** أي دول سُميت "قوى الاحتلال الحليفة" في ألمانيا بعد الحرب العالمية الثانية؟
 
 | | Deutsch | العربية |
@@ -278,7 +278,7 @@
 
 ### Question 168
 
-**🇩🇪** Welches Land war keine „Alliierte Besatzungsmacht" in Deutschland?
+**🇩🇪** Welches Land war keine „Alliierte Besatzungsmacht“ in Deutschland?
 **🇸🇦** أي دولة لم تكن "قوة احتلال حليفة" في ألمانيا؟
 
 | | Deutsch | العربية |
@@ -315,9 +315,9 @@
 
 | | Deutsch | العربية |
 |---|---|---|
+| ✅ | **das Verbot von Parteien** | **حظر الأحزاب السياسية** |
 | ○ | das Recht zur freien Entfaltung der Persönlichkeit | الحق في التطور الحر للشخصية |
 | ○ | Pressefreiheit | حرية الصحافة |
-| ✅ | **das Verbot von Parteien** | **حظر الأحزاب السياسية** |
 | ○ | den Schutz der Menschenwürde | حماية الكرامة الإنسانية |
 
 > **📝 الشرح:** حظر النظام النازي جميع الأحزاب السياسية باستثناء الحزب النازي — عكس الحريات الشخصية أو حرية الصحافة أو حماية الكرامة الإنسانية تمامًا.
@@ -347,10 +347,10 @@
 
 | | Deutsch | العربية |
 |---|---|---|
-| ○ | amerikanischen Besatzungszone. | الأمريكية. |
-| ○ | französischen Besatzungszone. | الفرنسية. |
-| ○ | britischen Besatzungszone. | البريطانية. |
-| ✅ | **sowjetischen Besatzungszone.** | **السوفيتية.** |
+| ○ | amerikanischen Besatzungszone | الأمريكية. |
+| ○ | französischen Besatzungszone | الفرنسية. |
+| ○ | britischen Besatzungszone | البريطانية. |
+| ✅ | **sowjetischen Besatzungszone** | **السوفيتية.** |
 
 > **📝 الشرح:** تأسست جمهورية ألمانيا الديمقراطية (ألمانيا الشرقية) في المنطقة السوفيتية عام 1949.
 
@@ -440,13 +440,13 @@
 
 ### Question 178
 
-**🇩🇪** Vom Juni 1948 bis zum Mai 1949 wurden die Bürger und Bürgerinnen von West-Berlin durch eine Luftbrücke versorgt. Welcher Umstand war dafür verantwortlich?
+**🇩🇪** Vom Juni 1948 bis zum Mai 1949 wurden die Bürgerinnen und Bürger von West-Berlin durch eine Luftbrücke versorgt. Welcher Umstand war dafür verantwortlich?
 **🇸🇦** من يونيو 1948 إلى مايو 1949، تم إمداد سكان برلين الغربية عبر جسر جوي. ما السبب وراء ذلك؟
 
 | | Deutsch | العربية |
 |---|---|---|
 | ○ | Für Frankreich war eine Versorgung der West-Berliner Bevölkerung mit dem Flugzeug kostengünstiger. | كان الإمداد بالطائرة أرخص بالنسبة لفرنسا. |
-| ○ | Die amerikanischen Soldaten / Soldatinnen hatten beim Landtransport Angst vor Überfällen. | كان الجنود الأمريكيون يخشون الكمائن أثناء النقل البري. |
+| ○ | Die amerikanischen Soldatinnen und Soldaten hatten beim Landtransport Angst vor Überfällen. | كان الجنود الأمريكيون يخشون الكمائن أثناء النقل البري. |
 | ○ | Für Großbritannien war die Versorgung über die Luftbrücke schneller. | كان الجسر الجوي أسرع بالنسبة لبريطانيا. |
 | ✅ | **Die Sowjetunion unterbrach den gesamten Verkehr auf dem Landwege.** | **قطع الاتحاد السوفيتي كل حركة النقل البرية.** |
 
@@ -522,7 +522,7 @@
 
 ### Question 183
 
-**🇩🇪** Wann war in der Bundesrepublik Deutschland das „Wirtschaftswunder"?
+**🇩🇪** Wann war in der Bundesrepublik Deutschland das „Wirtschaftswunder“?
 **🇸🇦** متى كانت "المعجزة الاقتصادية" (Wirtschaftswunder) في ألمانيا الغربية؟
 
 | | Deutsch | العربية |
@@ -554,15 +554,15 @@
 
 ### Question 185
 
-**🇩🇪** Wofür stand der Ausdruck „Eiserner Vorhang"? Für die Abschottung …
+**🇩🇪** Wofür stand der Ausdruck „Eiserner Vorhang“? Für die Abschottung …
 **🇸🇦** ماذا كان يعني مصطلح "الستار الحديدي"؟ عزل …
 
 | | Deutsch | العربية |
 |---|---|---|
-| ✅ | **des Warschauer Pakts gegen den Westen.** | **حلف وارسو عن الغرب.** |
-| ○ | Norddeutschlands gegen Süddeutschland. | شمال ألمانيا عن جنوبها. |
-| ○ | Nazi-Deutschlands gegen die Alliierten. | ألمانيا النازية عن الحلفاء. |
-| ○ | Europas gegen die USA. | أوروبا عن الولايات المتحدة. |
+| ✅ | **des Warschauer Pakts gegen den Westen** | **حلف وارسو عن الغرب.** |
+| ○ | Norddeutschlands gegen Süddeutschland | شمال ألمانيا عن جنوبها. |
+| ○ | Nazi-Deutschlands gegen die Alliierten | ألمانيا النازية عن الحلفاء. |
+| ○ | Europas gegen die USA | أوروبا عن الولايات المتحدة. |
 
 > **📝 الشرح:** رمز "الستار الحديدي" إلى الحاجز السياسي والعسكري الذي فصل كتلة حلف وارسو بقيادة السوفييت عن أوروبا الغربية خلال الحرب الباردة.
 
@@ -595,8 +595,8 @@
 |---|---|---|
 | ○ | Preußen | بروسيا |
 | ○ | Bundesrepublik Deutschland | جمهورية ألمانيا الاتحادية |
+| ○ | „Drittes Reich“ | "الرايخ الثالث" |
 | ✅ | **DDR** | **جمهورية ألمانيا الديمقراطية** |
-| ○ | „Drittes Reich" | "الرايخ الثالث" |
 
 > **📝 الشرح:** تضمّن علم جمهورية ألمانيا الديمقراطية المطرقة والبرجل وإكليل القمح — رمزًا للعمال والمثقفين والفلاحين — أُضيفت إلى العلم الأسود-الأحمر-الذهبي القياسي عام 1959.
 
@@ -614,7 +614,7 @@
 | ○ | 1959 | 1959 |
 | ✅ | **1961** | **1961** |
 
-> **📝 الشرح:** بُني جدار برلين عام 1961.
+> **📝 الشرح:** في ليلة 13 أغسطس 1961 أغلقت ألمانيا الشرقية الحدود مع برلين الغربية، ففُصلت العائلات والأصدقاء فجأة. وبقي الجدار 28 عاماً، حتى 9 نوفمبر 1989.
 
 ---
 
@@ -732,7 +732,7 @@
 
 ### Question 196
 
-**🇩🇪** Warum nennt man die Zeit im Herbst 1989 in der DDR „Die Wende"? In dieser Zeit veränderte sich die DDR politisch …
+**🇩🇪** Warum nennt man die Zeit im Herbst 1989 in der DDR „Die Wende“? In dieser Zeit veränderte sich die DDR politisch …
 **🇸🇦** لماذا يُسمى خريف 1989 في جمهورية ألمانيا الديمقراطية بـ"دي فيندا" (نقطة التحول)؟ خلال هذه الفترة تغيرت جمهورية ألمانيا الديمقراطية سياسيًا …
 
 | | Deutsch | العربية |
@@ -780,7 +780,7 @@
 
 ### Question 199
 
-**🇩🇪** Mit der Abkürzung „Stasi" meinte man in der DDR …
+**🇩🇪** Mit der Abkürzung „Stasi“ meinte man in der DDR …
 **🇸🇦** ماذا كان يعني اختصار "شتازي" في جمهورية ألمانيا الديمقراطية؟
 
 | | Deutsch | العربية |

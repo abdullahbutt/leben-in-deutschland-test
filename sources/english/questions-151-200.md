@@ -13,8 +13,8 @@
 | | Deutsch | English |
 |---|---|---|
 | ○ | Großbritannien | Great Britain |
-| ○ | die Bundesrepublik Deutschland | the Federal Republic of Germany |
 | ✅ | **die DDR** | **the GDR** |
+| ○ | die Bundesrepublik Deutschland | the Federal Republic of Germany |
 | ○ | die USA | the USA |
 
 > **📝 Explanation:** The GDR (East Germany) built the Berlin Wall in 1961 to stop mass emigration to the West.
@@ -65,7 +65,7 @@
 | ○ | 1949 | 1949 |
 | ○ | 1961 | 1961 |
 
-> **📝 Explanation:** World War II ended in 1945.
+> **📝 Explanation:** In Europe the war ended on 8 May 1945, in Asia with Japan's surrender on 2 September 1945. It had begun on 1 September 1939 with the German invasion of Poland.
 
 ---
 
@@ -119,7 +119,7 @@
 
 ### Question 158
 
-**🇩🇪 Deutsch:** Das „Dritte Reich" war eine …
+**🇩🇪 Deutsch:** Das „Dritte Reich“ war eine …
 **🇬🇧 English:** The "Third Reich" was a …
 
 | | Deutsch | English |
@@ -143,7 +143,7 @@
 | ✅ | **freie Wahlen** | **free elections** |
 | ○ | Pressezensur | press censorship |
 | ○ | willkürliche Verhaftungen | arbitrary arrests |
-| ○ | Verfolgung der Juden | persecution of Jews |
+| ○ | Verfolgung von Juden | persecution of Jews |
 
 > **📝 Explanation:** Free elections did NOT exist under Nazi rule — censorship, arbitrary arrests, and persecution were widespread instead.
 
@@ -161,7 +161,7 @@
 | ○ | der Vietnamkrieg | the Vietnam War |
 | ○ | der Golfkrieg | the Gulf War |
 
-> **📝 Explanation:** World War II lasted from 1939 to 1945.
+> **📝 Explanation:** The Second World War began on 1 September 1939 with the German invasion of Poland and ended in 1945. More than 55 million people died. The First World War lasted from 1914 to 1918.
 
 ---
 
@@ -246,15 +246,15 @@
 
 ### Question 166
 
-**🇩🇪 Deutsch:** Bei welchen Demonstrationen in Deutschland riefen die Menschen „Wir sind das Volk"?
+**🇩🇪 Deutsch:** Bei welchen Demonstrationen in Deutschland riefen die Menschen „Wir sind das Volk“?
 **🇬🇧 English:** At which demonstrations in Germany did people chant "We are the people"?
 
 | | Deutsch | English |
 |---|---|---|
-| ✅ | **bei den Montagsdemonstrationen 1989 in der DDR** | **at the 1989 Monday demonstrations in the GDR** |
 | ○ | beim Arbeiteraufstand 1953 in der DDR | at the 1953 workers' uprising in the GDR |
 | ○ | bei den Demonstrationen 1968 in der Bundesrepublik Deutschland | at the 1968 demonstrations in West Germany |
 | ○ | bei den Anti-Atomkraft-Demonstrationen 1985 in der Bundesrepublik Deutschland | at the 1985 anti-nuclear demonstrations in West Germany |
+| ✅ | **bei den Montagsdemonstrationen 1989 in der DDR** | **at the 1989 Monday demonstrations in the GDR** |
 
 > **📝 Explanation:** The 1989 Monday demonstrations (Montagsdemonstrationen) in the GDR, especially in Leipzig, were key to the Peaceful Revolution that led to the Wall's fall.
 
@@ -262,7 +262,7 @@
 
 ### Question 167
 
-**🇩🇪 Deutsch:** Welche Länder wurden nach dem Zweiten Weltkrieg in Deutschland als „Alliierte Besatzungsmächte" bezeichnet?
+**🇩🇪 Deutsch:** Welche Länder wurden nach dem Zweiten Weltkrieg in Deutschland als „Alliierte Besatzungsmächte“ bezeichnet?
 **🇬🇧 English:** Which countries were called the "Allied occupying powers" in Germany after WWII?
 
 | | Deutsch | English |
@@ -278,7 +278,7 @@
 
 ### Question 168
 
-**🇩🇪 Deutsch:** Welches Land war keine „Alliierte Besatzungsmacht" in Deutschland?
+**🇩🇪 Deutsch:** Welches Land war keine „Alliierte Besatzungsmacht“ in Deutschland?
 **🇬🇧 English:** Which country was NOT an "Allied occupying power" in Germany?
 
 | | Deutsch | English |
@@ -315,9 +315,9 @@
 
 | | Deutsch | English |
 |---|---|---|
+| ✅ | **das Verbot von Parteien** | **the ban on political parties** |
 | ○ | das Recht zur freien Entfaltung der Persönlichkeit | the right to free personal development |
 | ○ | Pressefreiheit | freedom of the press |
-| ✅ | **das Verbot von Parteien** | **the ban on political parties** |
 | ○ | den Schutz der Menschenwürde | protection of human dignity |
 
 > **📝 Explanation:** The Nazi regime banned all political parties except the NSDAP — the opposite of personal freedoms, press freedom, or human dignity protections.
@@ -347,10 +347,10 @@
 
 | | Deutsch | English |
 |---|---|---|
-| ○ | amerikanischen Besatzungszone. | American occupation zone. |
-| ○ | französischen Besatzungszone. | French occupation zone. |
-| ○ | britischen Besatzungszone. | British occupation zone. |
-| ✅ | **sowjetischen Besatzungszone.** | **Soviet occupation zone.** |
+| ○ | amerikanischen Besatzungszone | American occupation zone. |
+| ○ | französischen Besatzungszone | French occupation zone. |
+| ○ | britischen Besatzungszone | British occupation zone. |
+| ✅ | **sowjetischen Besatzungszone** | **Soviet occupation zone.** |
 
 > **📝 Explanation:** The GDR (East Germany) was founded in the Soviet occupation zone in 1949.
 
@@ -440,13 +440,13 @@
 
 ### Question 178
 
-**🇩🇪 Deutsch:** Vom Juni 1948 bis zum Mai 1949 wurden die Bürger und Bürgerinnen von West-Berlin durch eine Luftbrücke versorgt. Welcher Umstand war dafür verantwortlich?
+**🇩🇪 Deutsch:** Vom Juni 1948 bis zum Mai 1949 wurden die Bürgerinnen und Bürger von West-Berlin durch eine Luftbrücke versorgt. Welcher Umstand war dafür verantwortlich?
 **🇬🇧 English:** From June 1948 to May 1949, West Berlin's citizens were supplied via an airlift. What was responsible for this?
 
 | | Deutsch | English |
 |---|---|---|
 | ○ | Für Frankreich war eine Versorgung der West-Berliner Bevölkerung mit dem Flugzeug kostengünstiger. | Airplane supply was cheaper for France. |
-| ○ | Die amerikanischen Soldaten / Soldatinnen hatten beim Landtransport Angst vor Überfällen. | American soldiers feared ambushes during land transport. |
+| ○ | Die amerikanischen Soldatinnen und Soldaten hatten beim Landtransport Angst vor Überfällen. | American soldiers feared ambushes during land transport. |
 | ○ | Für Großbritannien war die Versorgung über die Luftbrücke schneller. | The airlift was faster for Great Britain. |
 | ✅ | **Die Sowjetunion unterbrach den gesamten Verkehr auf dem Landwege.** | **The Soviet Union cut off all land transport.** |
 
@@ -522,7 +522,7 @@
 
 ### Question 183
 
-**🇩🇪 Deutsch:** Wann war in der Bundesrepublik Deutschland das „Wirtschaftswunder"?
+**🇩🇪 Deutsch:** Wann war in der Bundesrepublik Deutschland das „Wirtschaftswunder“?
 **🇬🇧 English:** When was the "economic miracle" (Wirtschaftswunder) in West Germany?
 
 | | Deutsch | English |
@@ -554,15 +554,15 @@
 
 ### Question 185
 
-**🇩🇪 Deutsch:** Wofür stand der Ausdruck „Eiserner Vorhang"? Für die Abschottung …
+**🇩🇪 Deutsch:** Wofür stand der Ausdruck „Eiserner Vorhang“? Für die Abschottung …
 **🇬🇧 English:** What did the term "Iron Curtain" refer to? The isolation of …
 
 | | Deutsch | English |
 |---|---|---|
-| ✅ | **des Warschauer Pakts gegen den Westen.** | **the Warsaw Pact from the West.** |
-| ○ | Norddeutschlands gegen Süddeutschland. | Northern Germany from Southern Germany. |
-| ○ | Nazi-Deutschlands gegen die Alliierten. | Nazi Germany from the Allies. |
-| ○ | Europas gegen die USA. | Europe from the USA. |
+| ✅ | **des Warschauer Pakts gegen den Westen** | **the Warsaw Pact from the West.** |
+| ○ | Norddeutschlands gegen Süddeutschland | Northern Germany from Southern Germany. |
+| ○ | Nazi-Deutschlands gegen die Alliierten | Nazi Germany from the Allies. |
+| ○ | Europas gegen die USA | Europe from the USA. |
 
 > **📝 Explanation:** The "Iron Curtain" symbolized the political and military barrier separating the Soviet-led Warsaw Pact bloc from Western Europe during the Cold War.
 
@@ -595,8 +595,8 @@
 |---|---|---|
 | ○ | Preußen | Prussia |
 | ○ | Bundesrepublik Deutschland | Federal Republic of Germany |
+| ○ | „Drittes Reich“ | "Third Reich" |
 | ✅ | **DDR** | **GDR** |
-| ○ | „Drittes Reich" | "Third Reich" |
 
 > **📝 Explanation:** The GDR's flag featured the hammer, compass, and wreath of grain — symbolizing workers, intellectuals, and farmers — added to the standard black-red-gold in 1959.
 
@@ -732,7 +732,7 @@
 
 ### Question 196
 
-**🇩🇪 Deutsch:** Warum nennt man die Zeit im Herbst 1989 in der DDR „Die Wende"? In dieser Zeit veränderte sich die DDR politisch …
+**🇩🇪 Deutsch:** Warum nennt man die Zeit im Herbst 1989 in der DDR „Die Wende“? In dieser Zeit veränderte sich die DDR politisch …
 **🇬🇧 English:** Why is the autumn 1989 period in the GDR called "Die Wende" (The Turning Point)? During this time, the GDR changed politically …
 
 | | Deutsch | English |
@@ -780,7 +780,7 @@
 
 ### Question 199
 
-**🇩🇪 Deutsch:** Mit der Abkürzung „Stasi" meinte man in der DDR …
+**🇩🇪 Deutsch:** Mit der Abkürzung „Stasi“ meinte man in der DDR …
 **🇬🇧 English:** What did the abbreviation "Stasi" refer to in the GDR?
 
 | | Deutsch | English |

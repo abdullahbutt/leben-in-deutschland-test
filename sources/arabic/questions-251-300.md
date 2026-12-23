@@ -7,8 +7,8 @@
 
 ### Question 251
 
-**🇩🇪** Wenn ein Mann in Deutschland sein Kind schlägt, …
-**🇸🇦** إذا ضرب رجل في ألمانيا طفله، …
+**🇩🇪** Wenn man in Deutschland ein Kind schlägt, …
+**🇸🇦** إذا ضرب شخص طفلًا في ألمانيا، …
 
 | | Deutsch | العربية |
 |---|---|---|
@@ -23,13 +23,13 @@
 
 ### Question 252
 
-**🇩🇪** In Deutschland gilt: In einer Ehe …
-**🇸🇦** في ألمانيا: في الزواج …
+**🇩🇪** In Deutschland …
+**🇸🇦** في ألمانيا …
 
 | | Deutsch | العربية |
 |---|---|---|
-| ✅ | **darf man zur gleichen Zeit nur mit einem Partner / einer Partnerin verheiratet sein.** | **لا يجوز الزواج من أكثر من شريك واحد في نفس الوقت.** |
-| ○ | kann man mehrere Ehepartner / innen gleichzeitig haben. | يمكن أن يكون للشخص عدة أزواج في نفس الوقت. |
+| ✅ | **darf man zur gleichen Zeit nur mit einer Partnerin/einem Partner verheiratet sein.** | **لا يجوز أن يكون المرء متزوجًا من أكثر من شريك واحد في الوقت نفسه.** |
+| ○ | kann man mehrere Ehepartnerinnen/Ehepartner gleichzeitig haben. | يمكن أن يكون للشخص عدة أزواج في نفس الوقت. |
 | ○ | darf man nicht wieder heiraten, wenn man einmal verheiratet war. | لا يجوز الزواج مرة أخرى بعد الزواج السابق. |
 | ○ | darf eine Frau nicht wieder heiraten, wenn ihr Mann gestorben ist. | لا يجوز للمرأة الزواج مرة أخرى بعد وفاة زوجها. |
 
@@ -55,8 +55,8 @@
 
 ### Question 254
 
-**🇩🇪** Was bedeutet, dass man in Deutschland nach einem Jahr Trennung geschieden werden kann?
-**🇸🇦** ماذا يعني أنه يمكن الطلاق في ألمانيا بعد عام واحد من الانفصال؟
+**🇩🇪** In Deutschland dürfen Ehepaare sich scheiden lassen. Meistens müssen sie dazu das „Trennungsjahr“ einhalten. Was bedeutet das?
+**🇸🇦** يجوز للأزواج في ألمانيا الطلاق. وفي أغلب الحالات عليهم الالتزام بـ"سنة الانفصال" (Trennungsjahr). ماذا يعني ذلك؟
 
 | | Deutsch | العربية |
 |---|---|---|
@@ -71,8 +71,8 @@
 
 ### Question 255
 
-**🇩🇪** Welche Behörde ist zuständig, wenn Kinder in Deutschland misshandelt werden?
-**🇸🇦** أي هيئة مسؤولة عند إساءة معاملة الأطفال في ألمانيا؟
+**🇩🇪** Bei Erziehungsproblemen können Eltern in Deutschland Hilfe erhalten vom …
+**🇸🇦** عند وجود مشاكل في التربية يمكن للوالدين في ألمانيا الحصول على المساعدة من …
 
 | | Deutsch | العربية |
 |---|---|---|
@@ -81,14 +81,14 @@
 | ✅ | **Jugendamt.** | **مكتب رعاية الشباب.** |
 | ○ | Gesundheitsamt. | مكتب الصحة. |
 
-> **📝 الشرح:** مكتب رعاية الشباب (Jugendamt) مسؤول عن حماية الأطفال من الإساءة والإهمال.
+> **📝 الشرح:** يقدّم مكتب رعاية الشباب (Jugendamt) المشورة للوالدين مجانًا ويرتّب المساعدة، مثل الاستشارة التربوية أو دعم الأسرة. مهمته الأولى هي المساعدة. أما Schulamt فيهتم بالمدارس وGesundheitsamt بالقضايا الصحية.
 
 ---
 
 ### Question 256
 
-**🇩🇪** Was braucht man in Deutschland, um eine Gaststätte zu eröffnen?
-**🇸🇦** ماذا يحتاج الشخص لفتح مطعم في ألمانيا؟
+**🇩🇪** Ein Ehepaar möchte in Deutschland ein Restaurant eröffnen. Was braucht es dazu unbedingt?
+**🇸🇦** يريد زوجان افتتاح مطعم في ألمانيا. ماذا يحتاجان لذلك حتمًا؟
 
 | | Deutsch | العربية |
 |---|---|---|
@@ -103,8 +103,8 @@
 
 ### Question 257
 
-**🇩🇪** Wo kann man in Deutschland das Abitur nachholen?
-**🇸🇦** أين يمكن الحصول على شهادة الأبيتور لاحقًا في ألمانيا؟
+**🇩🇪** Eine erwachsene Frau möchte in Deutschland das Abitur nachholen. Das kann sie an …
+**🇸🇦** تريد امرأة بالغة الحصول على شهادة الأبيتور لاحقًا في ألمانيا. يمكنها ذلك في …
 
 | | Deutsch | العربية |
 |---|---|---|
@@ -119,8 +119,8 @@
 
 ### Question 258
 
-**🇩🇪** Was kann das Jugendamt in Deutschland tun, wenn Eltern ihr Kind vernachlässigen?
-**🇸🇦** ماذا يمكن لمكتب رعاية الشباب أن يفعله في ألمانيا إذا أهمل الوالدان طفلهما؟
+**🇩🇪** Was darf das Jugendamt in Deutschland?
+**🇸🇦** ما الذي يجوز لمكتب رعاية الشباب (Jugendamt) فعله في ألمانيا؟
 
 | | Deutsch | العربية |
 |---|---|---|
@@ -151,14 +151,14 @@
 
 ### Question 260
 
-**🇩🇪** Was ist Schulpflicht in Deutschland?
-**🇸🇦** ما هو التعليم الإلزامي في ألمانيا؟
+**🇩🇪** In Deutschland hat ein Kind in der Schule …
+**🇸🇦** في ألمانيا ينطبق على الطفل في المدرسة: …
 
 | | Deutsch | العربية |
 |---|---|---|
 | ○ | Recht auf unbegrenzte Freizeit. | الحق في وقت فراغ غير محدود. |
 | ○ | Wahlfreiheit für alle Fächer. | حرية اختيار جميع المواد. |
-| ○ | Anspruch auf Schulgeld. | استحقاق للرسوم المدرسية. |
+| ○ | Anspruch auf Schulgeld. | الحق في الحصول على مال مقابل الدراسة. |
 | ✅ | **Anwesenheitspflicht.** | **إلزامية الحضور.** |
 
 > **📝 الشرح:** يعني التعليم الإلزامي (Schulpflicht) الحضور الإلزامي — وليس الحق في وقت الفراغ أو اختيار المواد أو استحقاق الرسوم.
@@ -167,24 +167,24 @@
 
 ### Question 261
 
-**🇩🇪** Wo kann man in Deutschland das Abitur nachholen, wenn man schon eine Ausbildung gemacht hat?
-**🇸🇦** أين يمكن الحصول على شهادة الأبيتور لاحقًا بعد إتمام التدريب المهني في ألمانيا؟
+**🇩🇪** Ein Mann möchte mit 30 Jahren in Deutschland sein Abitur nachholen. Wo kann er das tun? An …
+**🇸🇦** يريد رجل في الثلاثين من عمره الحصول على شهادة الأبيتور في ألمانيا. أين يمكنه ذلك؟ في …
 
 | | Deutsch | العربية |
 |---|---|---|
-| ○ | einer Hochschule | جامعة |
-| ✅ | **einem Abendgymnasium** | **مدرسة ثانوية مسائية** |
-| ○ | einer Hauptschule | مدرسة هاوبتشوله |
-| ○ | einer Privatuniversität | جامعة خاصة |
+| ○ | einer Hochschule. | جامعة |
+| ✅ | **einem Abendgymnasium.** | **مدرسة ثانوية مسائية** |
+| ○ | einer Hauptschule. | مدرسة هاوبتشوله |
+| ○ | einer Privatuniversität. | جامعة خاصة |
 
-> **📝 الشرح:** كما في السؤال 257، تتيح مدرسة أبندغيمنازيوم للبالغين العاملين، بمن فيهم من أتم تدريبًا مهنيًا، الحصول على شهادة الأبيتور.
+> **📝 الشرح:** تتيح مدرسة أبندغيمنازيوم للبالغين العاملين، بمن فيهم من أتم تدريبًا مهنيًا، الحصول على شهادة الأبيتور.
 
 ---
 
 ### Question 262
 
-**🇩🇪** Was bedeutet das Diskriminierungsverbot in Deutschland?
-**🇸🇦** ماذا يعني حظر التمييز في ألمانيا؟
+**🇩🇪** Was bedeutet in Deutschland der Grundsatz der Gleichbehandlung?
+**🇸🇦** ماذا يعني مبدأ المساواة في المعاملة في ألمانيا؟
 
 | | Deutsch | العربية |
 |---|---|---|
@@ -215,8 +215,8 @@
 
 ### Question 264
 
-**🇩🇪** An welchem Tag feiern viele Menschen in Deutschland Karneval / Fasching mit Kostümen?
-**🇸🇦** في أي يوم يحتفل الكثيرون في ألمانيا بالكرنفال بالأزياء التنكرية؟
+**🇩🇪** Zu welchem Fest tragen Menschen in Deutschland bunte Kostüme und Masken?
+**🇸🇦** في أي احتفال يرتدي الناس في ألمانيا أزياء ملونة وأقنعة؟
 
 | | Deutsch | العربية |
 |---|---|---|
@@ -231,31 +231,31 @@
 
 ### Question 265
 
-**🇩🇪** Wo meldet man ein neugeborenes Kind in Deutschland an?
-**🇸🇦** أين يُسجَّل المولود الجديد في ألمانيا؟
+**🇩🇪** Wohin muss man in Deutschland zuerst gehen, wenn man heiraten möchte?
+**🇸🇦** إلى أين يجب الذهاب أولًا في ألمانيا عند الرغبة في الزواج؟
 
 | | Deutsch | العربية |
 |---|---|---|
-| ○ | zum Einwohnermeldeamt | في مكتب تسجيل السكان |
-| ○ | zum Ordnungsamt | في مكتب النظام العام |
-| ○ | zur Agentur für Arbeit | في وكالة العمل |
-| ✅ | **zum Standesamt** | **في مكتب السجل المدني** |
+| ○ | zum Einwohnermeldeamt | إلى مكتب تسجيل السكان |
+| ○ | zum Ordnungsamt | إلى مكتب النظام العام |
+| ○ | zur Agentur für Arbeit | إلى وكالة العمل |
+| ✅ | **zum Standesamt** | **إلى مكتب السجل المدني** |
 
-> **📝 الشرح:** تُسجَّل ولادة المولود الجديد في مكتب السجل المدني (Standesamt)، نفس المكتب الذي يتعامل مع حالات الزواج.
+> **📝 الشرح:** الزواج الوحيد المعترف به قانونًا هو الذي يُعقد في مكتب السجل المدني (Standesamt). هناك تُسجَّل الرغبة في الزواج وتُعرف الوثائق المطلوبة. أما الاحتفال الديني فاختياري ويمكن أن يتم بعد ذلك.
 
 ---
 
 ### Question 266
 
-**🇩🇪** Ab wann herrscht in Deutschland normalerweise Nachtruhe?
-**🇸🇦** من أي وقت تُطبَّق ساعات الهدوء الليلي عادة في ألمانيا؟
+**🇩🇪** Wann beginnt die gesetzliche Nachtruhe in Deutschland?
+**🇸🇦** متى تبدأ فترة الهدوء الليلي القانونية في ألمانيا؟
 
 | | Deutsch | العربية |
 |---|---|---|
 | ○ | wenn die Sonne untergeht | عند غروب الشمس |
-| ✅ | **um 22 Uhr** | **في العاشرة مساءً** |
 | ○ | wenn die Nachbarn schlafen gehen | عندما ينام الجيران |
 | ○ | um 0 Uhr, Mitternacht | عند منتصف الليل |
+| ✅ | **um 22 Uhr** | **في العاشرة مساءً** |
 
 > **📝 الشرح:** تبدأ ساعات الهدوء الليلي (Nachtruhe) عادةً في العاشرة مساءً في ألمانيا، وهو معيار شائع في لوائح الضوضاء المحلية.
 
@@ -263,8 +263,8 @@
 
 ### Question 267
 
-**🇩🇪** Die 19-jährige Tochter möchte von zu Hause ausziehen, die Eltern sind dagegen. Was gilt?
-**🇸🇦** تريد الابنة البالغة من العمر 19 عامًا الانتقال من المنزل، لكن الوالدين يعارضان ذلك. ماذا ينطبق؟
+**🇩🇪** Eine junge Frau in Deutschland, 22 Jahre alt, lebt mit ihrem Freund zusammen. Die Eltern der Frau finden das nicht gut, weil ihnen der Freund nicht gefällt. Was können die Eltern tun?
+**🇸🇦** شابة في ألمانيا عمرها 22 عامًا تعيش مع صديقها. والداها غير راضيين عن ذلك لأن الصديق لا يعجبهما. ماذا يمكن للوالدين فعله؟
 
 | | Deutsch | العربية |
 |---|---|---|
@@ -273,21 +273,21 @@
 | ○ | Sie können zur Polizei gehen und die Tochter anzeigen. | يمكنهما الذهاب إلى الشرطة والإبلاغ عن الابنة. |
 | ○ | Sie suchen einen anderen Mann für die Tochter. | يبحثان عن رجل آخر لابنتهما. |
 
-> **📝 الشرح:** في سن 19، تُعد بالغة قانونيًا وحرة في اتخاذ قراراتها الخاصة، بما في ذلك مكان إقامتها — ولا يمكن للوالدين إجبارها قانونيًا على البقاء.
+> **📝 الشرح:** في سن 18 يصبح الشخص بالغًا ويقرر بنفسه أين يسكن ومع من. الابنة عمرها 22 عامًا، ولذلك لا يستطيع والداها منعها من شيء. يمكنهما إبداء رأيهما، لكن عليهما احترام قرارها.
 
 ---
 
 ### Question 268
 
-**🇩🇪** Eine Frau möchte in Deutschland den Führerschein machen, kann aber kein Deutsch. Was gilt?
-**🇸🇦** تريد امرأة الحصول على رخصة قيادة في ألمانيا لكنها لا تعرف الألمانية. ماذا ينطبق؟
+**🇩🇪** Eine junge Frau will den Führerschein machen. Sie hat Angst vor der Prüfung, weil ihre Muttersprache nicht Deutsch ist. Was ist richtig?
+**🇸🇦** تريد شابة الحصول على رخصة القيادة. وهي تخاف من الاختبار لأن لغتها الأم ليست الألمانية. ما الصحيح؟
 
 | | Deutsch | العربية |
 |---|---|---|
 | ○ | Sie muss mindestens zehn Jahre in Deutschland leben, bevor sie den Führerschein machen kann. | يجب أن تعيش في ألمانيا عشر سنوات على الأقل قبل الحصول على الرخصة. |
-| ✅ | **Sie kann die Theorie-Prüfung vielleicht in ihrer Muttersprache machen. Es gibt mehr als zehn Sprachen zur Auswahl.** | **قد تتمكن من إجراء الاختبار النظري بلغتها الأم. تتوفر أكثر من عشر لغات.** |
 | ○ | Wenn sie kein Deutsch kann, darf sie keinen Führerschein haben. | إذا كانت لا تعرف الألمانية، فلا يمكنها الحصول على الرخصة. |
 | ○ | Sie muss den Führerschein in dem Land machen, in dem man ihre Sprache spricht. | يجب أن تحصل على الرخصة في بلد يتحدث لغتها. |
+| ✅ | **Sie kann die Theorie-Prüfung vielleicht in ihrer Muttersprache machen. Es gibt mehr als zehn Sprachen zur Auswahl.** | **قد تتمكن من إجراء الاختبار النظري بلغتها الأم. تتوفر أكثر من عشر لغات.** |
 
 > **📝 الشرح:** يتوفر اختبار قيادة السيارات النظري في ألمانيا بعدة لغات (أكثر من عشر)، مما يتيح لغير الناطقين بالألمانية إجراءه بلغتهم الأم.
 
@@ -301,8 +301,8 @@
 | | Deutsch | العربية |
 |---|---|---|
 | ○ | monatliches Taschengeld. | مصروف شهري. |
-| ✅ | **einen Kindergartenplatz.** | **مكان في الحضانة.** |
 | ○ | einen Platz in einem Sportverein. | مكان في نادٍ رياضي. |
+| ✅ | **einen Kindergartenplatz.** | **مكان في الحضانة.** |
 | ○ | einen Ferienpass. | بطاقة عطلة. |
 
 > **📝 الشرح:** يحق للأطفال في ألمانيا قانونيًا الحصول على مكان في الحضانة من سن الثالثة حتى بدء المدرسة.
@@ -311,15 +311,15 @@
 
 ### Question 270
 
-**🇩🇪** Wofür gibt es in Deutschland die Volkshochschule (VHS)?
-**🇸🇦** ما الغرض من الجامعة الشعبية (VHS) في ألمانيا؟
+**🇩🇪** Die Volkshochschule in Deutschland ist eine Einrichtung …
+**🇸🇦** الجامعة الشعبية (Volkshochschule) في ألمانيا هي مؤسسة …
 
 | | Deutsch | العربية |
 |---|---|---|
 | ○ | für den Religionsunterricht. | للتعليم الديني. |
 | ○ | nur für Jugendliche. | للشباب فقط. |
 | ✅ | **zur Weiterbildung.** | **للتعليم المستمر.** |
-| ○ | nur für Rentner und Rentnerinnen. | للمتقاعدين فقط. |
+| ○ | nur für Rentnerinnen und Rentner. | للمتقاعدين فقط. |
 
 > **📝 الشرح:** تقدم الجامعة الشعبية (VHS) دورات تعليم مستمر ميسورة التكلفة للبالغين — لغات ودورات اندماج وهوايات — مفتوحة لجميع الأعمار.
 
@@ -350,7 +350,7 @@
 |---|---|---|
 | ○ | Mann und Frau sind geschieden und leben mit neuen Partnern zusammen. | رجل وامرأة مطلقان ويعيشان مع شريكين جديدين. |
 | ○ | Zwei Frauen leben zusammen. | تعيش امرأتان معًا. |
-| ○ | Ein allein erziehender Vater lebt mit seinen zwei Kindern zusammen. | يعيش أب عازب مع طفليه. |
+| ○ | Ein alleinerziehender Vater lebt mit seinen zwei Kindern zusammen. | يعيش أب عازب مع طفليه. |
 | ✅ | **Ein Mann ist mit zwei Frauen zur selben Zeit verheiratet.** | **رجل متزوج من امرأتين في نفس الوقت.** |
 
 > **📝 الشرح:** تمارس ألمانيا الزواج الأحادي — الزواج من شخصين في نفس الوقت (تعدد الزوجات) غير مسموح به قانونيًا، بخلاف أنماط الحياة الأخرى المذكورة وكلها قانونية.
@@ -364,18 +364,18 @@
 
 | | Deutsch | العربية |
 |---|---|---|
-| ○ | dem Arzt / der Ärztin. | الطبيب. |
-| ○ | dem Gesundheitsamt. | مكتب الصحة. |
-| ○ | dem Einwohnermeldeamt. | مكتب تسجيل السكان. |
-| ✅ | **dem Jugendamt.** | **مكتب رعاية الشباب.** |
+| ○ | zur Ärztin/zum Arzt. | الطبيب. |
+| ○ | zum Gesundheitsamt. | مكتب الصحة. |
+| ○ | zum Einwohnermeldeamt. | مكتب تسجيل السكان. |
+| ✅ | **zum Jugendamt.** | **مكتب رعاية الشباب.** |
 
 > **📝 الشرح:** بالنسبة لمشاكل التربية أو تنشئة الأطفال، مكتب رعاية الشباب (Jugendamt) هو الجهة المسؤولة في ألمانيا — وليس الطبيب أو مكتب الصحة أو مكتب السكان.
 
 
 ### Question 274
 
-**🇩🇪** Was schützt in Deutschland das „Briefgeheimnis"?
-**🇸🇦** ماذا تحمي "سرية المراسلات" في ألمانيا؟
+**🇩🇪** Sie haben in Deutschland absichtlich einen Brief geöffnet, der an eine andere Person adressiert ist. Was haben Sie nicht beachtet?
+**🇸🇦** فتحتَ في ألمانيا عمدًا رسالة موجهة إلى شخص آخر. ما الذي لم تراعِه؟
 
 | | Deutsch | العربية |
 |---|---|---|
@@ -396,9 +396,9 @@
 | | Deutsch | العربية |
 |---|---|---|
 | ○ | die Einwilligung der Eltern | موافقة الوالدين |
-| ○ | ein Attest eines Arztes / einer Ärztin | شهادة من طبيب |
+| ○ | ein Attest einer Ärztin/eines Arztes | شهادة من طبيب |
 | ○ | die Einwilligung der Kinder | موافقة الأطفال |
-| ✅ | **die Unterstützung eines Anwalts / einer Anwältin** | **دعم من محامٍ** |
+| ✅ | **die Unterstützung einer Anwältin/eines Anwalts** | **دعم من محامٍ** |
 
 > **📝 الشرح:** يتطلب الطلاق في ألمانيا محاميًا، إذ لا يمكن إلا للمحامي تقديم طلب الطلاق إلى محكمة الأسرة.
 
@@ -406,15 +406,15 @@
 
 ### Question 276
 
-**🇩🇪** Was können Sie tun, wenn Sie in Deutschland von einer Behörde ungerecht behandelt werden?
-**🇸🇦** ماذا يمكنك فعله في ألمانيا إذا عوملت بشكل غير عادل من قبل هيئة حكومية؟
+**🇩🇪** Was sollten Sie tun, wenn Sie von Ihrer Ansprechpartnerin/Ihrem Ansprechpartner in einer deutschen Behörde schlecht behandelt werden?
+**🇸🇦** ماذا ينبغي أن تفعل إذا أساء الموظف المسؤول في إحدى الدوائر الألمانية معاملتك؟
 
 | | Deutsch | العربية |
 |---|---|---|
 | ○ | Ich kann nichts tun. | لا يمكنني فعل شيء. |
 | ○ | Ich muss mir diese Behandlung gefallen lassen. | يجب أن أقبل بهذه المعاملة. |
 | ○ | Ich drohe der Person. | أهدد الشخص. |
-| ✅ | **Ich kann mich beim Behördenleiter / bei der Behördenleiterin beschweren.** | **يمكنني تقديم شكوى إلى رئيس الهيئة.** |
+| ✅ | **Ich kann mich bei der Behördenleiterin/beim Behördenleiter beschweren.** | **يمكنني تقديم شكوى إلى رئيس الهيئة.** |
 
 > **📝 الشرح:** الطريقة الصحيحة هي تقديم شكوى رسمية إلى رئيس الهيئة المعنية — وليس التهديد أو مجرد قبول المعاملة غير العادلة.
 
@@ -454,14 +454,14 @@
 
 ### Question 279
 
-**🇩🇪** In den meisten Mietshäusern in Deutschland gibt es eine „Hausordnung". Was steht in einer solchen „Hausordnung"? Sie nennt …
+**🇩🇪** In den meisten Mietshäusern in Deutschland gibt es eine „Hausordnung“. Was steht in einer solchen „Hausordnung“? Sie nennt …
 **🇸🇦** في معظم العمارات المؤجّرة في ألمانيا يوجد "نظام داخلي" (Hausordnung). ما الذي يتضمّنه؟ يذكر …
 
 | | Deutsch | العربية |
 |---|---|---|
 | ○ | Regeln für die Benutzung öffentlicher Verkehrsmittel. | قواعد استخدام المواصلات العامة. |
-| ○ | alle Mieter und Mieterinnen im Haus. | أسماء كل السكان. |
-| ✅ | **Regeln, an die sich alle Bewohner und Bewohnerinnen halten müssen.** | **قواعد يجب على جميع السكان الالتزام بها.** |
+| ○ | alle Mieterinnen und Mieter im Haus. | أسماء كل السكان. |
+| ✅ | **Regeln, an die sich alle Bewohnerinnen und Bewohner halten müssen.** | **قواعد يجب على جميع السكان الالتزام بها.** |
 | ○ | die Adresse des nächsten Ordnungsamtes. | عنوان أقرب مكتب للنظام العام. |
 
 > **📝 الشرح:** "الهاوسأوردنونغ" قواعد عامة تسري على جميع سكان العمارة: مواعيد الهدوء وطريقة التخلص من القمامة واستخدام المساحات المشتركة وغيرها. تُرفَق عادةً بعقد الإيجار.
@@ -502,15 +502,15 @@
 
 ### Question 282
 
-**🇩🇪** Welches Ehrenamt müssen deutsche Staatsbürger / Staatsbürgerinnen übernehmen, wenn sie dazu aufgefordert werden?
+**🇩🇪** Welches Ehrenamt müssen deutsche Staatsbürgerinnen und Staatsbürger übernehmen, wenn sie dazu aufgefordert werden?
 **🇸🇦** ما المنصب التطوعي الذي يُلزَم به المواطنون الألمان إن طُلب منهم؟
 
 | | Deutsch | العربية |
 |---|---|---|
-| ○ | Vereinstrainer / Vereinstrainerin | مدرب نادٍ رياضي |
+| ○ | Vereinstrainerin/Vereinstrainer | مدرب نادٍ رياضي |
+| ✅ | **Wahlhelferin/Wahlhelfer** | **مساعد في الانتخابات** |
 | ○ | Bibliotheksaufsicht | مشرف مكتبة |
-| ✅ | **Wahlhelfer / Wahlhelferin** | **مساعد في الانتخابات** |
-| ○ | Lehrer / Lehrerin | معلم |
+| ○ | Lehrerin/Lehrer | معلم |
 
 > **📝 الشرح:** المواطنون الألمان قد يُطلَب منهم قانونيًا العمل مساعدين في لجان الاقتراع (Wahlhelfer) خلال الانتخابات. هذا واجب مدني نادرًا ما يُطبَّق إلزاميًا.
 
@@ -534,14 +534,14 @@
 
 ### Question 284
 
-**🇩🇪** Was man für die Arbeit können muss, ändert sich in der Zukunft sehr schnell. Was kann man tun?
+**🇩🇪** Was man für die Arbeit können muss, ändert sich in Zukunft sehr schnell. Was kann man tun?
 **🇸🇦** ما يحتاجه المرء للعمل يتغيّر بسرعة كبيرة في المستقبل. ماذا يمكن أن يُفعَل؟
 
 | | Deutsch | العربية |
 |---|---|---|
 | ○ | Es ist egal, was man lernt. | لا يهم ما يتعلمه المرء. |
-| ○ | Kinder lernen in der Schule alles, was im Beruf wichtig ist. Nach der Schule muss man nicht weiter lernen. | الأطفال يتعلمون في المدرسة كل ما يلزم للمهنة. لا حاجة للتعلم بعد المدرسة. |
 | ✅ | **Erwachsene müssen auch nach der Ausbildung immer weiter lernen.** | **يجب على البالغين مواصلة التعلم طوال حياتهم حتى بعد التدريب.** |
+| ○ | Kinder lernen in der Schule alles, was im Beruf wichtig ist. Nach der Schule muss man nicht weiter lernen. | الأطفال يتعلمون في المدرسة كل ما يلزم للمهنة. لا حاجة للتعلم بعد المدرسة. |
 | ○ | Alle müssen früher aufhören zu arbeiten, weil sich alles ändert. | يجب على الجميع التقاعد مبكرًا لأن كل شيء يتغيّر. |
 
 > **📝 الشرح:** التعلم مدى الحياة (lebenslanges Lernen) ضرورة في ظل سوق العمل المتغيّر. تتوفر في ألمانيا مؤسسات تعليم للكبار كـVolkshochschulen ودورات تدريب مهنية متنوعة.
@@ -555,10 +555,10 @@
 
 | | Deutsch | العربية |
 |---|---|---|
-| ✅ | **Umsatzsteuer** | **ضريبة القيمة المضافة** |
 | ○ | Lohnsteuer | ضريبة الدخل (Lohnsteuer) |
 | ○ | Beiträge zur Arbeitslosenversicherung | اشتراكات تأمين البطالة |
 | ○ | Beiträge zur Renten- und Krankenversicherung | اشتراكات تأمين المعاشات والصحة |
+| ✅ | **Umsatzsteuer** | **ضريبة القيمة المضافة** |
 
 > **📝 الشرح:** الموظف الدائم يدفع ضريبة الدخل واشتراكات الضمان الاجتماعي الأربعة. أما ضريبة القيمة المضافة (Umsatzsteuer) فتُفرَض على البضائع والخدمات ولا يدفعها الموظف من راتبه.
 
@@ -566,13 +566,13 @@
 
 ### Question 286
 
-**🇩🇪** Welche Organisation in einer Firma hilft den Arbeitnehmern und Arbeitnehmerinnen bei Problemen mit dem Arbeitgeber / der Arbeitgeberin?
+**🇩🇪** Welche Organisation in einer Firma hilft den Arbeitnehmerinnen und Arbeitnehmern bei Problemen mit der Arbeitgeberin/dem Arbeitgeber?
 **🇸🇦** أيٌّ من المنظمات في الشركة يساعد الموظفين في مشاكلهم مع صاحب العمل؟
 
 | | Deutsch | العربية |
 |---|---|---|
 | ✅ | **der Betriebsrat** | **مجلس العمل (Betriebsrat)** |
-| ○ | der Betriebsprüfer / die Betriebsprüferin | مراجع الشركة |
+| ○ | die Betriebsprüferin/der Betriebsprüfer | مراجع الشركة |
 | ○ | die Betriebsgruppe | مجموعة الشركة |
 | ○ | das Betriebsmanagement | إدارة الشركة |
 
@@ -582,7 +582,7 @@
 
 ### Question 287
 
-**🇩🇪** Sie möchten bei einer Firma in Deutschland Ihr Arbeitsverhältnis beenden. Was müssen Sie beachten?
+**🇩🇪** Sie möchten bei einer Firma in Deutschland ihr Arbeitsverhältnis beenden. Was müssen Sie beachten?
 **🇸🇦** تريد إنهاء عقد عملك في شركة ألمانية. ما الذي يجب مراعاته؟
 
 | | Deutsch | العربية |
@@ -645,13 +645,13 @@
 
 ### Question 291
 
-**🇩🇪** Warum muss man in Deutschland bei der Steuererklärung aufschreiben, ob man zu einer Kirche gehört oder nicht?
-**🇸🇦** لماذا يجب ذكر ما إذا كنت تنتمي إلى كنيسة أم لا في الإقرار الضريبي في ألمانيا؟
+**🇩🇪** Warum muss man in Deutschland bei der Steuererklärung aufschreiben, ob man zu einer Kirche gehört oder nicht? Weil …
+**🇸🇦** لماذا يجب ذكر ما إذا كنت تنتمي إلى كنيسة أم لا في الإقرار الضريبي في ألمانيا؟ لأن …
 
 | | Deutsch | العربية |
 |---|---|---|
-| ○ | das ist für die Statistik in Deutschland wichtig. | هذا مهم للإحصاءات في ألمانيا. |
-| ✅ | **es gibt eine Kirchensteuer, die an die Einkommen- und Lohnsteuer geknüpft ist.** | **توجد ضريبة كنسية مرتبطة بضريبة الدخل والأجور.** |
+| ✅ | **es eine Kirchensteuer gibt, die an die Einkommen- und Lohnsteuer geknüpft ist.** | **توجد ضريبة كنسية مرتبطة بضريبة الدخل والأجور.** |
+| ○ | das für die Statistik in Deutschland wichtig ist. | هذا مهم للإحصاءات في ألمانيا. |
 | ○ | man mehr Steuern zahlen muss, wenn man nicht zu einer Kirche gehört. | يجب دفع ضريبة أكبر إذا لم تنتمِ إلى كنيسة. |
 | ○ | die Kirche für die Steuererklärung verantwortlich ist. | الكنيسة مسؤولة عن الإقرار الضريبي. |
 
@@ -661,8 +661,8 @@
 
 ### Question 292
 
-**🇩🇪** Was gilt in Deutschland für die Religionsfreiheit?
-**🇸🇦** ماذا ينطبق على حرية الدين في ألمانيا؟
+**🇩🇪** Die Menschen in Deutschland leben nach dem Grundsatz der religiösen Toleranz. Was bedeutet das?
+**🇸🇦** يعيش الناس في ألمانيا وفق مبدأ التسامح الديني. ماذا يعني ذلك؟
 
 | | Deutsch | العربية |
 |---|---|---|
@@ -677,15 +677,15 @@
 
 ### Question 293
 
-**🇩🇪** Was machen viele Menschen in Deutschland an Ostern?
-**🇸🇦** ماذا يفعل الكثيرون في ألمانيا في عيد الفصح؟
+**🇩🇪** Was ist in Deutschland ein Brauch zu Ostern?
+**🇸🇦** ما هي إحدى عادات عيد الفصح في ألمانيا؟
 
 | | Deutsch | العربية |
 |---|---|---|
-| ○ | Kürbisse vor die Tür stellen | يضعون اليقطين أمام الباب |
-| ○ | einen Tannenbaum schmücken | يزينون شجرة تنوب |
-| ✅ | **Eier bemalen** | **يلونون البيض** |
-| ○ | Raketen in die Luft schießen | يطلقون الألعاب النارية في الهواء |
+| ○ | Kürbisse vor die Tür stellen | وضع اليقطين أمام الباب |
+| ○ | einen Tannenbaum schmücken | تزيين شجرة تنوب |
+| ✅ | **Eier bemalen** | **تلوين البيض** |
+| ○ | Raketen in die Luft schießen | إطلاق الألعاب النارية في الهواء |
 
 > **📝 الشرح:** يُعد تلوين بيض عيد الفصح (Eier bemalen) عادة ألمانية تقليدية لعيد الفصح.
 
@@ -740,7 +740,7 @@
 
 ### Question 297
 
-**🇩🇪** Aus welchem Land sind die meisten Migranten / Migrantinnen nach Deutschland gekommen?
+**🇩🇪** Aus welchem Land sind die meisten Migrantinnen und Migranten nach Deutschland gekommen?
 **🇸🇦** من أي دولة جاء معظم المهاجرين إلى ألمانيا؟
 
 | | Deutsch | العربية |
@@ -756,7 +756,7 @@
 
 ### Question 298
 
-**🇩🇪** In der DDR lebten vor allem Migranten aus …
+**🇩🇪** In der DDR lebten vor allem Migrantinnen und Migranten aus …
 **🇸🇦** في جمهورية ألمانيا الديمقراطية، جاء المهاجرون بشكل رئيسي من …
 
 | | Deutsch | العربية |
@@ -772,15 +772,15 @@
 
 ### Question 299
 
-**🇩🇪** Wie nannte man ausländische Arbeitskräfte, die ab den 1950er/1960er Jahren nach Deutschland kamen, um zeitweise zu arbeiten?
-**🇸🇦** ماذا كان يُسمى العمال الأجانب الذين جاءوا إلى ألمانيا منذ الخمسينيات/الستينيات للعمل بشكل مؤقت؟
+**🇩🇪** Ausländische Arbeitnehmerinnen und Arbeitnehmer, die in den 50er und 60er Jahren von der Bundesrepublik Deutschland angeworben wurden, nannte man …
+**🇸🇦** كان العمال الأجانب الذين استقدمتهم جمهورية ألمانيا الاتحادية في الخمسينيات والستينيات يُسمَّون …
 
 | | Deutsch | العربية |
 |---|---|---|
-| ○ | Schwarzarbeiter / innen. | عمال غير مصرح لهم. |
-| ✅ | **Gastarbeiter / innen.** | **عمال ضيوف.** |
-| ○ | Zeitarbeiter / innen. | عمال مؤقتون. |
-| ○ | Schichtarbeiter / innen. | عمال بنظام الورديات. |
+| ○ | Schwarzarbeiterinnen/Schwarzarbeiter. | عمالًا غير مصرح لهم. |
+| ✅ | **Gastarbeiterinnen/Gastarbeiter.** | **عمالًا ضيوفًا.** |
+| ○ | Zeitarbeiterinnen/Zeitarbeiter. | عمالًا مؤقتين. |
+| ○ | Schichtarbeiterinnen/Schichtarbeiter. | عمالًا بنظام الورديات. |
 
 > **📝 الشرح:** كان مصطلح "Gastarbeiter" (العمال الضيوف) يُطلق على العمال الأجانب الذين تم تجنيدهم للعمل مؤقتًا في ألمانيا ابتداءً من الخمسينيات/الستينيات.
 
@@ -788,8 +788,8 @@
 
 ### Question 300
 
-**🇩🇪** Aus welchem Land kamen die ersten Gastarbeiter / Gastarbeiterinnen nach Deutschland?
-**🇸🇦** من أي دولة جاء أول عمال ضيوف إلى ألمانيا؟
+**🇩🇪** Aus welchem Land kamen die ersten Gastarbeiterinnen und Gastarbeiter in die Bundesrepublik Deutschland?
+**🇸🇦** من أي دولة جاء أول العمال الضيوف إلى جمهورية ألمانيا الاتحادية؟
 
 | | Deutsch | العربية |
 |---|---|---|

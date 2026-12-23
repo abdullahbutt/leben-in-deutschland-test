@@ -98,7 +98,7 @@ function checkLanguage(code, ctx) {
         if (missing.length) add('locales/quiz.json', 'missing ' + missing.join(', '));
     }
     const notFound = fs.readFileSync(path.join(ROOT, '404.html'), 'utf8');
-    if (!notFound.includes(`href="/${code}/index.html"`)) add('404.html', 'no language link');
+    if (!notFound.includes(`href="/${code}/"`)) add('404.html', 'no language link');
     const notFoundJs = fs.readFileSync(path.join(ROOT, 'src', '404.js'), 'utf8');
     if (!new RegExp(`^        ${code}: \\{ title:`, 'm').test(notFoundJs)) add('src/404.js', 'no 404 strings');
     const coreJs = fs.readFileSync(path.join(ROOT, 'src', 'core.js'), 'utf8');

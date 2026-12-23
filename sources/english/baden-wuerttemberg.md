@@ -29,7 +29,7 @@
 | ○ | Nordfriesland | North Frisia |
 | ○ | Altötting | Altötting |
 
-> **📝 Explanation:** Neckar-Odenwald-Kreis is located in Baden-Württemberg; the other options are districts in different German states.
+> **📝 Explanation:** Neckar-Odenwald-Kreis – Baden-Württemberg. The others are in different states: Mecklenburg Lake District – Mecklenburg-Vorpommern, North Frisia – Schleswig-Holstein, Altötting – Bavaria.
 
 ### Question 303 — Landtag Term
 **🇩🇪** Für wie viele Jahre wird der Landtag in Baden-Württemberg gewählt?
@@ -94,7 +94,7 @@
 | ○ | Karlsruhe. | Karlsruhe. |
 | ○ | Mannheim. | Mannheim. |
 
-> **📝 Explanation:** Stuttgart. is the state capital of Baden-Württemberg.
+> **📝 Explanation:** Stuttgart is the state capital of Baden-Württemberg.
 
 ### Question 308 — Map Location
 **🇩🇪** Welches Bundesland ist Baden-Württemberg?
@@ -104,12 +104,12 @@
 
 | | Deutsch | English |
 |---|---|---|
-| ○ | Bild 1 | Image 1 |
-| ✅ | **Bild 2** | **Image 2** |
-| ○ | Bild 3 | Image 3 |
-| ○ | Bild 4 | Image 4 |
+| ○ | 1 | 1 |
+| ✅ | **2** | **2** |
+| ○ | 3 | 3 |
+| ○ | 4 | 4 |
 
-> **📝 Explanation:** Baden-Württemberg is located in southwestern Germany, bordering France and Switzerland as well as Bavaria, Hesse, and Rhineland-Palatinate.
+> **📝 Explanation:** Baden-Württemberg lies in the southwest of Germany and borders France and Switzerland.
 
 ### Question 309 — Head of Government
 **🇩🇪** Wie nennt man die Regierungschefin/den Regierungschef in Baden-Württemberg?

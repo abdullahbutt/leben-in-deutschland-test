@@ -4,8 +4,8 @@
 ---
 
 ### Question 301 — Coat of Arms
-**🇩🇪** Welches Wappen gehört zum Bundesland Bremen?
-**🇵🇰** بریمن کا نشان کون سا ہے؟
+**🇩🇪** Welches Wappen gehört zur Freien Hansestadt Bremen?
+**🇵🇰** آزاد ہنسیاٹک شہر بریمن کا نشان کون سا ہے؟
 
 ![Question 301](../images/301-bremen.png)
 
@@ -16,20 +16,20 @@
 | ✅ | **Bild 3** | **تصویر 3** |
 | ○ | Bild 4 | تصویر 4 |
 
-> **📝 وضاحت:** درست تصویر بریمن کا سرکاری نشان دکھاتی ہے۔
+> **📝 وضاحت:** نشان میں سرخ ڈھال پر چاندی کی چابی ہے جسے "بریمن کی چابی" کہتے ہیں۔ یہ بریمن کے کیتھیڈرل کے سرپرست سینٹ پیٹر کی علامت ہے۔
 
 ### Question 302 — District
-**🇩🇪** Welches ist ein Bezirk von Bremen?
-**🇵🇰** بریمن میں ضلع (بیزِرک) کون سا ہے؟
+**🇩🇪** Welches ist ein Stadtteil von Bremen?
+**🇵🇰** ان میں سے بریمن کا ایک علاقہ (Stadtteil) کون سا ہے؟
 
 | | Deutsch | اردو |
 |---|---|---|
 | ○ | Altona | الٹونا |
 | ✅ | **Hemelingen** | **ہیملنگن** |
 | ○ | Pankow | پانکاؤ |
-| ○ | Mecklenburgische Seenplatte | میکلن برگش سی پلیٹے |
+| ○ | Babelsberg | بابلسبرگ |
 
-> **📝 وضاحت:** ہیملنگن بریمن میں واقع ہے؛ باقی آپشنز دیگر جرمن ریاستوں کے اضلاع ہیں۔
+> **📝 وضاحت:** ہیملنگن – بریمن۔ باقی دوسری ریاستوں میں ہیں: الٹونا – ہیمبرگ، پانکاؤ – برلن، بابلسبرگ – برانڈنبرگ۔
 
 ### Question 303 — Landtag Term
 **🇩🇪** Für wie viele Jahre wird das Landesparlament in Bremen gewählt?
@@ -42,11 +42,11 @@
 | ○ | 5 | 5 |
 | ○ | 6 | 6 |
 
-> **📝 وضاحت:** بریمن کی ریاستی پارلیمان 4 سال کی مدت کے لیے منتخب ہوتی ہے۔
+> **📝 وضاحت:** بریمن کی ریاستی پارلیمان (Bürgerschaft) 4 سال کے لیے منتخب ہوتی ہے۔ بریمن واحد استثنا ہے: باقی تمام ریاستوں میں یہ مدت 5 سال ہے۔
 
 ### Question 304 — Voting Age
-**🇩🇪** Ab welchem Alter darf man in Bremen bei Kommunalwahlen (Wahl der Bezirksversammlungen) wählen?
-**🇵🇰** بریمن میں مقامی انتخابات میں کس عمر سے ووٹ دیا جا سکتا ہے؟
+**🇩🇪** Ab welchem Alter darf man in Bremen bei den Wahlen zur Bürgerschaft (Landtag) wählen?
+**🇵🇰** بریمن میں ریاستی پارلیمان (Bürgerschaft) کے انتخابات میں کس عمر سے ووٹ دیا جا سکتا ہے؟
 
 | | Deutsch | اردو |
 |---|---|---|
@@ -55,7 +55,7 @@
 | ○ | 18 | 18 |
 | ○ | 20 | 20 |
 
-> **📝 وضاحت:** بریمن میں مقامی انتخابات کے لیے کم از کم عمر 16 سال ہے۔
+> **📝 وضاحت:** بریمن کی ریاستی پارلیمان (Bürgerschaft) کے انتخابات میں 16 سال کی عمر سے ووٹ دیا جا سکتا ہے۔ بنڈس ٹاگ کے انتخابات میں ہر جگہ عمر 18 سال ہے۔
 
 ### Question 305 — State Flag
 **🇩🇪** Welche Farben hat die Landesflagge von Bremen?
@@ -91,10 +91,10 @@
 |---|---|---|
 | ✅ | **Bremen** | **بریمن** |
 | ○ | München | میونخ |
-| ○ | Bayern | باویریا |
 | ○ | Frankfurt | فرینکفرٹ |
+| ○ | Erfurt | ایرفورٹ |
 
-> **📝 وضاحت:** بریمن جرمنی کی تین شہر ریاستوں میں سے ایک ہے۔
+> **📝 وضاحت:** بریمن بیک وقت شہر اور ریاست ہے۔ جرمنی میں تین شہری ریاستیں (Stadtstaaten) ہیں: برلن، ہیمبرگ اور بریمن۔
 
 ### Question 308 — Map Location
 **🇩🇪** Welches Bundesland ist Bremen?
@@ -104,12 +104,12 @@
 
 | | Deutsch | اردو |
 |---|---|---|
-| ✅ | **Bild 1** | **تصویر 1** |
-| ○ | Bild 2 | تصویر 2 |
-| ○ | Bild 3 | تصویر 3 |
-| ○ | Bild 4 | تصویر 4 |
+| ✅ | **1** | **1** |
+| ○ | 2 | 2 |
+| ○ | 3 | 3 |
+| ○ | 4 | 4 |
 
-> **📝 وضاحت:** نقشہ جرمنی میں بریمن کے محلِ وقوع کو دکھاتا ہے۔
+> **📝 وضاحت:** بریمن جرمنی کے شمال مغرب میں ہے۔ یہ سب سے چھوٹی ریاست دو شہروں، بریمن اور بریمرہافن، پر مشتمل ہے اور لوئر سیکسنی سے گھری ہوئی ہے۔
 
 ### Question 309 — Head of Government
 **🇩🇪** Wie nennt man die Regierungschefin/den Regierungschef des Stadtstaates Bremen?

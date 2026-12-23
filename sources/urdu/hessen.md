@@ -16,7 +16,7 @@
 | ○ | Bild 3 | تصویر 3 |
 | ○ | Bild 4 | تصویر 4 |
 
-> **📝 وضاحت:** درست نشان ہیسن کے روایتی سرخ و سفید دھاریوں والے شیر ("ہیسن لائن") کو ظاہر کرتا ہے، جو ریاستی علامت کے طور پر استعمال ہوتا ہے۔
+> **📝 وضاحت:** نشان میں نیلی ڈھال پر سرخ و سفید دھاریوں والا شیر ہے۔ توجہ: تھیورنگیا کا شیر ملتا جلتا ہے لیکن اس کے گرد آٹھ ستارے ہیں۔
 
 ### Question 302 — Landkreis
 **🇩🇪** Welches ist ein Landkreis in Hessen?
@@ -29,7 +29,7 @@
 | ○ | Prignitz | پرگنِٹز |
 | ✅ | **Main-Taunus-Kreis** | **ماین-تاؤنس-کرائیز** |
 
-> **📝 وضاحت:** ماین-تاؤنس-کرائیز ہیسن میں فرینکفرٹ کے قریب واقع ایک ضلع ہے۔ اَمرلینڈ لوئر سیکسنی میں، الٹویٹنگ باویریا میں، اور پرگنِٹز برانڈن برگ میں واقع ہے۔
+> **📝 وضاحت:** ماین-تاؤنس-کرائیز – ہیسن۔ باقی دوسری ریاستوں میں ہیں: اَمرلینڈ – نیڈرزاخسن، الٹویٹنگ – باویریا، پرگنِٹز – برانڈنبرگ۔
 
 ### Question 303 — Landtag Term
 **🇩🇪** Für wie viele Jahre wird der Landtag in Hessen gewählt?
@@ -42,7 +42,7 @@
 | ✅ | **5** | **5** |
 | ○ | 6 | 6 |
 
-> **📝 وضاحت:** ہیسن کی لینڈٹاگ 5 سال کی مدت کے لیے منتخب ہوتی ہے، جو زیادہ تر دیگر جرمن ریاستوں میں رائج 4 سالہ مدت سے زیادہ ہے۔
+> **📝 وضاحت:** ہیسن کی لینڈٹاگ 5 سال کی مدت کے لیے منتخب ہوتی ہے۔ صرف بریمن میں یہ مدت 4 سال ہے۔
 
 ### Question 304 — Voting Age
 **🇩🇪** Ab welchem Alter darf man in Hessen bei Kommunalwahlen wählen?
@@ -104,36 +104,36 @@
 
 | | Deutsch | اردو |
 |---|---|---|
-| ○ | Bild 1 | تصویر 1 |
-| ○ | Bild 2 | تصویر 2 |
-| ✅ | **Bild 3** | **تصویر 3** |
-| ○ | Bild 4 | تصویر 4 |
+| ○ | 1 | 1 |
+| ○ | 2 | 2 |
+| ✅ | **3** | **3** |
+| ○ | 4 | 4 |
 
-> **📝 وضاحت:** ہیسن مغربی وسطی جرمنی میں واقع ہے، جس کی سرحدیں نارتھ رائن-ویسٹفیلیا، رائن لینڈ-پیلیٹینیٹ، باویریا، تھیورنگیا، لوئر سیکسنی اور بادن-ورٹمبرگ سے ملتی ہیں۔
+> **📝 وضاحت:** ہیسن جرمنی کے وسط میں واقع ہے۔ اس کی سرحد کسی دوسرے ملک سے نہیں ملتی۔
 
 ### Question 309 — Head of Government
-**🇩🇪** Wie nennt man den Regierungschef / die Regierungschefin in Hessen?
+**🇩🇪** Wie nennt man die Regierungschefin/den Regierungschef in Hessen?
 **🇵🇰** ہیسن میں سربراہِ حکومت کو کیا کہا جاتا ہے؟
 
 | | Deutsch | اردو |
 |---|---|---|
-| ○ | Erster Minister / Erste Ministerin | پہلا وزیر / پہلی وزیر |
-| ○ | Premierminister / Premierministerin | وزیراعظم |
-| ○ | Bürgermeister / Bürgermeisterin | میئر |
-| ✅ | **Ministerpräsident / Ministerpräsidentin** | **وزیراعلیٰ (مِنسٹر پریزیڈنٹ)** |
+| ○ | Erste Ministerin/Erster Minister | پہلا وزیر / پہلی وزیر |
+| ○ | Premierministerin/Premierminister | وزیراعظم |
+| ○ | Bürgermeisterin/Bürgermeister | میئر |
+| ✅ | **Ministerpräsidentin/Ministerpräsident** | **وزیراعلیٰ (مِنسٹر پریزیڈنٹ)** |
 
-> **📝 وضاحت:** جیسا کہ تمام جرمن ریاستوں میں ہوتا ہے، ہیسن کے سربراہِ حکومت کا عہدہ وزیراعلیٰ (مِنسٹر پریزیڈنٹ) ہے، نہ کہ وزیراعظم یا میئر۔
+> **📝 وضاحت:** ہیسن کے سربراہِ حکومت کا عہدہ وزیراعلیٰ (Ministerpräsident/in) ہے۔ صرف تین شہری ریاستوں برلن، ہیمبرگ اور بریمن میں دوسرے القاب ہیں۔
 
 ### Question 310 — Ministries
-**🇩🇪** Welchen Minister / welche Ministerin hat Hessen nicht?
+**🇩🇪** Welche Ministerin/welchen Minister hat Hessen nicht?
 **🇵🇰** ہیسن کے پاس کون سا وزیر نہیں ہے؟
 
 | | Deutsch | اردو |
 |---|---|---|
-| ○ | Justizminister / Justizministerin | وزیرِ انصاف |
-| ✅ | **Außenminister / Außenministerin** | **وزیرِ خارجہ** |
-| ○ | Finanzminister / Finanzministerin | وزیرِ خزانہ |
-| ○ | Innenminister / Innenministerin | وزیرِ داخلہ |
+| ○ | Justizministerin/Justizminister | وزیرِ انصاف |
+| ✅ | **Außenministerin/Außenminister** | **وزیرِ خارجہ** |
+| ○ | Finanzministerin/Finanzminister | وزیرِ خزانہ |
+| ○ | Innenministerin/Innenminister | وزیرِ داخلہ |
 
 > **📝 وضاحت:** جرمنی میں خارجہ امور وفاقی ذمہ داری ہیں، ریاستی معاملہ نہیں — اس لیے ہیسن سمیت کوئی بھی جرمن ریاست وزیرِ خارجہ نہیں رکھتی۔
 

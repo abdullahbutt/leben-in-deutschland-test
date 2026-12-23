@@ -29,7 +29,7 @@
 | ✅ | **Nordfriesland** | **North Frisia** |
 | ○ | Rhein-Sieg-Kreis | Rhein-Sieg-Kreis |
 
-> **📝 Explanation:** North Frisia is located in Schleswig-Holstein; the other options are districts in different German states.
+> **📝 Explanation:** North Frisia – Schleswig-Holstein. The others are in different states: Ammerland – Lower Saxony, Mecklenburg Lake District – Mecklenburg-Vorpommern, Rhein-Sieg-Kreis – North Rhine-Westphalia.
 
 ### Question 303 — Landtag Term
 **🇩🇪** Für wie viele Jahre wird der Landtag in Schleswig-Holstein gewählt?
@@ -94,7 +94,7 @@
 | ○ | Lübeck. | Lübeck. |
 | ✅ | **Kiel.** | **Kiel.** |
 
-> **📝 Explanation:** Kiel. is the state capital of Schleswig-Holstein.
+> **📝 Explanation:** Kiel is the state capital of Schleswig-Holstein.
 
 ### Question 308 — Map Location
 **🇩🇪** Welches Bundesland ist Schleswig-Holstein?
@@ -104,12 +104,12 @@
 
 | | Deutsch | English |
 |---|---|---|
-| ✅ | **Bild 1** | **Image 1** |
-| ○ | Bild 2 | Image 2 |
-| ○ | Bild 3 | Image 3 |
-| ○ | Bild 4 | Image 4 |
+| ✅ | **1** | **1** |
+| ○ | 2 | 2 |
+| ○ | 3 | 3 |
+| ○ | 4 | 4 |
 
-> **📝 Explanation:** Schleswig-Holstein is Germany's northernmost state, bordering Denmark.
+> **📝 Explanation:** Schleswig-Holstein lies in the far north of Germany, on the North Sea and the Baltic Sea, and borders Denmark.
 
 ### Question 309 — Head of Government
 **🇩🇪** Wie nennt man die Regierungschefin/den Regierungschef in Schleswig-Holstein?

@@ -29,7 +29,7 @@
 | ○ | Nordfriesland | North Frisia |
 | ○ | Vogtlandkreis | Vogtlandkreis |
 
-> **📝 Explanation:** Rhein-Sieg-Kreis is located in North Rhine-Westphalia; the other options are districts in different German states.
+> **📝 Explanation:** Rhein-Sieg-Kreis – North Rhine-Westphalia. The others are in different states: Ammerland – Lower Saxony, North Frisia – Schleswig-Holstein, Vogtlandkreis – Saxony.
 
 ### Question 303 — Landtag Term
 **🇩🇪** Für wie viele Jahre wird der Landtag in Nordrhein-Westfalen gewählt?
@@ -94,7 +94,7 @@
 | ✅ | **Düsseldorf.** | **Düsseldorf.** |
 | ○ | Dortmund. | Dortmund. |
 
-> **📝 Explanation:** Düsseldorf. is the state capital of North Rhine-Westphalia.
+> **📝 Explanation:** Düsseldorf is the state capital of North Rhine-Westphalia.
 
 ### Question 308 — Map Location
 **🇩🇪** Welches Bundesland ist Nordrhein-Westfalen?
@@ -104,12 +104,12 @@
 
 | | Deutsch | English |
 |---|---|---|
-| ○ | Bild 1 | Image 1 |
-| ○ | Bild 2 | Image 2 |
-| ✅ | **Bild 3** | **Image 3** |
-| ○ | Bild 4 | Image 4 |
+| ○ | 1 | 1 |
+| ○ | 2 | 2 |
+| ✅ | **3** | **3** |
+| ○ | 4 | 4 |
 
-> **📝 Explanation:** North Rhine-Westphalia is Germany's most populous state, located in the west, bordering the Netherlands and Belgium.
+> **📝 Explanation:** North Rhine-Westphalia lies in the west of Germany and borders the Netherlands and Belgium.
 
 ### Question 309 — Head of Government
 **🇩🇪** Wie nennt man die Regierungschefin/den Regierungschef in Nordrhein-Westfalen?

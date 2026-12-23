@@ -29,7 +29,7 @@
 | ✅ | **Neunkirchen** | **Neunkirchen** |
 | ○ | Rhein-Sieg-Kreis | Rhein-Sieg-Kreis |
 
-> **📝 Explanation:** Neunkirchen is located in Saarland; the other options are districts in different German states.
+> **📝 Explanation:** Neunkirchen – Saarland. The others are in different states: Mecklenburg Lake District – Mecklenburg-Vorpommern, Altötting – Bavaria, Rhein-Sieg-Kreis – North Rhine-Westphalia.
 
 ### Question 303 — Landtag Term
 **🇩🇪** Für wie viele Jahre wird der Landtag des Saarlandes gewählt?
@@ -94,7 +94,7 @@
 | ✅ | **Saarbrücken.** | **Saarbrücken.** |
 | ○ | Völklingen. | Völklingen. |
 
-> **📝 Explanation:** Saarbrücken. is the state capital of Saarland.
+> **📝 Explanation:** Saarbrücken is the state capital of Saarland.
 
 ### Question 308 — Map Location
 **🇩🇪** Welches Bundesland ist das Saarland?
@@ -104,15 +104,15 @@
 
 | | Deutsch | English |
 |---|---|---|
-| ○ | Bild 1 | Image 1 |
-| ✅ | **Bild 2** | **Image 2** |
-| ○ | Bild 3 | Image 3 |
-| ○ | Bild 4 | Image 4 |
+| ○ | 1 | 1 |
+| ✅ | **2** | **2** |
+| ○ | 3 | 3 |
+| ○ | 4 | 4 |
 
-> **📝 Explanation:** The Saarland is Germany's smallest area state (excluding the city-states), located in the southwest, bordering France and Luxembourg.
+> **📝 Explanation:** Saarland lies in the southwest of Germany and borders France and Luxembourg.
 
 ### Question 309 — Head of Government
-**🇩🇪** Wie nennt man die Regierungschefin/den Regierungschef im Saarland?
+**🇩🇪** Wie nennt man die Regierungschefin/den Regierungschef des Saarlandes?
 **🇬🇧** What is the head of government in Saarland called?
 
 | | Deutsch | English |

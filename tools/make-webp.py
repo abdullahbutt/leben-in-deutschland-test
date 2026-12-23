@@ -18,7 +18,7 @@ MAX_W = 800
 
 sizes = {}
 for name in sorted(os.listdir(IMAGES)):
-    if not name.endswith('.png'):
+    if not name.endswith('.png') or name == 'og-image.png':  # link preview, not a question image
         continue
     src = os.path.join(IMAGES, name)
     out = os.path.join(IMAGES, name[:-4] + '.webp')

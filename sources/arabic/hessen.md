@@ -16,7 +16,7 @@
 | ○ | Bild 3 | الصورة 3 |
 | ○ | Bild 4 | الصورة 4 |
 
-> **📝 الشرح:** يُظهر الشعار الصحيح أسد هيسن التقليدي المخطط بالأحمر والأبيض ("أسد هيسن")، المستخدم كرمز للولاية.
+> **📝 الشرح:** يُظهر الشعار أسدًا مخططًا بالأحمر والأبيض على خلفية زرقاء. انتبه: أسد تورينغن يشبهه، لكنه محاط بثمانية نجوم.
 
 ### Question 302 — Landkreis
 **🇩🇪** Welches ist ein Landkreis in Hessen?
@@ -29,7 +29,7 @@
 | ○ | Prignitz | بريغنيتس |
 | ✅ | **Main-Taunus-Kreis** | **ماين-تاونوس-كرايس** |
 
-> **📝 الشرح:** ماين-تاونوس-كرايس هي مقاطعة تقع في هيسن، بالقرب من فرانكفورت. أما أمرلاند فتقع في ساكسونيا السفلى، وألتوتينغ في بافاريا، وبريغنيتس في براندنبورغ.
+> **📝 الشرح:** ماين-تاونوس-كرايس – هيسن. أما الخيارات الأخرى فتقع في ولايات أخرى: أمرلاند – سكسونيا السفلى، ألتوتينغ – بافاريا، بريغنيتس – براندنبورغ.
 
 ### Question 303 — Landtag Term
 **🇩🇪** Für wie viele Jahre wird der Landtag in Hessen gewählt?
@@ -42,7 +42,7 @@
 | ✅ | **5** | **5** |
 | ○ | 6 | 6 |
 
-> **📝 الشرح:** يُنتخب برلمان هيسن الولائي لمدة 5 سنوات، وهي أطول من مدة الأربع سنوات المعتادة في معظم الولايات الألمانية الأخرى.
+> **📝 الشرح:** يُنتخب برلمان هيسن الولائي لمدة 5 سنوات. وفي بريمن وحدها تبلغ المدة 4 سنوات.
 
 ### Question 304 — Voting Age
 **🇩🇪** Ab welchem Alter darf man in Hessen bei Kommunalwahlen wählen?
@@ -104,36 +104,36 @@
 
 | | Deutsch | العربية |
 |---|---|---|
-| ○ | Bild 1 | الصورة 1 |
-| ○ | Bild 2 | الصورة 2 |
-| ✅ | **Bild 3** | **الصورة 3** |
-| ○ | Bild 4 | الصورة 4 |
+| ○ | 1 | 1 |
+| ○ | 2 | 2 |
+| ✅ | **3** | **3** |
+| ○ | 4 | 4 |
 
-> **📝 الشرح:** تقع هيسن في وسط غرب ألمانيا، وتحدها ولايات مثل شمال الراين-وستفاليا، ورينانيا-بالاتينات، وبافاريا، وتورينغن، وساكسونيا السفلى، وبادن-فورتمبيرغ.
+> **📝 الشرح:** تقع هيسن في وسط ألمانيا، وليست لها حدود مع أي دولة أخرى.
 
 ### Question 309 — Head of Government
-**🇩🇪** Wie nennt man den Regierungschef / die Regierungschefin in Hessen?
+**🇩🇪** Wie nennt man die Regierungschefin/den Regierungschef in Hessen?
 **🇸🇦** ما اسم رئيس الحكومة في هيسن؟
 
 | | Deutsch | العربية |
 |---|---|---|
-| ○ | Erster Minister / Erste Ministerin | الوزير الأول |
-| ○ | Premierminister / Premierministerin | رئيس الوزراء |
-| ○ | Bürgermeister / Bürgermeisterin | رئيس البلدية |
-| ✅ | **Ministerpräsident / Ministerpräsidentin** | **رئيس الوزراء الولائي (Ministerpräsident)** |
+| ○ | Erste Ministerin/Erster Minister | الوزير الأول |
+| ○ | Premierministerin/Premierminister | رئيس الوزراء |
+| ○ | Bürgermeisterin/Bürgermeister | رئيس البلدية |
+| ✅ | **Ministerpräsidentin/Ministerpräsident** | **رئيس الوزراء الولائي (Ministerpräsident)** |
 
-> **📝 الشرح:** كما هو الحال في جميع الولايات الألمانية، يحمل رئيس حكومة هيسن لقب رئيس الوزراء الولائي (Ministerpräsident)، وليس رئيس الوزراء أو رئيس البلدية.
+> **📝 الشرح:** يحمل رئيس حكومة هيسن لقب رئيس الوزراء الولائي (Ministerpräsident/in). ولا توجد ألقاب أخرى إلا في الولايات-المدن الثلاث: برلين وهامبورغ وبريمن.
 
 ### Question 310 — Ministries
-**🇩🇪** Welchen Minister / welche Ministerin hat Hessen nicht?
+**🇩🇪** Welche Ministerin/welchen Minister hat Hessen nicht?
 **🇸🇦** أي وزير لا تملكه هيسن؟
 
 | | Deutsch | العربية |
 |---|---|---|
-| ○ | Justizminister / Justizministerin | وزير العدل |
-| ✅ | **Außenminister / Außenministerin** | **وزير الخارجية** |
-| ○ | Finanzminister / Finanzministerin | وزير المالية |
-| ○ | Innenminister / Innenministerin | وزير الداخلية |
+| ○ | Justizministerin/Justizminister | وزير العدل |
+| ✅ | **Außenministerin/Außenminister** | **وزير الخارجية** |
+| ○ | Finanzministerin/Finanzminister | وزير المالية |
+| ○ | Innenministerin/Innenminister | وزير الداخلية |
 
 > **📝 الشرح:** الشؤون الخارجية هي مسؤولية اتحادية في ألمانيا وليست شأنًا ولائيًا — لذا لا تملك أي ولاية ألمانية، بما فيها هيسن، وزيرًا للخارجية.
 

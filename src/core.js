@@ -45,7 +45,7 @@
         ar: ['يتوفر إصدار جديد', 'تحديث'],
     };
 
-    function showUpdateBanner(waitingWorker) {
+    function showUpdateBanner() {
         if (document.getElementById('updateBanner')) return;
         const bar = document.createElement('div');
         bar.id = 'updateBanner';
@@ -57,10 +57,7 @@
         document.body.appendChild(bar);
         const btn = document.getElementById('updateBtn');
         btn.style.cssText = 'background:#fff;color:#1d4ed8;border:0;padding:0.3rem 0.75rem;border-radius:0.35rem;font-weight:600;cursor:pointer;font-size:0.85rem';
-        btn.addEventListener('click', () => {
-            if (waitingWorker) waitingWorker.postMessage({ type: 'SKIP_WAITING' });
-            else window.location.reload();
-        });
+        btn.addEventListener('click', () => window.location.reload());
     }
 
     window.addEventListener('load', async () => {
@@ -70,24 +67,10 @@
             reg.update().catch(() => {});
             setInterval(() => reg.update().catch(() => {}), 60 * 60 * 1000);
 
-            // The SW broadcasts when an update is live; also detect a waiting worker the standard way
+            // A new worker takes over by itself (sw.js skips waiting) and tells the open pages when it
+            // replaced an older version. The page is never reloaded without the user: a quiz may be running.
             navigator.serviceWorker.addEventListener('message', e => {
                 if (e.data && e.data.type === 'SW_UPDATED') showUpdateBanner();
-            });
-            reg.addEventListener('updatefound', () => {
-                const nw = reg.installing;
-                if (!nw) return;
-                nw.addEventListener('statechange', () => {
-                    if (nw.state === 'installed' && navigator.serviceWorker.controller) showUpdateBanner(nw);
-                });
-            });
-
-            // Reload once the new SW takes control (after the user taps "Refresh")
-            let reloading = false;
-            navigator.serviceWorker.addEventListener('controllerchange', () => {
-                if (reloading) return;
-                reloading = true;
-                window.location.reload();
             });
 
             // Keep this visitor's language offline (its pages + quiz data), not all 8 languages:

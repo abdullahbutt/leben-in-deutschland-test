@@ -29,7 +29,7 @@
 | ○ | Emsland | Emsland |
 | ○ | Prignitz | Prignitz |
 
-> **📝 Explanation:** Westerwaldkreis is located in Rhineland-Palatinate; the other options are districts in different German states.
+> **📝 Explanation:** Westerwaldkreis – Rhineland-Palatinate. The others are in different states: Altötting – Bavaria, Emsland – Lower Saxony, Prignitz – Brandenburg.
 
 ### Question 303 — Landtag Term
 **🇩🇪** Für wie viele Jahre wird der Landtag in Rheinland-Pfalz gewählt?
@@ -94,7 +94,7 @@
 | ○ | Ludwigshafen. | Ludwigshafen. |
 | ○ | Koblenz. | Koblenz. |
 
-> **📝 Explanation:** Mainz. is the state capital of Rhineland-Palatinate.
+> **📝 Explanation:** Mainz is the state capital of Rhineland-Palatinate.
 
 ### Question 308 — Map Location
 **🇩🇪** Welches Bundesland ist Rheinland-Pfalz?
@@ -104,12 +104,12 @@
 
 | | Deutsch | English |
 |---|---|---|
-| ✅ | **Bild 1** | **Image 1** |
-| ○ | Bild 2 | Image 2 |
-| ○ | Bild 3 | Image 3 |
-| ○ | Bild 4 | Image 4 |
+| ✅ | **1** | **1** |
+| ○ | 2 | 2 |
+| ○ | 3 | 3 |
+| ○ | 4 | 4 |
 
-> **📝 Explanation:** Rhineland-Palatinate lies in southwestern Germany, bordering France, Luxembourg, and Belgium.
+> **📝 Explanation:** Rhineland-Palatinate lies in the west of Germany and borders France, Luxembourg and Belgium.
 
 ### Question 309 — Head of Government
 **🇩🇪** Wie nennt man die Regierungschefin/den Regierungschef in Rheinland-Pfalz?

@@ -35,7 +35,7 @@
     </script>
     <link href="assets/bootstrap.css?v=f1789c22c2" rel="stylesheet">
     <link href="assets/flags.css?v=3e425316da" rel="stylesheet">
-    <link href="assets/quiz.css?v=070af1df49" rel="stylesheet">
+    <link href="assets/quiz.css?v=3a65871ee6" rel="stylesheet">
 </head>
 <body>
 
@@ -61,6 +61,30 @@
         <h1 class="mode-title" id="txt-quizTitle">🎯 Practice Quiz</h1>
         <p class="mode-sub" id="txt-quizSub">Choose how you want to practise. All questions from the official BAMF catalogue.</p>
 
+        <div class="notice notice-error" id="loadError" role="alert" data-ui-dir hidden>
+            <p id="txt-loadError">Could not load the quiz questions. Please check your connection.</p>
+            <button type="button" class="btn-pill" id="btnReload">Try again</button>
+        </div>
+
+        <div class="notice" id="resumeBox" data-ui-dir hidden>
+            <p id="txt-resume">You have an unfinished test. The clock is still running.</p>
+            <button type="button" class="btn-pill btn-pill-solid" id="btnResume">Continue</button>
+            <button type="button" class="btn-pill" id="btnDiscard">Discard</button>
+        </div>
+
+        <section class="progress-panel" id="progressPanel" data-ui-dir hidden>
+            <div class="pp-row">
+                <label for="stateSelect" id="txt-yourState">Your state</label>
+                <select id="stateSelect"></select>
+            </div>
+            <div class="pp-row"><strong id="progressKnown"></strong> <span id="progressDue"></span></div>
+            <div class="progress-bar"><div class="progress-fill" id="knownFill" style="width:0%"></div></div>
+            <div class="pp-row pp-small">
+                <span id="txt-knownHint">Known = answered correctly twice in a row.</span>
+                <button type="button" class="link-btn" id="btnResetStats" hidden>Reset</button>
+            </div>
+        </section>
+
         <div class="mode-card" data-mode="full" role="button" tabindex="0">
             <span class="mode-icon">🎯</span>
             <div>
@@ -69,11 +93,19 @@
             </div>
         </div>
 
+        <div class="mode-card" data-mode="smart" role="button" tabindex="0">
+            <span class="mode-icon">🧠</span>
+            <div>
+                <h2 id="txt-smartTitle">Smart Practice</h2>
+                <p id="txt-smartSub">20 questions picked for you: your mistakes and due reviews first, then new ones.</p>
+            </div>
+        </div>
+
         <div class="mode-card" data-mode="state" role="button" tabindex="0">
             <span class="mode-icon">🗺️</span>
             <div>
                 <h2 id="txt-mode2title">State Questions Practice</h2>
-                <p id="txt-mode2sub">Select your Bundesland. Answer the 3 state-specific questions.</p>
+                <p id="txt-mode2sub">Select your Bundesland and practise all 10 of its questions.</p>
             </div>
         </div>
 
@@ -120,14 +152,19 @@
 
         <div class="q-card">
             <div class="q-num" id="qNum">QUESTION 1</div>
-            <div class="q-de" id="qDe"></div>
+            <div class="q-de" id="qDe" lang="de" tabindex="-1"></div>
             <img class="q-image" id="qImage" style="display:none" alt="">
             <div class="q-translation" id="qTrans"></div>
+            <button type="button" class="link-btn" id="btnTranslate" hidden>Show translation</button>
         </div>
 
-        <div class="options-grid" id="optionsGrid"></div>
-        <div class="explanation-box" id="explBox"></div>
-        <button class="btn-next" id="btnNext">Next →</button>
+        <div class="options-grid" id="optionsGrid" lang="de"></div>
+        <div class="explanation-box" id="explBox" role="status"></div>
+        <div class="quiz-actions">
+            <button type="button" class="btn-secondary btn-prev" id="btnPrev" hidden>← Back</button>
+            <button type="button" class="btn-next" id="btnNext">Next →</button>
+        </div>
+        <div class="q-palette" id="qPalette" role="group" aria-label="Question overview" hidden></div>
     </div>
 </div>
 
@@ -142,13 +179,13 @@
         <div id="wrongReview"></div>
         <button class="btn-secondary" id="btnPracticeWeak" style="display:none">📌 Practice wrong answers</button>
         <button class="btn-restart" id="btnRestart">🔄 Try Again</button>
-        <button type="button" class="btn-secondary" id="btnNewQuiz" data-screen="screenMode">← <span id="txt-newQuiz">Choose a different quiz</span></button>
+        <button type="button" class="btn-secondary" id="btnNewQuiz" data-screen="screenMode"><span id="txt-newQuiz">← Choose a different quiz</span></button>
         <div class="history-section" id="historySection"></div>
     </div>
 </div>
 
-<script defer src="assets/core.js?v=da90bb1773"></script>
-<script src="assets/quiz.js?v=3f6bd3bbc7"></script>
+<script defer src="assets/core.js?v=0f28039127"></script>
+<script src="assets/quiz.js?v=d414918c78"></script>
 
 <!-- Cloudflare Web Analytics -->
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "d435b2572b82459cb083e37f7c734b75"}'></script>

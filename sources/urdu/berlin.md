@@ -16,7 +16,7 @@
 | ○ | Bild 3 | تصویر 3 |
 | ✅ | **Bild 4** | **تصویر 4** |
 
-> **📝 وضاحت:** درست تصویر برلن کا سرکاری نشان دکھاتی ہے۔
+> **📝 وضاحت:** برلن کے نشان میں سفید ڈھال پر سیاہ ریچھ ہے۔ ریچھ صدیوں سے اس شہر کی علامت ہے۔
 
 ### Question 302 — District
 **🇩🇪** Welches ist ein Bezirk von Berlin?
@@ -29,7 +29,7 @@
 | ✅ | **Pankow** | **پانکاؤ** |
 | ○ | Mecklenburgische Seenplatte | میکلن برگش سی پلیٹے |
 
-> **📝 وضاحت:** پانکاؤ برلن میں واقع ہے؛ باقی آپشنز دیگر جرمن ریاستوں کے اضلاع ہیں۔
+> **📝 وضاحت:** پانکاؤ – برلن۔ باقی دوسری ریاستوں میں ہیں: الٹونا – ہیمبرگ، پرگنِٹز – برانڈنبرگ، میکلن برگش سی پلیٹے – میکلنبرگ-فورپومرن۔
 
 ### Question 303 — Landtag Term
 **🇩🇪** Für wie viele Jahre wird das Landesparlament in Berlin gewählt?
@@ -94,7 +94,7 @@
 | ○ | Brandenburg | برانڈن برگ |
 | ○ | Hessen | ہیسن |
 
-> **📝 وضاحت:** برلن جرمنی کی تین شہر ریاستوں میں سے ایک ہے۔
+> **📝 وضاحت:** برلن بیک وقت شہر اور ریاست ہے۔ جرمنی میں تین شہری ریاستیں (Stadtstaaten) ہیں: برلن، ہیمبرگ اور بریمن۔
 
 ### Question 308 — Map Location
 **🇩🇪** Welches Bundesland ist Berlin?
@@ -104,12 +104,12 @@
 
 | | Deutsch | اردو |
 |---|---|---|
-| ○ | Bild 1 | تصویر 1 |
-| ○ | Bild 2 | تصویر 2 |
-| ○ | Bild 3 | تصویر 3 |
-| ✅ | **Bild 4** | **تصویر 4** |
+| ○ | 1 | 1 |
+| ○ | 2 | 2 |
+| ○ | 3 | 3 |
+| ✅ | **4** | **4** |
 
-> **📝 وضاحت:** نقشہ جرمنی میں برلن کے محلِ وقوع کو دکھاتا ہے۔
+> **📝 وضاحت:** برلن جرمنی کے شمال مشرق میں ہے اور ہر طرف سے برانڈن برگ سے گھرا ہوا ہے۔
 
 ### Question 309 — Head of Government
 **🇩🇪** Wie nennt man die Regierungschefin/den Regierungschef des Stadtstaates Berlin?
@@ -117,10 +117,10 @@
 
 | | Deutsch | اردو |
 |---|---|---|
-| ○ | Ministerpräsident/Ministerpräsidentin | وزیراعلیٰ (مِنسٹر پریزیڈنٹ) |
-| ○ | Oberbürgermeister/Oberbürgermeisterin | لارڈ میئر |
-| ○ | Präsident/Präsidentin des Senats | سینیٹ کا صدر |
-| ✅ | **Regierender Bürgermeister/Regierende Bürgermeisterin** | **حاکم میئر** |
+| ○ | Ministerpräsidentin/Ministerpräsident | وزیراعلیٰ (مِنسٹر پریزیڈنٹ) |
+| ○ | Oberbürgermeisterin/Oberbürgermeister | لارڈ میئر |
+| ○ | Präsidentin/Präsident des Senates | سینیٹ کا صدر |
+| ✅ | **Regierende Bürgermeisterin/Regierender Bürgermeister** | **حاکم میئر** |
 
 > **📝 وضاحت:** برلن کے سربراہِ حکومت کا عہدہ حاکم میئر ہے۔
 
@@ -130,10 +130,10 @@
 
 | | Deutsch | اردو |
 |---|---|---|
-| ○ | Finanzsenator/Finanzsenatorin | مالیاتی سینیٹر |
-| ○ | Innensenator/Innensenatorin | داخلی امور کا سینیٹر |
-| ✅ | **Senator/Senatorin für Außenbeziehungen** | **خارجہ امور کے سینیٹر** |
-| ○ | Justizsenator/Justizsenatorin | انصاف کا سینیٹر |
+| ○ | Finanzsenatorin/Finanzsenator | مالیاتی سینیٹر |
+| ○ | Innensenatorin/Innensenator | داخلی امور کا سینیٹر |
+| ✅ | **Senatorin/Senator für Außenbeziehungen** | **خارجہ امور کے سینیٹر** |
+| ○ | Justizsenatorin/Justizsenator | انصاف کا سینیٹر |
 
 > **📝 وضاحت:** جرمنی میں خارجہ امور وفاقی ذمہ داری ہیں، ریاستی معاملہ نہیں — اس لیے کوئی بھی جرمن ریاست یہ وزارت نہیں رکھتی۔
 

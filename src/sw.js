@@ -74,9 +74,9 @@ self.addEventListener('activate', (event) => {
     }
     await Promise.all(oldKeys.map((k) => caches.delete(k)));
     await self.clients.claim();
-    // Tell every open client that a new SW just took over so the page can show
-    // an "update available — tap to refresh" banner.
-    const allClients = await self.clients.matchAll({ includeUncontrolled: true });
+    // An older version was replaced: tell every open page, which then shows the
+    // "new version - refresh" banner. (On a first visit there is nothing to refresh.)
+    const allClients = oldKeys.length ? await self.clients.matchAll({ includeUncontrolled: true }) : [];
     for (const c of allClients) {
       c.postMessage({ type: 'SW_UPDATED', version: CACHE_VERSION });
     }
@@ -84,11 +84,7 @@ self.addEventListener('activate', (event) => {
   })());
 });
 
-// Allow page to ask SW to skip waiting (used when user taps "Refresh now")
 self.addEventListener('message', (event) => {
-  if (event.data && event.data.type === 'SKIP_WAITING') {
-    self.skipWaiting();
-  }
   // A page of language X was opened: keep all of X's pages and quiz data offline
   if (event.data && event.data.type === 'CACHE_LANG') {
     event.waitUntil(cacheLanguage(event.data.lang));

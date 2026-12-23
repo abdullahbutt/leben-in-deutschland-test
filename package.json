@@ -5,6 +5,7 @@
   "private": true,
   "scripts": {
     "build": "node build.js",
+    "release": "node build.js --stamp",
     "check": "node check-quiz-data.js",
     "test": "npm run check && node --test tests/*.test.js",
     "bump-sw": "node bump-sw.js"

@@ -49,10 +49,11 @@ This is the most valuable contribution you can make. If you spot an answer that 
 ```bash
 npm install
 npm run build            # regenerate everything; only changed pages are rewritten
+npm run release          # same, with today's date on every page; use it before a push to the live site
 npm test                 # question data and the quiz, run in jsdom (tests/)
 ```
 
-Run both before every push and commit the generated files; GitHub Pages deploys the `html` branch.
+Run the release build and the tests before every push and commit the generated files; GitHub Pages deploys the `html` branch.
 
 | Path | Purpose |
 |---|---|

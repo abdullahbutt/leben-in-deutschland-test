@@ -51,7 +51,9 @@ const OUTPUTS = Object.fromEntries(Object.values(LANGS).map(L => [L.code, path.j
 // Note: README.md IS processed — its content becomes index.html
 const EXCLUDE = new Set(['CONTRIBUTING.md']);
 
-let BUILD_DATE = new Date().toISOString().slice(0, 10);
+let BUILD_DATE = new Date().toLocaleDateString('sv-SE'); // YYYY-MM-DD, local date (UTC would be yesterday after midnight)
+// `npm run release` (--stamp): put today's date in the footer of every page, also where nothing else changed.
+const STAMP_ALL = process.argv.includes('--stamp');
 const TODAYS_BUILD_DATE = BUILD_DATE; // the real "today", kept aside since BUILD_DATE gets reused as scratch space below
 
 // Records each page's real last-changed date (not just "today"), so
@@ -90,7 +92,7 @@ function writeIfChanged(filePath, renderFn, sitemapKey) {
         BUILD_DATE = existingDate;
         const candidate = renderFn();
         BUILD_DATE = TODAYS_BUILD_DATE;
-        if (normalize(candidate) === normalize(existing)) {
+        if (!STAMP_ALL && normalize(candidate) === normalize(existing)) {
             if (sitemapKey) PAGE_LASTMOD.set(sitemapKey, existingDate);
             return false; // unchanged — skip write entirely
         }

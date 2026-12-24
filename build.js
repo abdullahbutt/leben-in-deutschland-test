@@ -355,7 +355,7 @@ ${HEAD_SCRIPT}
 <body>
     <nav class="site-nav">
         <div class="container-fluid d-flex justify-content-between align-items-center">
-            <a class="brand" href="./index.html">${escapeHtml(ui.siteTitle)}</a>
+            <a class="brand" href="./index.html"><img class="brand-logo" src="../icons/logo-96.webp" width="32" height="32" alt=""><span>${escapeHtml(ui.siteTitle)}</span></a>
             <div class="nav-actions">
                 <a class="btn-quiz" href="../quiz.html?lang=${lang}" title="${(A11Y[lang] || A11Y.en).quiz}">🎯 Quiz</a>
                 <div class="lang-dropdown" id="langDrop" data-dropdown>

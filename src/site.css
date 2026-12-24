@@ -48,6 +48,9 @@ body {
     z-index: 1030;
 }
 .site-nav .brand {
+    display: flex;
+    align-items: center;
+    gap: 9px;
     font-weight: 800;
     color: var(--page-text);
     text-decoration: none;
@@ -55,6 +58,8 @@ body {
     hyphens: auto;
     overflow-wrap: anywhere;
 }
+.brand-logo { flex: none; width: 32px; height: 32px; }
+.brand span { min-width: 0; }
 /* Header buttons are sized in px, not rem: ur/ar pages scale the root font up 25-30%, which made the
    three buttons fill a phone screen and squeezed the site name into a one-letter column. */
 .nav-actions { display: flex; gap: 8px; align-items: center; flex-shrink: 0; }
@@ -160,9 +165,9 @@ body {
     .nav-actions .btn-quiz, .nav-actions .btn-theme { padding: 4.8px 9.6px; }
     .lang-dropdown-btn { padding: 4.48px 9.6px; }
 }
-/* Narrow phones: the site name gets its own row and the buttons go underneath. Side by side, the name
+/* Phones: the logo + site name get its own row and the buttons go underneath. Side by side, the name
    was squeezed into a 60-130px column (ru 6 lines, de/uk 5, Urdu split the word 'شہریت' in two). */
-@media (max-width: 360px) {
+@media (max-width: 600px) {
     .site-nav .container-fluid { flex-wrap: wrap; row-gap: 6px; }
     .site-nav .brand { flex: 1 0 100%; }
 }

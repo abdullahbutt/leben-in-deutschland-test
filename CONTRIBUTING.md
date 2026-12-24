@@ -67,6 +67,7 @@ Run the release build and the tests before every push and commit the generated f
 - After using a new Bootstrap class, run `node tools/trim-bootstrap.js` before the build.
 - After adding a language with a new flag, run `node tools/trim-flags.js`.
 - After adding or changing a question image, run `python tools/make-webp.py` (needs Pillow).
+- The logo on the pages (`icons/logo-96.webp`, `icons/logo-256.webp`) is made from `icons/1254.png`. After changing the icon, run `python tools/make-logo.py` (needs Pillow).
 - State questions share the numbers 301–310 in all 16 states, so progress is stored per state (`<state>-<n>`).
 
 ---

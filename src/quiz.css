@@ -56,10 +56,15 @@ body {
     z-index: 100;
 }
 .q-nav a { color: var(--text); text-decoration: none; font-weight: 700; font-size: .95rem; }
-.q-nav a { min-width: 0; }
-#txt-brand { overflow-wrap: anywhere; hyphens: auto; }
-.q-nav .brand-flag { width: 1.2rem; height: 0.9rem; vertical-align: middle; border-radius: 2px; margin-right: 0.3rem; }
+.q-nav a { display: flex; align-items: center; gap: 8px; min-width: 0; }
+#txt-brand { min-width: 0; overflow-wrap: anywhere; hyphens: auto; }
+.brand-logo { flex: none; width: 28px; height: 28px; }
 .q-nav-actions { display: flex; gap: .5rem; align-items: center; }
+/* Phones: logo + name on their own row, buttons underneath (side by side the name wrapped into 4-5 lines) */
+@media (max-width: 520px) {
+    .q-nav { flex-wrap: wrap; row-gap: 6px; }
+    .q-nav > a { flex: 1 0 100%; }
+}
 /* Language dropdown — same style as content pages */
 .ql-drop { position: relative; display: inline-block; }
 .ql-drop-btn {

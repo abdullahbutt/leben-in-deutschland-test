@@ -56,6 +56,7 @@ body {
     width: 100%;
     text-align: center;
 }
+.picker-card .logo { display: block; margin: 0 auto 1rem; }
 .picker-card h1 {
     font-weight: 800;
     font-size: clamp(1.5rem, 4vw, 2rem);

@@ -1,7 +1,7 @@
 {
   "name": "Einbürgerungstest — Leben in Deutschland",
   "short_name": "Leben Test",
-  "description": "Free study guide for the German citizenship test. All 300+ official questions with answers and explanations in English, Deutsch, Türkçe, Русский, اردو and عربي.",
+  "description": "Free study guide for the German citizenship test. All 300+ official questions with answers and explanations in English, Deutsch, Türkçe, Русский, Українська, اردو, فارسی and عربي.",
   "start_url": "./index.html?source=pwa",
   "scope": "./",
   "display": "standalone",
@@ -72,10 +72,24 @@
       "icons": [{ "src": "icons/192.png", "sizes": "192x192" }]
     },
     {
+      "name": "Українська",
+      "short_name": "Українська",
+      "description": "Відкрити українську версію",
+      "url": "./uk/index.html",
+      "icons": [{ "src": "icons/192.png", "sizes": "192x192" }]
+    },
+    {
       "name": "اردو",
       "short_name": "Urdu",
       "description": "اردو ورژن کھولیں",
       "url": "./ur/index.html",
+      "icons": [{ "src": "icons/192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "فارسی",
+      "short_name": "فارسی",
+      "description": "باز کردن نسخهٔ فارسی",
+      "url": "./fa/index.html",
       "icons": [{ "src": "icons/192.png", "sizes": "192x192" }]
     },
     {

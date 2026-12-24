@@ -36,6 +36,7 @@ main {
     margin: 2rem auto;
     padding: 0 1rem;
 }
+.logo { display: block; margin: 0 auto 1.25rem; }
 .lang-tabs {
     display: flex;
     gap: 0.5rem;

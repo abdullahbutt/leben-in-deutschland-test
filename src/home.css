@@ -66,6 +66,7 @@ body {
     color: var(--muted);
     margin-bottom: 2.25rem;
 }
+.picker-card .lede bdi { display: inline-block; } /* never split one language over two lines */
 .lang-btn {
     display: flex;
     align-items: center;
